@@ -5,471 +5,594 @@ date: 2026-12-02
 lang: zh
 ---
 
-> 从 81 条内容中筛选出 41 条重要资讯。
+> 从 75 条内容中筛选出 42 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [Astral 的 Ty 1.0：快速 Python 类型检查器与语言服务器](#item-tech-news-1) ⭐️ 8.0/10
-2. [Google DeepMind 发布 CellGemma，预测细胞反应加速癌症研究](#item-tech-news-2) ⭐️ 8.0/10
-3. [Amazon 发布开放权重模型 Ergo，Bedrock 上低价高速运行](#item-tech-news-3) ⭐️ 8.0/10
-4. [AT Protocol 推出 Spaces 公测：为全公开网络引入私有与选择性共享数据](#item-tech-news-4) ⭐️ 8.0/10
-5. [DeepSeek 开源升腾平台 DeepInfer 推理代码](#item-tech-news-5) ⭐️ 8.0/10
-6. [韩国全民 AI 服务 12 月 15 日上线，三大财团承建](#item-tech-news-6) ⭐️ 8.0/10
-7. [C++ 在工具链、包管理和依赖管理上亟需追赶](#item-tech-news-7) ⭐️ 7.0/10
-8. [Claude 五分钟缓存与 GPT 三十分钟缓存：暂停的代价](#item-tech-news-8) ⭐️ 7.0/10
-9. [GTA 6 版权争议：DMCA 滥权与自托管 Git 讨论](#item-tech-news-9) ⭐️ 7.0/10
-10. [Datasette 1.0a46 支持浏览器端超大 CSV 导入](#item-tech-news-10) ⭐️ 7.0/10
-11. [英伟达发布太空计算平台 Kyber Galaxy，与 SpaceX 合作设计](#item-tech-news-11) ⭐️ 7.0/10
+1. [NSA 建议立即向后量子密码迁移](#item-tech-news-1) ⭐️ 8.0/10
+2. [DeepMind 发布 CellGemma，瞄准癌症疗法发现](#item-tech-news-2) ⭐️ 8.0/10
+3. [亚马逊发布首个开放权重模型 Ergo](#item-tech-news-3) ⭐️ 8.0/10
+4. [ATProto 私密数据协议 Spaces 进入公测](#item-tech-news-4) ⭐️ 8.0/10
+5. [Astral 的 Python 类型检查器 ty 发布 1.0](#item-tech-news-5) ⭐️ 8.0/10
+6. [OpenAI 公布网络安全模型 GPT-6.2 Cyber](#item-tech-news-6) ⭐️ 8.0/10
+7. [中科院空天院完成 1 Tbps 激光通信下行实验](#item-tech-news-7) ⭐️ 8.0/10
+8. [小米发布具身多视角模型 Xiaomi-Robotics-U1](#item-tech-news-8) ⭐️ 8.0/10
+9. [TinyGo 0.45.0 发布，改进 macOS 与 JS/WASM 支持](#item-tech-news-9) ⭐️ 7.0/10
+10. [“苦涩教训”正在重塑 AI 软件工厂](#item-tech-news-10) ⭐️ 7.0/10
+11. [Datasette 1.0a46 支持浏览器流式导入大 CSV](#item-tech-news-11) ⭐️ 7.0/10
+12. [可灵 AI 与杜比合作，Kling 4.0 海外首发杜比视界视频生成](#item-tech-news-12) ⭐️ 7.0/10
+13. [美众院外委会公布黄仁勋闭门质询五点](#item-tech-news-13) ⭐️ 7.0/10
+14. [智谱上线 GLM-5.4 API，定价与 GLM-5.3 相同](#item-tech-news-14) ⭐️ 7.0/10
+15. [Proton 推出永久免费团队密码管理器 Proton Pass Basic，限 30 人](#item-tech-news-15) ⭐️ 7.0/10
 
 **全球芯片**
-1. [企业文件显示近 400 台受限英伟达 AI 服务器流向与 Alice Huang 关联的中国公司](#item-chip-news-1) ⭐️ 8.0/10
-2. [英伟达 Vera Rubin NVL72 在 Amazon EC2 正式可用](#item-chip-news-2) ⭐️ 8.0/10
-3. [DeepSeek 开源升腾平台生产级推理代码 DeepInfer](#item-chip-news-3) ⭐️ 7.0/10
-4. [Claude API 审计：238 次调用 16 次拒答，均涉国产 AI 芯片](#item-chip-news-4) ⭐️ 7.0/10
-5. [英伟达联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台](#item-chip-news-5) ⭐️ 7.0/10
-6. [英伟达 CEO 黄仁勋将赴国会访谈，为对华 AI 芯片销售辩护](#item-chip-news-6) ⭐️ 6.0/10
-7. [纽约时报审查称英伟达在走私担忧下照常推进对华业务](#item-chip-news-7) ⭐️ 6.0/10
-8. [Cerebras 与英伟达合作推进智能体分离式推理](#item-chip-news-8) ⭐️ 6.0/10
-9. [英伟达联合供应链伙伴扩大美国本土计算系统与零部件生产](#item-chip-news-9) ⭐️ 6.0/10
-10. [更多英伟达 AI 芯片据报现于与 Alice Huang 关联的中企](#item-chip-news-10) ⭐️ 5.0/10
-11. [英伟达拟明年将 Vera Rubin 超算送入轨道](#item-chip-news-11) ⭐️ 5.0/10
-12. [英伟达推出 cuPlasma 库，扩展 Genesis Mission 聚变研究](#item-chip-news-12) ⭐️ 5.0/10
-13. [英伟达称 Groq 3 LPX 量子纠错解码精度提升至多 5 倍](#item-chip-news-13) ⭐️ 5.0/10
-14. [英伟达发布面向企业与行业场景的新一批开源模型与工具](#item-chip-news-14) ⭐️ 5.0/10
-15. [英伟达发布智能体基础设施与治理软件，细节未披露](#item-chip-news-15) ⭐️ 5.0/10
-16. [鲁比奥据报寻求调查英伟达芯片是否流入中国](#item-chip-news-16) ⭐️ 4.0/10
-17. [英伟达 CEO 黄仁勋：据其所知芯片未被走私至中国](#item-chip-news-17) ⭐️ 4.0/10
-18. [黄仁勋否认向疑似中国间谍女性泄露机密，特朗普为其辩护](#item-chip-news-18) ⭐️ 4.0/10
-19. [英伟达股价面临波动周：黄仁勋作证与出口规则风险](#item-chip-news-19) ⭐️ 4.0/10
-20. [黄仁勋在国会否认向中国走私 AI 芯片](#item-chip-news-20) ⭐️ 4.0/10
-21. [科创板芯片指数跌 1.69%，券商称出口管制压力强化国产替代](#item-chip-news-21) ⭐️ 4.0/10
-22. [瑞萨提出 800V 直转 6V 的 AI 机柜供电方案](#item-chip-news-22) ⭐️ 4.0/10
-23. [英伟达副总裁称 AI Agent 需专用安全基础设施](#item-chip-news-23) ⭐️ 4.0/10
-24. [英伟达发布开源 Aerial Sense：以 5G/6G 信号感知物体](#item-chip-news-24) ⭐️ 4.0/10
-25. [英伟达推出 GeoNeMo 开源工具包，加快卫星数据分析](#item-chip-news-25) ⭐️ 4.0/10
-26. [英伟达称与伙伴扩大美国制造产能并推动工业软件合作](#item-chip-news-26) ⭐️ 4.0/10
-27. [英伟达推广本地 AI：开源模型与智能体在设备端运行](#item-chip-news-27) ⭐️ 4.0/10
+1. [美司法部传唤英伟达协助追查可能流入中国的芯片](#item-chip-news-1) ⭐️ 8.0/10
+2. [英伟达 CEO 承认先进芯片流入中国，美国国会审查升温](#item-chip-news-2) ⭐️ 8.0/10
+3. [英伟达高管：AI 代理落地需专门的安全基础设施](#item-chip-news-3) ⭐️ 8.0/10
+4. [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](#item-chip-news-4) ⭐️ 8.0/10
+5. [黄仁勋在国会听证前否认向可能转售芯片至中国的客户供货](#item-chip-news-5) ⭐️ 7.0/10
+6. [英伟达总法律顾问被指主导千万美元对华售芯游说](#item-chip-news-6) ⭐️ 7.0/10
+7. [黄仁勋宣誓承认英伟达 AI 芯片流入中国，推翻此前否认](#item-chip-news-7) ⭐️ 7.0/10
+8. [美议员将闭门质询英伟达总法律顾问，聚焦芯片走私与商务部往来](#item-chip-news-8) ⭐️ 7.0/10
+9. [黄仁勋承认部分 AI 芯片流入中国，美国会调查持续](#item-chip-news-9) ⭐️ 7.0/10
+10. [英伟达总法律顾问主导千万美元游说，推动对华芯片销售](#item-chip-news-10) ⭐️ 7.0/10
+11. [美国国会调查英伟达对华芯片经新加坡流转，或推动管制收紧](#item-chip-news-11) ⭐️ 7.0/10
+12. [英伟达据报收到美国司法部传票，涉对华芯片流向调查](#item-chip-news-12) ⭐️ 7.0/10
+13. [DeepSeek 开源升腾平台生产级推理代码 DeepInfer](#item-chip-news-13) ⭐️ 6.0/10
+14. [腾讯、阿里、字节拟将 2027 年英伟达芯片预算转向国产供应商](#item-chip-news-14) ⭐️ 6.0/10
+15. [黄仁勋承认英伟达芯片被转运至中国](#item-chip-news-15) ⭐️ 5.0/10
+16. [海外代工争夺服务器芯片订单，国产芯片与大模型协同提速](#item-chip-news-16) ⭐️ 5.0/10
+17. [服务器芯片代工订单竞争升温，云厂商寻求 ARM CPU 多元供应](#item-chip-news-17) ⭐️ 5.0/10
+18. [英伟达与 SpaceX 合推 Kyber Galaxy 轨道计算系统，计划 2027 年发射](#item-chip-news-18) ⭐️ 5.0/10
+19. [前五角大楼 AI 官员谈英伟达芯片对华军事影响](#item-chip-news-19) ⭐️ 4.0/10
+20. [黄仁勋国会作证前重申支持对华售芯](#item-chip-news-20) ⭐️ 4.0/10
+21. [英伟达 CEO 改口承认部分 AI 芯片流入中国](#item-chip-news-21) ⭐️ 4.0/10
+22. [A 股芯片股午后反弹，报道称国产云厂转向国内芯片、DeepSeek 开源推理代码](#item-chip-news-22) ⭐️ 4.0/10
+23. [MetaSilicon 慕尼黑 electronica 首展：CTO 谈车载 CIS 与全局快门路线](#item-chip-news-23) ⭐️ 4.0/10
+24. [英伟达 GTC 发布人形机器人开放模型与安全认证机器人芯片](#item-chip-news-24) ⭐️ 4.0/10
 
 **财经新闻**
-1. [伯克希尔宣布巴菲特去世，享年 96 岁](#item-finance-news-1) ⭐️ 10.0/10
-2. [Nscale 与腾讯、字节签 30 亿美元算力租约](#item-finance-news-2) ⭐️ 8.0/10
-3. [黄仁勋国会作证为婚外情道歉，否认向 Megaspeed 前高管泄露机密](#item-finance-news-3) ⭐️ 8.0/10
+1. [腾讯拟将英伟达芯片预算至多一半转向国产芯片](#item-finance-news-1) ⭐️ 7.0/10
+2. [微软：11 月 Outlook 中断近一天，或拖累 Microsoft 365 商业云营收增速 1 至 2 个百分点](#item-finance-news-2) ⭐️ 7.0/10
+3. [美国总人口 2026 年或首次出现年度下降](#item-finance-news-3) ⭐️ 7.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [Astral 的 Ty 1.0：快速 Python 类型检查器与语言服务器](https://astral.sh/blog/ty-1.0) ⭐️ 8.0/10
+### [NSA 建议立即向后量子密码迁移](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) ⭐️ 8.0/10
 
-Astral 宣布其 Python 类型检查器 ty 达到 1.0，并称现在&quot;推荐在生产环境中使用&quot;。Astral 表示 ty 已成为 OpenAI 默认且部署最广泛的类型检查器，覆盖数百万行关键 Python 代码；OpenAI 内部迁移后报告中位速度提升 24 倍、峰值内存占用下降 73%。ty 还内置对 Django 的支持，但需额外安装 django-types 包。上述速度与内存数据来自 Astral 转述的 OpenAI 内部结果，并非独立测量。
+美国国家安全局（NSA）发布指南，建议各组织立即启动向后量子密码学的迁移。指南未给出新的技术细节，也未宣布 RSA/ECDSA 已被破解，而是强调对手已在收集加密数据、等待未来具备解密能力后再行破解。NSA 同时推动的 CNSA 2.0 套件中，传统算法仅保留 AES-256、SHA-384 和 SHA-512，其余较旧或较弱的算法均被弃用。
 
-hackernews · burntsushi · 12月1日 16:55 · [社区讨论](https://news.ycombinator.com/item?id=50717444)
+hackernews · intunderflow · 12月2日 15:52 · [社区讨论](https://news.ycombinator.com/item?id=50730738)
 
-**「背景」** Ty 由 Astral 开发，Astral 也是 uv 和 Ruff 的开发者。在达到 1.0 之前，Ty 长期处于 beta 阶段，其 GitHub 仓库当时标注其为 beta，并宣称比 mypy 和 Pyright 快 10–100 倍。这次 1.0 发布将 Ty 从 beta 推进到 Astral 推荐用于生产环境的稳定版本。
+**「背景」** 所谓“先收集、后解密”（harvest-now-decrypt-later）指的是攻击者当下截获并保存加密流量，待量子计算或相关技术进步后再解密。CNSA 2.0 是 NSA 为“国家安全系统”制定的商用算法套件，规定了可用的后量子与传统算法清单。
 
-**「影响」** 对于考虑替换 mypy 或 pyright 的团队，ty 的主要卖点是速度和内存占用，而 Django 用户还需额外安装 django-types 才能获得内置支持。不过社区评论指出，若要获得良好的 Django 类型检查效果，仍需调整代码写法使其对类型友好，这项支持并非开箱即用。
+**「影响」** 对使用 RSA/ECDSA 等非后量子公钥算法的组织而言，这一指南意味着需要把密码敏捷性和迁移排期纳入中长期规划；但指南的措辞是“优先实施迁移”，并未要求立即停用现有算法，因此短期合规压力主要集中在国家安全系统及 CNSA 2.0 适用范围内。
 
-**「社区讨论」** 有评论者引用 Python 类型规范一致性测试结果，称 ty 的通过率从早前的 53% 升至 97%，pyrefly 和 zuban 达到 100%，pyright 为 96%，并认为值得重新评估选型。另有团队表示在早期测试阶段就从 Pyright 换到 ty，速度优势明显且遇到的少量 bug 均已修复；也有人因当时 ty 表现不如 Pyrefly 而转向后者，并批评 Astral 的基准图表标注不清、难以对照阅读。
+**「社区讨论」** 有评论者认为应把这份指南当作“有烟必有火”的信号，但同时指出 NSA 使用的是“迁移”“必须优先实施”等措辞，而非要求立即停用非后量子算法。另有评论者指出，在缺乏技术细节的情况下，指南的主要依据更可能是对手已在收集加密数据、未来存在被破解的可预见路径，而不是当前算法已被攻破。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://github.com/astral-sh/ty">GitHub - astral -sh/ ty : An extremely fast Python type checker and...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#python`, `#type-checking`, `#developer-tools`, `#language-server`, `#astral`
+**标签**: `#post-quantum cryptography`, `#security policy`, `#encryption migration`, `#harvest-now-decrypt-later`, `#nsa`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Google DeepMind 发布 CellGemma，预测细胞反应加速癌症研究](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) ⭐️ 8.0/10
+### [DeepMind 发布 CellGemma，瞄准癌症疗法发现](https://deepmind.google/models/gemma/cellgemma/) ⭐️ 8.0/10
 
-Google DeepMind 在官方博客中介绍了 CellGemma，一个用于预测细胞对干预反应的模型，目标是帮助加速癌症研究。模型使用 token 化的基因表示，并涉及 GPNMB 靶点。从评论讨论看，这是一个体量较小的模型，其对比基线是“预测平均反应”，而评论者称更早的模型连这一基线都未能超过。目前公开信息主要来自公司博客与 Hacker News 讨论，尚无独立评测或详细技术报告可供核实。
+DeepMind 发布了 CellGemma，这是一个基于 Gemma 的模型，目标是加速新癌症疗法的发现。该页面没有提供具体的模型版本、参数规模、发布时间或可量化的性能数据，因此其能力目前仍属厂商说明，尚未经过独立验证。Hacker News 的讨论对评估方法提出质疑：有评论者指出，用于对比的许多模型未能超过 mean-shift 基线，而 CellGemma 的上下文窗口中直接包含不同条件下的平均表达量，这让它在比较中处于有利位置。目前尚无第三方复现或基准测试能够证实该模型在实际疗法发现中的效果。
 
-hackernews · carlesonielfa · 12月1日 17:06 · [社区讨论](https://news.ycombinator.com/item?id=50717614)
+hackernews · estebandalelr · 12月2日 08:41 · [社区讨论](https://news.ycombinator.com/item?id=50726701)
 
-**「背景」** CellGemma 是 Google DeepMind 推出的开放模型，用于在计算机中模拟细胞对药物等生物扰动的反应。根据 Google 的介绍，它训练于超过 5.64 亿个细胞状态，能够预测细胞在四类主要生物干预下的反应；在与学术伙伴的合作中，该模型帮助研究人员找到可使原本耐药的肿瘤细胞对 CAR-T 免疫疗法敏感的候选药物，并在实验室中得到验证。
+**「背景」** CellGemma 是 Google DeepMind 推出的下一代生物基础模型，官方称其目标是加速新癌症疗法的发现，并已提供论文、Colab 试用和 Hugging Face 下载。据 Google 博客介绍，该模型基于 Gemma 4 E4B 架构，是一个轻量的单一模型，设计上无需昂贵的云计算集群即可运行。
 
-**「对研究者的意义」** 如果该模型确实只是在小规模上略微超过“预测平均反应”这一基线，那么它对实际药物靶点发现流程的直接可用性仍待验证；研究人员在评估是否将其纳入工作流时，应关注模型规模、许可证条款以及与更强基线的对比结果，而非仅凭博客中的定位描述。
+**「影响」** 对于打算把 CellGemma 用于靶点筛选或扰动效应预测的研究者，这一评测结果意味着模型虽在归一化差异表达相关性上把可恢复生物信号从均值基线约 32.7% 提升到约 48.9%，但仍遗漏约一半可测信号；同时评论者指出其架构依赖均值表达上下文并含一个小的逐数据集 MLP 解码器，实际使用时应把均值基线作为对照，并注意推理流程并非纯端到端。
 
-**「社区讨论」** 评论者一方面肯定其在许可证、规模和实现路径上的工作，另一方面质疑技术新颖性：有人追问在基因表达数据上沿代谢通路做普通搜索与该方法有何本质区别、训练突破具体在哪里；也有人指出被超越的基线仅是预测平均反应，认为这本身才是更值得强调的信息。另有评论将 Google 在医学等公共福祉领域的投入与 OpenAI、Anthropic 等实验室偏重数学问题的方向作对比，这属于个人观感而非事实结论。
+**「社区讨论」** 评论者 LarsDu88 称，他阅读论文后发现，许多被比较的模型无法超过 mean-shift 基线，而 CellGemma 之所以具备优势，部分原因在于其上下文窗口中提供了平均表达量，而部分对比模型并未获得这一输入。另有评论者（如 awongh、brunohaid）从认识论角度表示怀疑，认为在高层抽象上对细胞生物建模依赖过多假设，目前对细胞内部机制的理解仍然有限。这些是社区质疑和观点，不等同于已确认的结论。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/">CellGemma : Predicting cell responses to help accelerate cancer ...</a></li>
-<li><a href="https://www.youtube.com/watch?v=OMJP67YRNXc">CellGemma : Simulating how cells respond to drugs - YouTube</a></li>
-<li><a href="https://timesofindia.indiatimes.com/technology/tech-news/sundar-pichai-shares-how-googles-new-open-foundation-model-cellgemma-can-predict-way-human-cells-react-to-medicines-to-help-accelerate-cancer-research-says-tested-in-the-lab-those-drugs-/articleshow/136344558.cms">Sundar Pichai shares how Google &#x27;s new open foundation model ...</a></li>
+<li><a href="https://deepmind.google/models/gemma/cellgemma/">CellGemma — Google DeepMind</a></li>
+<li><a href="https://github.com/y12uc231/cellgemma-analysis">GitHub - y12uc231/cellgemma-analysis: Comprehensive analysis ...</a></li>
+<li><a href="https://www.ainvest.com/news/deepmind-free-cellgemma-shows-model-isn-moat-2612/">DeepMind&#x27;s Free CellGemma Shows the Model Isn&#x27;t the Moat</a></li>
+<li><a href="https://casrai.org/news/google-deepmind-cellgemma-cell-response-model-2026">Google releases CellGemma for cell research — CASRAI</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI for science`, `#computational biology`, `#Google DeepMind`, `#machine learning models`, `#cancer research`
+**标签**: `#AI for science`, `#cancer research`, `#DeepMind`, `#Gemma`, `#model evaluation`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Amazon 发布开放权重模型 Ergo，Bedrock 上低价高速运行](https://www.aboutamazon.com/amazon-ergo) ⭐️ 8.0/10
+### [亚马逊发布首个开放权重模型 Ergo](https://www.aboutamazon.com/amazon-ergo) ⭐️ 8.0/10
 
-Amazon 发布首个开放权重的模型 Ergo，权重托管在 Hugging Face 的 Amazon-FMR 组织下，同时在 Amazon Bedrock 上提供服务。据发布材料称，Ergo 在 Bedrock 上由 AWS Trainium3 承载，输出速度超过每秒 400 个 token；定价为每百万输入 token 1 美元、每百万缓存输入 token 0.03 美元、每百万输出 token 3 美元，并提供零数据保留和 Nitro System 零操作员访问。社区评论称其架构是常规 MoE 加标准注意力（8192 隐藏维度、262k 词表），并指出其许可证禁止修改权重以绕过安全对齐，因此对“开放权重”的定性存在争议。上述性能与基准表现来自发布/推广材料及社区说法，尚未独立验证。
+亚马逊于 12 月 1 日在 re:Invent 大会上发布首个自研开放权重模型 Ergo，总参数 1.1 万亿，采用 MoE 架构，每个 token 激活 550 亿参数，已上线 Amazon Bedrock，定价为每百万 token 输入 1 美元、输出 3 美元。亚马逊称其跑分在开放权重模型中排第一或第二，仅次于月之暗面的 Kimi，但仍落后于 OpenAI 和 Anthropic 的闭源模型；跑代码成本为 Claude Opus 5.5 的十分之一，比 Kimi K3.1 Pro 低 10%。不过评论者指出，其许可证禁止修改权重以关闭拒答，这使“开放权重”的定位受到质疑。
 
 hackernews · mtw14 · 12月1日 17:52 · [社区讨论](https://news.ycombinator.com/item?id=50718402)
 
-**「背景」** “开放权重”通常指模型训练后的权重可供下载，Ergo 也同时通过 Amazon Bedrock 以托管服务形式提供，用户可自行从 Hugging Face 获取权重部署。根据 AWS 文档，Amazon Ergo-1.0 的开放权重许可于 2026 年 12 月 1 日生效，允许免费使用模型权重和配置文件。
+**「背景」** Ergo 是亚马逊首个自研的开放权重模型，总参数 1.1 万亿，采用 MoE 架构、每 token 激活 550 亿参数，定位为面向企业智能体与软件工程的长程任务推理模型，并已上线 Amazon Bedrock。
 
-**「许可限制与使用条件」** 社区评论者指出，Ergo 的许可证禁止修改权重以绕过安全措施或模型对齐，因此打算基于权重做安全微调或去审查的开发者会受此条款约束。模型权重已在 Hugging Face 提供，并在 Bedrock 按每百万输入 token 1 美元、缓存输入 0.03 美元、输出 3 美元计价，适合需要 400 输出 token/s 的软件工程与代理工作流；自托管部署则需先评估许可与合规条件。
+**「影响」** 企业用户和开发者现在可以从 Hugging Face 下载 Ergo 的权重，也可以在 Amazon Bedrock 上调用它，调用价格为每百万 token 输入 1 美元、输出 3 美元。需要注意的是，亚马逊宣称的最高 2,200 输出 token/秒速度依赖仍处于有限预览阶段的 Trainium3SR 芯片；如果选择在自有基础设施上部署，使用者还需自行承担 1.1 万亿参数模型的推理成本。
 
-**「社区讨论」** 有评论者援引 Hugging Face 上的 LICENSE.md 指出，该许可证禁止使用或协助他人绕过安全措施与模型对齐，认为这不符合开放权重许可证的常见定义。另一位评论者认为模型架构相当常规，成功更多来自预训练与后训练强化学习；也有人看重其低价与速度，但表示基准和 400+ token/s 的说法仍需验证。
+**「社区讨论」** 评论者 peri-cl 指出，许可证的“禁止条款”不允许使用者修改权重来绕过安全措施，认为这按任何宽松的“开放”定义都算不上开放权重许可；charm137 则认为其架构相当“朴素”——8192 隐藏维度、262k 词表、标准 MoE 与常规注意力，并推测性能更多来自预训练和后训练强化学习。cmiles8 认为 AWS 靠卖算力赚钱、模型价值趋于零，这类“够用就好”的模型会挤压只出租算力的 Anthropic；A\_D\_E\_P\_T 引用其据称在 AWS Trainium3 上超过 400 输出 token/秒的数字，称若能成立将非常实用。这些跑分与速度说法来自评论者，而非独立验证。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://aws.amazon.com/products/ergo/">Open-Weight LLM - Amazon Ergo - AWS</a></li>
-<li><a href="https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0-license.html">Amazon Ergo Open-Weights License - Amazon Bedrock</a></li>
-<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/">Amazon Ergo open weight foundation model is now available on ...</a></li>
-<li><a href="https://aws.amazon.com/products/ergo/">Amazon Ergo : Fast, Low-Cost AI on AWS - AWS</a></li>
-<li><a href="https://huggingface.co/Ankushbl6/Ergo">Ankushbl6/ Ergo · Hugging Face</a></li>
+<li><a href="https://www.aboutamazon.com/amazon-ergo">Introducing Amazon Ergo: A fast, cost-effective open-weights ...</a></li>
+<li><a href="https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/">Amazon releases its first open-weight model, Ergo, to protect ...</a></li>
+<li><a href="https://www.business-standard.com/technology/tech-news/amazon-ergo-enters-open-weight-ai-race-with-1-1-trillion-parameter-model-126120200316_1.html">Amazon Ergo enters open-weight AI race with 1.1-trillion ...</a></li>
+<li><a href="https://explainx.ai/blog/amazon-ergo-open-weight-bedrock-trainium3-december-2026">Amazon Ergo Open Weights: Price, Speed, How to Try - explainx.ai</a></li>
+<li><a href="https://www.techtimes.com/articles/332002/20261202/amazon-ergo-open-weights-model-released-2200-tokens-per-second-requires-preview-only-amazon-chips.htm">Amazon Ergo Open-Weights Model Released: 2,200 Tokens per ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#open-weights models`, `#Amazon`, `#LLM licensing`, `#MoE architecture`, `#AI infrastructure`
+**标签**: `#open-weights models`, `#Amazon/AWS`, `#model licensing`, `#LLM benchmarks`, `#MoE architecture`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [AT Protocol 推出 Spaces 公测：为全公开网络引入私有与选择性共享数据](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/) ⭐️ 8.0/10
+### [ATProto 私密数据协议 Spaces 进入公测](https://atproto.com/blog/the-spaces-public-beta-is-now-live) ⭐️ 8.0/10
 
-Bluesky 使用的开放协议标准 AT Protocol 于 2026 年 12 月 1 日上线 Spaces 公开测试版，首次在该网络中引入私有与选择性共享的数据模型。此前在 AT Protocol 上发布的内容全部为公开，并被广泛镜像到整个公共网络；Spaces 则允许应用让用户把数据只分享给特定群体，规模可以从个人日志到数千甚至数百万人的社区。数据仍存放在用户自己的 PDS（个人数据服务器）上，其中免费的 Bluesky 托管服务 bsky.social 是最主流的选择；私有数据挂在某个 space 下，其他用户加入该 space 成为成员后，即获得从你的 PDS 读取这些数据的权限。Simon Willison 指出这更像是供开发者构建应用的平台，而非面向终端用户的功能，目前处于 beta 阶段。
+AT Protocol 的私密数据协议 Spaces 已进入公开测试阶段。此前通过该协议发布的内容均为公开数据，并会在公共网络中广泛镜像；Spaces 引入私密与选择性共享模型，允许用户在自己的 PDS（个人数据服务器，如 bsky.social）上托管私密数据，并授权某个“空间”的成员读取。官方将其定位为供开发者构建应用的平台能力，而非面向终端用户的功能，空间规模可从一个私人日记到数千乃至数百万人的社区。
 
-rss · Simon Willison · 12月1日 20:48
+hackernews · pfraze · 12月1日 19:07 · [社区讨论](https://news.ycombinator.com/item?id=50719485)
 
-**「背景」** AT Protocol 是 Bluesky 开发的开源社交协议，用户的帖子等数据存放在个人数据服务器（PDS）上，其中免费托管的 bsky.social 是最常用的实例；在此之前，协议上的公开活动会进入公共事件流，任何人都可抓取和镜像。Spaces 改变的是这一默认公开假设：私有数据仍保存在用户自己的 PDS 中，但读取权限被限定为某个空间的成员。
+**「背景」** ATProto 此前以公开数据为核心：发布到网络上的记录会被广泛镜像，因此私有帖子的访问控制在早期就被视为一个未解的问题。本次 Spaces 公测把此前社区讨论中的“共享私有数据”从提案推进为实际可用的协议能力，数据仍存放在用户自己的 PDS 中，并由“空间”的成员权限决定谁可以读取。
 
-**「影响」** Tangled 这类基于 AT Protocol 构建的代码协作平台此前只能托管公开仓库；社区评论认为，私有仓库是其推广所剩的少数障碍之一。Spaces 允许成员获授权从用户自己的 PDS 读取数据，为在 AT Protocol 上托管私有仓库提供了协议层面的可能性。不过 Spaces 目前仍是公开测试版，且定位为供开发者构建应用的平台，而非现成的终端功能，能否真正实现私有仓库的访问控制仍取决于具体实现。
+**「影响」** 对开发者而言，Spaces 使原本只能公开存储的 ATProto 应用可以支持受限群组读写，但访问权限取决于空间成员关系以及 PDS 对私密数据的处理方式，构建应用时需要围绕成员授权和密钥管理进行设计。已有用户在 alpha 阶段用 Spaces 为朋友群搭建简单应用，说明该能力已可实际使用；不过官方仍将其视为平台层功能，生态工具和成熟用例尚待建立。
 
-**「社区讨论」** Hacker News 评论者对此普遍持正面态度：capital\_guy 称自己已在 alpha 阶段用 Spaces 与朋友搭建小应用，并认为这会释放 atproto 的潜力；varun\_ch 则指出，若代码托管平台 tangled.org 能借此支持私有仓库，将消除其 adoption 的最后障碍之一。evbogue 提出另一种思路，主张用加密盒函数把密钥保存在本地、再将加密数据存到 ATProto 或任意服务器上，类似 Tahoe LAFS。这些均为个人观点与设想，并非已验证的能力。
+**「社区讨论」** 有评论者认为这是 ATProto 的重要进展，并提到自己在 alpha 阶段已用 Spaces 为朋友群开发简单应用；也有人推荐官方一份可视化指南，认为它清楚解释了空间的工作方式。另有评论提出替代思路：先用加密盒函数在本地保存密钥，再把加密后的数据存到 ATProto 或任意服务器上，并提及 Tahoe-LAFS 等方案。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://atproto.com/">AT Protocol</a></li>
-<li><a href="https://github.com/bluesky-social/atproto">GitHub - bluesky-social/ atproto : Social networking technology created...</a></li>
-<li><a href="https://tangled.org/docs/">Tangled Docs</a></li>
-<li><a href="https://tangled.org/docs/guides/repositories/">Repositories · Tangled Docs</a></li>
-<li><a href="https://docs.tangled.org/">Tangled docs</a></li>
+<li><a href="https://discourse.atmosphere.community/t/proposal-shared-private-data-for-social-posting/459">[Proposal] Shared private Data for social posting - WG Private Data ...</a></li>
+<li><a href="https://educatedguesswork.org/posts/atproto-firstlook/">First impressions of Bluesky&#x27;s AT Protocol</a></li>
 
 </ul>
 </details>
 
-**标签**: `#at-protocol`, `#bluesky`, `#decentralized-social`, `#privacy`, `#protocol-design`
+**标签**: `#ATProto`, `#protocols`, `#decentralized-social`, `#encryption`, `#open-source`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [DeepSeek 开源升腾平台 DeepInfer 推理代码](https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg) ⭐️ 8.0/10
+### [Astral 的 Python 类型检查器 ty 发布 1.0](https://simonwillison.net/2026/Dec/1/ty/) ⭐️ 8.0/10
 
-DeepSeek 开源了面向华为升腾平台的 DeepInfer 生产级推理代码，优化范围涵盖核心算子、通信与内存管理、推理流程及任务调度。据该报道称，该系统已承接 DeepSeek V4.1 Flash 的大规模线上流量。在升腾 950DT-PC16 UBL128 机型上，线上平均输入长度为 98K Tokens，P50 首字时延为 277 ms，单流输出速度达 138 Tokens/s；按闲时价格折算，单卡每小时收入为 118 元。上述性能与收入数字均为转述的厂商口径，尚无独立验证。
+Astral 开发的 Python 快速类型检查器 ty 已发布 1.0 版本，官方表示现在&quot;推荐在生产环境中使用&quot;。据 Astral 博客，ty 已成为 OpenAI 默认且部署最广的类型检查器，覆盖数百万行关键 Python 代码；OpenAI 内部迁移后中位速度提升 24 倍、峰值内存占用下降 73%。ty 内置对 Django 的支持，但需额外安装 django-types 包才能生效。上述性能数据来自 OpenAI 的迁移报告，属于采用方自述，未见独立测量。
 
-telegram · zaihuapd · 12月1日 12:34
+rss · Simon Willison · 12月1日 21:53
 
-**「背景」** DeepSeek 此前主要通过 API 对外提供模型服务，DeepInfer 则是把其自用的推理引擎公开：据外部报道，代码以 Apache-2.0 许可证发布在 GitHub，首日仅支持 Nvidia Blackwell（SM100）与华为升腾 950 两类平台，较早的 Hopper 等显卡不在支持列表内。升腾 950DT 属升腾 950 系列的型号，外部资料称其配备 144GB HiZQ 2.0 内存、4TB/s 带宽与约 1 PFLOPS 的 FP8 算力，并计划于 2026 年 8 月上线华为云；本次提到的 950DT-PC16 UBL128 即该平台上的具体机型配置。
+**「背景」** ty 是 Astral 推出的 Python 类型检查器，同时也提供语言服务器功能。GitHub 发布记录显示，2026 年 12 月 1 日发布的 1.0 是 ty 的首个稳定版本；该记录同时提到，这一版本相比此前 beta 发布公告说明了期间的改进与基准测试情况。Astral 博客列表也把 ty 1.0 描述为已稳定并可供生产使用的版本。
 
-**「对升腾部署者的实际影响」** 对使用华为升腾集群部署大模型的团队而言，可直接参考这套代码中的算子优化、通信与内存管理、推理流程和任务调度实现。不过，98K 平均输入长度下的 277 ms P50 首字时延和 138 Tokens/s 单流输出均为厂商报告的特定机型（升腾 950DT-PC16 UBL128）数据，实际表现仍需在自有硬件与流量形态下验证。
+**「影响」** 使用 Django 的团队在采用 ty 前需额外安装 django-types 包，否则无法获得内置的 Django 类型支持；已在大型代码库上运行类型检查的团队可参考 OpenAI 报告的 24 倍中位加速与 73% 峰值内存下降来评估迁移收益，但这些数字来自单一采用方的自述。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://deyronlabs.com/en/news/deepseek-deepinfer-open-source-inference/">DeepSeek open - sources DeepInfer | Deyron Labs</a></li>
-<li><a href="https://agentspulse.github.io/tutorials/deepseek-deepinfer/">DeepInfer : DeepSeek &#x27;s Open Inference Engine | AgentsPulse</a></li>
-<li><a href="https://nikraz.com/news/deepseek-deepinfer-open-source/">DeepSeek releases its DeepInfer inference engine as open source</a></li>
-<li><a href="https://flopper.io/gpu/huawei-ascend-950dt">Huawei Ascend 950DT Specs: FP4, FP8, 144 GB | Flopper.io</a></li>
-<li><a href="https://mirrorfrog.com/en/docs/cards/huawei/ascend-950dt/">Huawei Ascend 950DT | AI 算力卡百科 | 252 款 AI 芯片规格对比</a></li>
-<li><a href="https://www.deepseek.com/en/news/deepseek-v4-1-flash/">DeepSeek | Introducing DeepSeek-V4.1-Flash: smarter, faster ...</a></li>
+<li><a href="https://astral.sh/blog/ty-1.0">ty 1.0: an extremely fast Python type checker and language server</a></li>
+<li><a href="https://github.com/astral-sh/ty/releases">Releases · astral-sh/ty · GitHub</a></li>
+<li><a href="https://astral.sh/blog">Blog | Astral</a></li>
 
 </ul>
 </details>
 
-**标签**: `#DeepSeek`, `#Huawei Ascend`, `#LLM inference`, `#open source`, `#AI infrastructure`
+**标签**: `#python`, `#type-checker`, `#astral`, `#open-source`, `#django`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [韩国全民 AI 服务 12 月 15 日上线，三大财团承建](https://www.yna.co.kr/view/AKR20261201099700017) ⭐️ 8.0/10
+### [OpenAI 公布网络安全模型 GPT-6.2 Cyber](https://x.com/OpenAI/status/2127923202923860274) ⭐️ 8.0/10
 
-韩国科技部宣布，国家级人工智能普惠项目“全民 AI”（모두의 AI）将于 12 月 15 日上线，面向全体国民免费、无限量开放，服务基于韩国本土大模型。科技部称其综合性能达到海外主流付费 AI 的 90%，但该数字为政府单方面说法，尚无独立验证。项目由 SK 电讯、KT 和 Kakao 三大财团承建，覆盖 46 项课题：SK 电讯提供免 App 的语音和短信接入以方便老年人，Kakao 接入 KakaoTalk，KT 联动 Daum 门户的搜索、比价、电商和房产服务。政府还计划引入“AI 消费券”和“AI 数据红利”，按用户选择量向企业分配收益，并奖励优质内容创作者。
+12 月 2 日，OpenAI 公布网络安全模型 GPT-6.2 Cyber，称其网络安全能力更强、Token 使用效率更高。符合条件的客户可通过 OpenAI API、Codex 和 Amazon Bedrock 提前使用该模型。作为扩大与 AWS 合作的一部分，OpenAI 将为关键服务行业的网络安全项目提供总额最高 2500 万美元的 AWS 云服务额度。上述信息来自对 OpenAI X 帖子的简短转述，具体技术指标、客户资格条件和额度发放细则尚未披露，也未见独立验证。
 
-telegram · zaihuapd · 12月2日 00:31
+telegram · zaihuapd · 12月2日 02:10
 
-**「背景」** “全民 AI”是韩国政府主导的全国性 AI 普惠计划，与通常由企业面向消费者收费提供的生成式 AI 服务不同，它强调免费、无限量以及多入口可达。项目选用本土大模型而非海外模型，并与韩国主要电信和互联网平台既有入口（短信、KakaoTalk、Daum）绑定，以降低使用门槛。
+**「背景」** OpenAI 与 AWS 此前在 re:Invent 2026 上宣布扩大合作，Amazon Bedrock 上的 OpenAI 托管智能体（Amazon Bedrock Managed Agents for OpenAI）已进入公开预览，用于帮助团队构建可在长任务中保持上下文的智能体。此次 GPT-6.2 Cyber 是该合作下的进一步动作：OpenAI 称其在网络安全任务上表现更强、Token 使用更省，但俄媒报道指出 OpenAI 尚未给出该模型在 Bedrock 上的具体上线日期。
 
-**「影响」** 对韩国用户而言，服务上线后可通过短信、KakaoTalk 或 Daum 门户等已有渠道免费使用 AI，无需安装独立 App，老年用户和低数字素养群体是明确受益对象。对承建的三大财团来说，服务入口与自身平台绑定，可能影响其在消费者 AI 市场的用户触达；而“AI 消费券”和“AI 数据红利”的具体分配规则尚未公布，企业收益与创作者奖励如何落地仍待观察。
+**「影响」** 对符合条件的客户而言，该模型同时在 API、Codex 和 Amazon Bedrock 提供，意味着可在现有开发或 AWS 托管环境中评估其网络安全用途，而不必单独接入新平台；但资格条件未公开，实际可用范围仍不明确。
 
-**标签**: `#AI policy`, `#South Korea`, `#large language models`, `#consumer AI`, `#telecom`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://openai.com/index/openai-aws-reinvent-2026/">OpenAI and AWS expand partnership at re:Invent | OpenAI</a></li>
+<li><a href="https://www.hardwareluxx.ru/news/software/browser-und-internet/60975-openai-i-aws-rasshiryayut-sotrudnichestvo-gpt-6-cyber-stala-dostupna-cherez-amazon-bedrock.html">OpenAI и AWS расширяют сотрудничество: GPT - 6 Cyber стала...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI security`, `#OpenAI`, `#cybersecurity`, `#Amazon Bedrock`, `#model release`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [C++ 在工具链、包管理和依赖管理上亟需追赶](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast) ⭐️ 7.0/10
+### [中科院空天院完成 1 Tbps 激光通信下行实验](https://www.ithome.com/1/035/627.htm) ⭐️ 8.0/10
 
-资深 C++ 开发者 Vinnie Falco 发表《C++ needs to catch up》，认为 C++ 在工具链、包管理和依赖管理方面落后，构建系统、跨库版本兼容和二进制依赖场景中的摩擦尤为突出。文章引发 300 多条评论，讨论集中在 CMake 与 Abseil 等依赖的版本检测冲突、vcpkg 的改进与采用不足，以及 Rust 是否正在取代 C++。该文属于观点与分析，不是语言标准或工具的新发布，文中主张尚未对应任何已落地的官方变更。
+中国科学院空天信息创新研究院联合多家单位，在中国遥感卫星地面站密云站完成超高速率激光通信实验，最高实现下行 1 Tbps，并称刷新国内激光通信速率纪录。实验在较强大气湍流条件下进行，实现小时级稳定零误码通信，传输效率稳定在 95%以上。研究团队表示，该方案可为遥感卫星和 6G 卫星网络提供 Tbps 级高速通信技术方案。上述结果来自研究团队公布，尚未见独立验证，链路距离和误码测试方法等细节也未披露。
 
-hackernews · simonask · 12月1日 08:18 · [社区讨论](https://news.ycombinator.com/item?id=50712143)
+telegram · zaihuapd · 12月2日 10:40
 
-**「背景」** C++ 长期没有统一的官方包管理器，第三方库通常通过 CMake、Conan、vcpkg 或手工 vendoring 集成。同一项目里不同依赖对 C++ 标准版本和标准库类型的要求不一致时，容易出现编译失败或运行时崩溃。
+**「背景：Tbps 级星地激光通信尚无成熟工程方案」** 星地激光通信以激光束替代射频链路传输数据，理论上带宽远高于传统微波，但受大气湍流、云层和瞄准跟踪精度影响，长距离稳定传输一直是工程难点。据同一报道，Tbps 级星地激光通信技术目前国内外尚无成熟的工程技术方案，是激光通信领域的重点攻关方向，此次实验正是在这一空白上给出的国内验证结果。
 
-**「影响」** 对需要链接二进制库的团队，依赖解析和版本兼容问题可能把原本几十分钟的集成工作拉长到数天。评论中提到的 std::string\_view 与依赖自带版本检测冲突导致 segfault，就是这类风险的直接例子。在工具链统一之前，团队需要为每个第三方依赖固定版本，并保留可复现的构建脚本。
+**「影响」** 若该方案能在实际星地链路上复现，遥感卫星可在单次过境窗口内下传更多原始观测数据，减少对星上压缩和分批回传的依赖，6G 卫星网络也多了一条 Tbps 级下行候选路径；其实用性仍取决于更大链路距离和不同天气条件下能否保持零误码与高效率。
 
-**「社区讨论」** 有评论者以在金融行业五年维护 C++ 的经历佐证文章观点，称简单任务常因深层依赖的版本检测问题演变成数小时甚至数天的 CMake 调试。另一派认为 C++ 的衰退不可避免，AI 让用 Rust 新写代码和重写 C++ 代码都更容易，但惯性还会延续十年以上。也有人指出 C 面临同样问题，并主张应标准化 API 与行为而非库，同时肯定 C++ 在通用异步 I/O 上的尝试。
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.ithome.com/1/035/627.htm">面向 6G 卫星网络，我 国 完成 Tbps ...</a></li>
 
-**标签**: `#C++`, `#build systems`, `#package management`, `#programming languages`, `#Rust`
+</ul>
+</details>
+
+**标签**: `#laser communication`, `#satellite networks`, `#6G`, `#remote sensing`, `#optical wireless`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [Claude 五分钟缓存与 GPT 三十分钟缓存：暂停的代价](https://www.requesty.ai/blog/claude-5-minute-prompt-cache) ⭐️ 7.0/10
+### [小米发布具身多视角模型 Xiaomi-Robotics-U1](https://card.weibo.com/article/m/show/id/2309405371737000247323) ⭐️ 8.0/10
 
-该文章分析 Claude API 的 5 分钟提示缓存与 GPT 的 30 分钟缓存在开发者工作流停顿时的成本差异。评论者指出，Anthropic 在订阅方案中为 Claude Code 主对话默认使用 1 小时缓存，子代理则默认 5 分钟，用户可在 Claude 设置文件中将二者强制设为 5 分钟或 1 小时；若按 API 价格付费，缓存时长对成本的影响更值得关注。文章描述的 keep-alive 做法是每隔约 4.5 分钟以 max\_tokens=0 重发最后一次请求，让 API 读取缓存前缀并重启计时器，作者称在其回放中按会话深度限制 keep-alive 可将 Claude 编程账单净削减约 8% 至 9%。
+小米于 12 月 2 日发布具身智能模型 Xiaomi-Robotics-U1，将多视角生成与编辑统一到一个模型中，支持迁移、替换、添加、移除、移动五类操作。小米称，在自建评测集上，该模型的总分、指令遵循和多视角一致性三项得分最高。小米还表示，在每项仅有 1—8 小时真实示范数据时，用编辑数据训练 Xiaomi-Robotics-1，未见环境中五项任务的平均成功率从 11.1%升至 82.2%。上述结果均为小米在自建评测集上的宣称，来源未给出模型版本、技术细节或独立验证。
 
-hackernews · danvdb · 12月1日 16:27 · [社区讨论](https://news.ycombinator.com/item?id=50717029)
+telegram · zaihuapd · 12月2日 11:42
 
-**「背景」** 据分析文章与社区讨论，Anthropic API 的提示缓存默认约 5 分钟，OpenAI 则为 30 分钟；Claude 另提供 1 小时缓存，写入成本约为 5 分钟版本的 2 倍。缓存计价也因厂商而异，例如 Anthropic 的 5 分钟缓存写入按输入价格的 1.25 倍计费，因此同一前缀被复用的次数决定了缓存是否划算。
+**「背景」** 具身智能模型通常需要大量真实机器人示范数据，而单一视角的观测难以覆盖操作过程中的遮挡与空间关系，因此多视角生成与编辑被视为扩充训练数据的可行途径。小米此次将迁移、替换、添加、移除、移动五类编辑操作统一进一个模型，并以编辑数据训练下游策略 Xiaomi-Robotics-1；其“未见环境五项任务平均成功率从 11.1% 升至 82.2%”来自小米自建评测集与自家训练流程，尚缺独立复现。
 
-**「影响」** 对按 API 计费的开发者来说，超过 5 分钟的编译、测试或等待会打断缓存复用并改变实际成本；订阅用户默认获得更长的主对话缓存，但仍需注意子代理的 5 分钟时限。若采用文中所述的 keep-alive 方式，需自行控制重发频率和次数上限，避免额外请求反而增加开销。
+**「影响」** 对机器人研发者而言，这一宣称的关键含义是：在真实示范数据很少（每项 1—8 小时）的情况下，可用多视角编辑生成的数据补充训练，并可能提升模型在未见环境中的任务成功率；但该效果目前仅来自小米自建评测集，实际迁移到自有机器人平台前仍需自行复现验证。
 
-**「社区讨论」** 有评论者认为 Anthropic 仅提供 5 分钟 API 缓存很奇怪，因为编译、测试等命令常超过 5 分钟，而订阅方案使用 1 小时缓存，说明更长的缓存对多数用户更经济。另有评论者补充了订阅方案下 Claude Code 的默认缓存时长及可配置选项，并提醒按 API 付费者应密切关注缓存策略。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.requesty.ai/blog/claude-5-minute-prompt-cache">Claude 5 - minute prompt cache vs GPT 30-minute cache ... | Requesty</a></li>
-<li><a href="https://llmcostlab.com/articles/llm-prompt-caching-prices-compared-2026/">LLM Prompt Caching Prices Compared (2026) | LLM Cost Lab</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50717029">Claude 5 - minute prompt cache vs GPT 30-minute... | Hacker News</a></li>
-
-</ul>
-</details>
-
-**标签**: `#prompt caching`, `#LLM APIs`, `#Claude`, `#GPT`, `#cost optimization`
+**标签**: `#embodied-ai`, `#multi-view-generation`, `#robotics`, `#model-release`, `#xiaomi`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [GTA 6 版权争议：DMCA 滥权与自托管 Git 讨论](https://blog.dera.page/posts/gta-6-weaponization-of-copyright/) ⭐️ 7.0/10
+### [TinyGo 0.45.0 发布，改进 macOS 与 JS/WASM 支持](https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0) ⭐️ 7.0/10
 
-一篇博客文章以《GTA 6》相关的版权与 DMCA 删除通知为切入点，讨论版权机制如何被当作武器使用；Hacker News 上的讨论则转向自托管 Git forge 以及删除通知滥用问题。该文更接近评论而非深度技术报道，分析摘要也指出它缺少突破性技术新意；现有材料未提供可核实的删除通知细节、涉事仓库名称或处理结果。
+TinyGo 0.45.0 已发布，官方将其描述为改进了 macOS 与 JS/WASM 支持，并扩大了第三方库兼容范围。一位参与该版本的临时贡献者表示，其夏季工作集中在让 macOS 和 JS/WASM 平台运行良好，以及让 BubbleTea 兼容 TinyGo，后者在发布前一天刚刚合并。官方博客文章题为《TinyGo 0.45: reflect on this》，但现有材料未提供逐项变更清单或具体兼容性数据。
 
-hackernews · Mubelotix · 12月1日 21:01 · [社区讨论](https://news.ycombinator.com/item?id=50720975)
+hackernews · iaaan · 12月2日 03:49 · [社区讨论](https://news.ycombinator.com/item?id=50724771)
 
-**「背景：Take-Two 针对 GTA 6 非官方 PC 移植的 GitHub 清理」** 这篇博客讨论的版权与 DMCA 争议，直接源于 Take-Two Interactive 在 2026 年 12 月对 GitHub 上非官方 GTA 6 PC 移植项目发起的批量下架。据搜索结果，此次行动导致约 7,900 个仓库被移除，涉及 VIctory 等热门项目及其分支；另有报道提到 2026 年 11 月 24 日针对 Project Leonida 的下架使一个包含 3,007 个 GitHub 仓库的网络被禁用，GitHub 的 DMCA 仓库也在 2026 年 12 月 1 日存档了相关通知。这些数字来自外部报道，彼此并不完全一致，具体范围仍应以官方通知为准。
+**「背景」** TinyGo 0.45.0 是 0.44.0 之后的版本更新。据外部报道，该版本包含 560 多个提交，是 TinyGo 迄今改动规模最大的一次发布，并将最低编译要求提高到 Go 1.26 或更新版本；同时 reflect 包新增 StructOf、FuncOf 等能力。
 
-**「影响」** 对依赖 GitHub 等托管平台保存代码的开发者，评论者给出的具体做法是：看到感兴趣的仓库就立即在自建 Git 基础设施（如 Gitea、Forgejo 或简单 git HTTP）上做完整检出并修改远程地址，以便在删除通知后仍能访问；有评论者称这一习惯已让其避免了至少六七次因下架而失去项目访问权的情况。
+**「实际影响」** 对嵌入式与 WASM 开发者而言，macOS 工具链和 JS/WASM 目标的改进意味着在 Mac 上为浏览器或微控制器构建 Go 程序可能更顺畅；BubbleTea 兼容性的合并则让依赖该 TUI 库的终端应用有望直接由 TinyGo 编译。不过项目 README 的非目标仍明确 TinyGo 不保证能编译任何 Go 程序，采用前应针对具体依赖验证兼容性。
 
-**「社区讨论」** 有评论者以曾代表雇主滥用 DMCA 的经历指出，虚假声明没有惩罚，而服务商若不删除反而可能承担巨额责任，因此“先删后问”的激励是结构性的。另有评论者认为 GitHub 在法律上必须先行下架并等待反通知，并怀疑其 DSA 申诉难以走通；也有人区分“分发盗版二进制”与“分发让用户在自己硬件上运行已购程序的代码”，认为后者在精神上不算盗版，但预计会引发法律拉锯。
+**「社区讨论」** 有评论者称赞 TinyGo 在 Raspberry Pi Pico 项目上比 C 版 Pico 工程更易用，并希望能通过 .tgo 扩展名或 go.mod 中的 compiler tinygo 指令更清晰地区分普通 Go 与 TinyGo 项目。另一位评论者则指出 README 的非目标表述含糊，难以判断 TinyGo 对具体程序的实际支持边界。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.youtube.com/watch?v=ZMR4brcwNqk">Why Isn&#x27;t GTA 6 on PC Yet? The Real Story - YouTube</a></li>
-<li><a href="https://github.com/github/dmca/blob/master/2026/12/2026-12-01-take-two-10.md">dmca /2026/12/2026-12-01- take -two-10.md at master · github / dmca</a></li>
-<li><a href="https://vgtimes.com/gaming-news/176450-take-two-takes-down-victory-and-other-unofficial-gta-6-pc-ports-about-7900-github-repositories-removed.html">Take-Two Takes Down VIctory and Other Unofficial GTA 6 PC Ports...</a></li>
+<li><a href="https://daily.dev/posts/tinygo-0-45-0-released-s8pgmpe5e">TinyGo 0.45.0 Released - daily.dev</a></li>
+<li><a href="https://www.navsplace.net/tinygo-0-45-0-biggest-release-20261202/">TinyGo 0.45.0 is its biggest release yet - Navsplace</a></li>
 
 </ul>
 </details>
 
-**标签**: `#copyright`, `#dmca`, `#open-source`, `#self-hosted-git`, `#gaming`
+**标签**: `#tinygo`, `#go`, `#wasm`, `#embedded`, `#compilers`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [Datasette 1.0a46 支持浏览器端超大 CSV 导入](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) ⭐️ 7.0/10
+### [“苦涩教训”正在重塑 AI 软件工厂](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) ⭐️ 7.0/10
 
-Datasette 1.0a46 新增任意大小的 CSV/TSV 导入能力：浏览器上传工具会在本地流式读取并解析文件，再分批发送到 Datasette 的 insert API，而不是一次性把整个文件交给服务器。作者 Simon Willison 在演示视频中用数秒导入了 26,000 行 iNaturalist 观测数据。该版本于 2026 年 12 月 1 日发布，仍属 1.0 的 alpha 预发布版本。
+这篇观点文章把“苦涩教训”（bitter lesson）套用到 AI 辅助软件开发上，主张更强的模型和更好的工具会削弱精心手工搭建的复杂工作流（例如详细规格说明与审查代理流水线）的价值。文章称 Opus 5.5 行文更简洁、决策能力接近“Fable”而成本更低，并认为 Gemini 已远离前沿；但这些都只是作者判断，文中没有给出可复现的测量。
 
-rss · Simon Willison · 12月1日 23:59
+hackernews · adtovkat · 12月2日 11:52 · [社区讨论](https://news.ycombinator.com/item?id=50727922)
 
-**「背景」** Datasette 是 Willison 的开源数据发布与探索工具，此前通过浏览器上传 CSV 受限于文件大小和请求方式。Willison 表示今年积累了不少未充分说明的新功能，因此从 12 月起以“圣诞倒数日历”形式每天发布一个短视频，介绍 Datasette 或其插件生态的新特性，本次是第一天。
+**「背景：苦涩教训与 AI 工厂」** “苦涩教训”源自 Sutton 对 AI 研究的总结：长期看，依靠扩大算力与通用学习方法，往往胜过把人类领域知识手工嵌入系统。该文的作者把这一论点从模型训练延伸到 AI 辅助软件开发，认为提示工程、规格驱动开发、循环工程乃至“软件工厂”等流程，都会被更大、更强的模型所超越；他同时强调这一判断主要适用于前沿模型，对 27B 级别的模型仍另当别论。
 
-**「影响」** 对需要把大型 CSV/TSV 导入 Datasette 的用户来说，解析工作转移到浏览器端并分批写入，使文件大小不再受单次上传限制；演示中还展示了导入后用分面分析数据，以及选择、重排列的全新界面。由于这是 alpha 版本，使用前应留意预发布版本可能带来的兼容性与稳定性问题。
+**「对实践者的影响」** 对使用 AI 编程代理的团队而言，这篇文章提出的取舍是：与其继续投入编写详尽规格和搭建审查代理流水线，不如先评估更强调试模型本身加简单脚手架能否在自身任务上达到同等质量。评论者提供的反例说明这一取舍并不普适——lapestenoire 指出复杂领域问题仍需要人类提供上下文并就方案达成一致，EdwardDiego 报告 Claude Code 在复杂任务中仍会自动启动多个审查代理。因此在据此削减现有流程前，应在具体的复杂任务上做对比验证，而不是把文章的观点当作已证实的结论。
 
-**标签**: `#Datasette`, `#CSV import`, `#open source`, `#data tooling`, `#Simon Willison`
-
----
-
-<a id="item-tech-news-11"></a>
-### [英伟达发布太空计算平台 Kyber Galaxy，与 SpaceX 合作设计](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) ⭐️ 7.0/10
-
-英伟达发布面向太空数据中心的计算平台，核心是与 SpaceX 共同设计的 Kyber Galaxy 系统，基于 Vera Rubin NVL72，体积为地面版本的三分之一。英伟达表示，该系统计划搭载 SpaceX 的太阳能卫星进入近地轨道，用于处理卫星观测数据，并承接来自地面的 AI 推理任务。目前公布的信息仅为概要，尚无技术规格、发射时间表、性能数据或独立验证。
-
-telegram · zaihuapd · 12月1日 13:46
-
-**「背景」** Kyber Galaxy 是英伟达为轨道环境设计的空间级架构，把 Vera Rubin NVL72 的计算能力压缩进无电缆的紧凑机箱，并加入耐辐射、单粒子翻转恢复和低放气材料等特性。此前 Vera Rubin 平台面向地面数据中心部署，这次则被改造成适合近地轨道运行的形态，由 SpaceX 的太阳能卫星承载。
-
-**「影响」** 若计划落地，卫星观测数据的处理将可在轨道上完成，减少下传原始数据对带宽和地面站的依赖；地面 AI 推理任务也可分散到轨道节点执行。不过由于缺少功耗、散热、算力与发射安排等细节，实际可用性和运维方式仍待英伟达与 SpaceX 进一步公布。
+**「社区讨论」** 多位评论者质疑文章的核心论点：lapestenoire 认为“AI 让规格说明变得不必要”是离谱说法，复杂领域问题仍需人类提供上下文并达成共识；EdwardDiego 则指出 Opus 5.5 依然相当啰嗦，而且处理复杂任务时仍会派生多个 reviewer 代理。Garlef 以棋类引擎为例，称现代引擎经少量修改即可在 1997 年消费级硬件上击败卡斯帕罗夫和深蓝，说明“苦涩教训”可能只在中期成立。ksajadi 区分了为弥补模型短板而加的“rails”（计划、循环、审查）与真正的工作流，认为文章把两者混为一谈。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">NVIDIA Launches Vera Rubin NVL 72 Space Computing Platform in...</a></li>
-<li><a href="https://forklog.com/en/nvidia-and-spacex-develop-supercomputer-for-orbital-ai-data-centers/">Nvidia and SpaceX Develop Supercomputer for Orbital AI... | ForkLog</a></li>
+<li><a href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/">The Bitter Lesson Ate Your AI Factory - zmievsa.org</a></li>
+<li><a href="https://todayforai.com/en/items/art-73bcf965-2ac">The Bitter Lesson Is Eating Your AI Workflows | Today for AI</a></li>
 
 </ul>
 </details>
 
-**标签**: `#NVIDIA`, `#SpaceX`, `#space computing`, `#AI infrastructure`, `#Vera Rubin`
+**标签**: `#AI-assisted software development`, `#bitter lesson`, `#LLM agents`, `#software engineering workflows`, `#opinion`
+
+---
+
+<a id="item-tech-news-11"></a>
+### [Datasette 1.0a46 支持浏览器流式导入大 CSV](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) ⭐️ 7.0/10
+
+Simon Willison 宣布 Datasette 1.0a46 新增大型 CSV/TSV 导入功能：浏览器上传工具会在浏览器端流式读取并解析文件，再分批发送到 Datasette 的 insert API，因此可导入任意大小的 CSV 或 TSV 文件。该版本于 2026 年 12 月 1 日发布，Willison 在演示视频中用几秒钟导入了 26,000 行 iNaturalist 观测数据。视频还展示了用分面（faceting）分析数据，以及用于选择和重排列表列的新界面。目前该功能随 1.0a46 这一 alpha 版本提供。
+
+rss · Simon Willison · 12月1日 23:59
+
+**「背景」** Datasette 是 Simon Willison 开发的开源数据发布与探索工具。此前浏览器上传导入 CSV 时，文件大小受限于浏览器端一次性读取和单次 API 请求；1.0a46 改为在浏览器中流式解析并按批调用 insert API，才实现任意大小文件的导入。需注意这是 1.0 系列的 alpha 版本，并非稳定版。
+
+**「影响」** 对需要在 Datasette 中导入较大数据集的用户来说，导入不再受浏览器一次性读入整份文件所限，因为解析在客户端完成、写入按批调用 insert API。由于这是 1.0a46 alpha 版本的功能，使用者需要升级到该预发布版本才能试用。
+
+**标签**: `#Datasette`, `#CSV import`, `#open source`, `#data tooling`, `#browser streaming`
+
+---
+
+<a id="item-tech-news-12"></a>
+### [可灵 AI 与杜比合作，Kling 4.0 海外首发杜比视界视频生成](https://36kr.com/newsflashes/4094349732872706) ⭐️ 7.0/10
+
+可灵 AI 于 12 月 1 日晚宣布与杜比合作，称其全球率先将杜比视界引入 AI 视频生成工作流程。目前海外地区用户可通过 Kling 4.0 生成杜比视界视频，官方描述其效果为更亮的亮部、更深的暗部、更丰富的色彩和更生动的画面细节。来源未披露具体技术实现、模型改动、播放端兼容条件，也未说明中国大陆地区何时可用，因此这目前属于厂商宣布的能力，尚无独立验证。
+
+telegram · zaihuapd · 12月2日 02:48
+
+**「背景」** 杜比视界是杜比公司主推的高动态范围（HDR）影像格式，可呈现更高的亮部、更深的暗部和更广的色彩范围，此前主要用于专业影视制作与流媒体播放。可灵 AI 此前生成的是常规动态范围视频，此次合作把该 HDR 格式接入其生成流程，属于输出格式层面的扩展。
+
+**「对创作者工作流的影响」** 对使用 Kling 4.0 的海外创作者来说，可以直接在平台内生成带杜比视界的视频，无需再在后期单独进行 HDR 调色和格式转换。不过，目前国内用户还无法使用该功能；源内容也没有说明所生成视频兼容哪些播放设备、以何种格式导出，以及是否需要额外付费。因此，在接入前应先确认工作流兼容性。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://kling.ai/release-note/release-notes/Dolby_Vision">Kling AI Now Supports Dolby Vision, Taking Your Video to the ...</a></li>
+<li><a href="https://kling.ai/blog/kling-4-ai-video-model">Inside Kling 4.0: A Complete Guide to AI Video Creation</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI video generation`, `#Dolby Vision`, `#Kling AI`, `#HDR`, `#industry partnership`
+
+---
+
+<a id="item-tech-news-13"></a>
+### [美众院外委会公布黄仁勋闭门质询五点](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee) ⭐️ 7.0/10
+
+美国众议院外交委员会共和党于当地时间 12 月 1 日公布对英伟达 CEO 黄仁勋闭门质询的五项要点。黄仁勋称记不清对 Megaspeed 的芯片销量及停供原因，也不记得是否按安全许可要求申报婚外情。他表示不熟悉芯片的军事用途，相关判断交由美国政府；并称看过 AI 芯片走私报道，不否认存在走私。他还表示，出口合规与客户尽调由总法律顾问 Teter 负责，Teter 定于 12 月 2 日接受质询。
+
+telegram · zaihuapd · 12月2日 06:00
+
+**「背景」** 此次闭门质询发生在英伟达董事会一度要求黄仁勋卸任、不到两周后又恢复其职位的一段动荡期之后。据 12 月 1 日 CNBC 报道，黄仁勋在质询前的准备发言中称，他不认为 Megaspeed 高管 Alice Huang 是中国情报人员或间谍。CBS 新闻称，黄仁勋同意在面临传票威胁的情况下接受众议院外交委员会和众议院中国委员会的闭门记录质询。
+
+**「问责走向」** 黄仁勋将出口合规和客户尽调的责任归于总法律顾问，而 Teter 本人定于次日接受质询，这意味着委员会对英伟达芯片流向的追问可能转向具体合规执行环节。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html">Huang testimony: Nvidia CEO didn&#x27;t think Megaspeed exec. was spy</a></li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair">Jensen Huang tells lawmakers he doesn’t believe he... | The Guardian</a></li>
+<li><a href="https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-congress-senate-leadership-elections/">Jensen Huang &#x27;s House testimony draws criticism; Schumer wins...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI chips`, `#export controls`, `#NVIDIA`, `#US policy`, `#tech industry`
+
+---
+
+<a id="item-tech-news-14"></a>
+### [智谱上线 GLM-5.4 API，定价与 GLM-5.3 相同](http://z.ai/) ⭐️ 7.0/10
+
+12 月 2 日，智谱宣布 GLM-5.4 API 已上线，开发者可通过 Z.ai API 平台或合作伙伴渠道调用，价格与 GLM-5.3 相同。智谱称新模型采用 Loop Transformer 架构，模型性能有所提升。目前公布的信息未包含基准测试、能力细节或模型规格，性能提升属于厂商说法，尚无独立验证。
+
+telegram · zaihuapd · 12月2日 06:45
+
+**「背景」** 智谱的 GLM 系列此前已有 GLM-5.3，本次 GLM-5.4 沿用同一 API 定价。据智谱官方文档，GLM-5.4 是其首款基于 Loop Transformer 架构的旗舰模型，官方称其智能水平可与 2T–3T 参数级别的模型相当，并新增视觉理解能力，将编程能力扩展到视频制作、游戏开发、3D 建模和机械设计等场景（智谱称之为“泛 Coding”）。官方博客同时说明该模型仍存在一些局限。
+
+**「影响」** 对已在 GLM-5.3 上构建应用的开发者而言，定价不变意味着升级到 GLM-5.4 无需重新核算调用成本；但由于缺少公开基准和能力说明，在正式切换前应针对自身任务做对比测试，并确认所用合作伙伴渠道已同步提供该版本。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://docs.z.ai/guides/llm/glm-5.4">GLM-5.4 - Overview - Z.AI DEVELOPER DOCUMENT</a></li>
+<li><a href="https://docs.bigmodel.cn/cn/guide/models/glm-5.4">GLM-5.4 - 智谱AI开放文档</a></li>
+<li><a href="https://z.ai/blog/glm-5.4">GLM-5.4: Toward Generalized Coding with Our First Loop ... - z.ai</a></li>
+
+</ul>
+</details>
+
+**标签**: `#llm`, `#api-release`, `#zhipu`, `#model-upgrade`, `#ai-industry`
+
+---
+
+<a id="item-tech-news-15"></a>
+### [Proton 推出永久免费团队密码管理器 Proton Pass Basic，限 30 人](https://proton.me/business/blog/proton-pass-basic) ⭐️ 7.0/10
+
+Proton 推出 Proton Pass Basic，面向最多 30 人的团队，称永久免费且无需信用卡。该套餐包含一个共享保险库、内置双重验证验证器和 passkey 支持，登录凭证、笔记与银行卡数量不限，每位成员可创建 10 个隐藏邮箱别名。成员还可通过端到端加密链接分享登录凭证。
+
+telegram · zaihuapd · 12月2日 14:02
+
+**「背景」** Proton 以端到端加密的隐私服务著称，Proton Pass 是其密码管理器产品线。Proton 此次把团队共享保险库与加密凭证分享纳入永久免费的基础套餐，并明确面向最多 30 人的小团队；其官方说明和入门文档都强调替代在电子表格或 Slack 中明文传递密码的做法。
+
+**「影响」** 对小团队和注重隐私的组织而言，这一免费层级把团队凭证共享纳入端到端加密方案，且不设凭证数量上限；但仅提供一个共享保险库，若团队需要按项目或部门划分访问权限，需评估是否升级付费层级。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://proton.me/business/blog/proton-pass-basic">A free business password manager for small teams | Proton</a></li>
+<li><a href="https://proton.me/support/pass-basic-get-started">How to get started with Proton Pass Basic</a></li>
+
+</ul>
+</details>
+
+**标签**: `#password manager`, `#security`, `#privacy`, `#Proton`, `#team collaboration`
 
 ---
 
 ## 全球芯片
 
 <a id="item-chip-news-1"></a>
-### [企业文件显示近 400 台受限英伟达 AI 服务器流向与 Alice Huang 关联的中国公司](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f68944a764df8880fe07ae195e758&amp;url=https%3a%2f%2fwww.nytimes.com%2f2026%2f12%2f01%2fbusiness%2fnvidia-china-ai-chips.html&amp;c=2884472403900614978&amp;mkt=en-us) ⭐️ 8.0/10
+### [美司法部传唤英伟达协助追查可能流入中国的芯片](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a440ac4d469b453a639d649419&amp;url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fnvidia-falls-3-doj-subpoenas-145812238.html&amp;c=6302594531024508776&amp;mkt=en-us) ⭐️ 8.0/10
 
-企业登记文件显示，近 400 台搭载英伟达部分最强 AI 芯片的服务器最终流向了与 Alice Huang 及其家族有关联的中国公司。报道未披露具体芯片型号、交付时间，也未给出任何法律或监管认定，因此目前只能确认文件所记载的流向，尚不能确认相关交易是否违反出口管制。这一披露把受限英伟达芯片经第三方渠道流入中国实体的问题具体化为可核查的服务器数量与关联方。
+美国联邦检察官已向英伟达发出传票，要求其协助追踪可能已流入中国的芯片；英伟达首席执行官黄仁勋本周将就此面对参议院质询。消息传出后英伟达股价下跌约 3%，同期英特尔股价也下跌约 3%，尽管报道称英特尔的定制芯片业务年化营收已突破 50 亿美元。报道未披露传票的具体范围、法律依据、发出时间或涉及的芯片数量，因此目前只能确认这是一项正在推进的调查行动，而非已作出的处罚或裁决。
 
-rss · Bing News - NVIDIA and China · 12月1日 10:37
+rss · Bing News - China chip policy · 12月2日 06:58
 
-**「背景」** 路透社 11 月 25 日的报道依据中国央行信贷登记系统中的数十份备案文件，称与 Alice Huang 关联的企业登记了价值约 2.7 亿美元的 AI 服务器，用于获取贷款及其他融资，并提到她曾控制 Megaspeed。12 月 1 日《纽约时报》的报道则进一步指出，这些企业备案文件显示，近 400 台搭载英伟达最强 AI 芯片的服务器最终流向了 Alice Huang 及其家人关联的中国企业。两篇报道的侧重不同：前者聚焦备案登记的服务器金额与融资用途，后者聚焦芯片去向与出口管制疑点。
+**「背景：司法部近期向英伟达发出传票」** 据彭博社报道，美国有关部门正在加大对先进计算芯片可能走私至中国的审查力度，并在最近数周内向英伟达发出传票，要求其协助正在进行的刑事调查。此次传票的发出时点，与英伟达首席执行官黄仁勋本周将面对参议院质询、公司股价下跌约 3%同步出现。目前公开信息仅表明调查已进入刑事取证阶段，传票的具体范围、涉及芯片型号与数量均未披露。
 
-**「影响」** 若该流向得到进一步核实，它将成为评估英伟达对华出口合规与受限芯片转口风险的直接案例，并可能促使美国出口许可审查对最终用户与最终用途核查提出更严格要求。由于报道未说明芯片型号与交付时间，目前无法判断相关出货是否发生在特定性能门槛的管制生效之前或之后。
+**「影响」** 美国联邦检察官向 NVIDIA 发出传票、要求其协助追查可能流入中国的芯片，这使 NVIDIA 在对华出货环节承担额外的配合调查义务，需要就相关产品的流向提供记录与说明。报道未披露传票的具体范围、法律依据或涉及的数量，因此目前只能确认调查取证这一层，是否进一步收紧许可或出货尚无证据支持。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.reuters.com/business/finance/alice-huang-linked-firms-listed-270-million-ai-servers-china-records-show-2026-11-25/">Alice Huang-linked firms listed $270 million in AI servers in ...</a></li>
-<li><a href="https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html">Restricted Nvidia Chips Found at Firms in China Linked to ...</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-02/doj-sent-subpoenas-to-nvidia-for-help-in-chip-smuggling-probes">DOJ Sent Nvidia Subpoenas for Help in Chip Smuggling... - Bloomberg</a></li>
+<li><a href="https://247wallst.com/investing/2026/12/02/nvidia-falls-3-as-doj-subpoenas-it-in-china-chip-smuggling-probes-intel-slips-3-despite-topping-a-5b-custom-chip-run-rate-amd-dips/">NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#中美芯片合作`
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
 <a id="item-chip-news-2"></a>
-### [英伟达 Vera Rubin NVL72 在 Amazon EC2 正式可用](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/) ⭐️ 8.0/10
+### [英伟达 CEO 承认先进芯片流入中国，美国国会审查升温](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a440ac4d469b453a639d649419&amp;url=https%3a%2f%2fcoincentral.com%2fnvidia-ceo-admits-advanced-chips-reached-china-as-us-scrutiny-grows%2f&amp;c=13693010499837681203&amp;mkt=en-us) ⭐️ 8.0/10
 
-英伟达宣布，搭载 Vera Rubin 平台的 Amazon EC2 P7 UltraServers 与实例已在 AWS 上正式可用（general availability），其中包括 Vera Rubin NVL72 整机系统，面向模型训练、推理以及智能体 AI（agentic AI）工作负载。这意味着 AWS 客户可通过现有 AWS 服务获取英伟达最新一代加速计算基础设施。公告未披露具体算力规格、可用区域、定价或部署规模，因此尚不能判断实际投放容量。
+英伟达 CEO 黄仁勋确认，先进芯片已经流入中国；与此同时，美国国会议员正在审查出口管制政策及其国家安全风险。该报道未披露具体芯片型号、数量或时间线，也未说明这些芯片通过何种渠道进入中国、是否属于受管制产品。黄仁勋的表态属于企业高管对已发生事实的承认，并非新政策或新出货计划；美国方面的审查目前处于国会层面，报道未提及任何已颁布的新规或生效日期。
 
-rss · NVIDIA Newsroom · 12月1日 18:00
+rss · Bing News - China chip policy · 12月1日 23:12
 
-**「背景」** 该公告将 Vera Rubin 定位为英伟达最新的加速计算平台，说明在此次正式可用之前，该平台已以产品形式发布，而 EC2 P7 的编号显示它接续 AWS 既有的 P 系列加速实例族。公告本身并未披露上一代实例族的具体型号、Vera Rubin 在 AWS 的预览或有限可用阶段，也未说明更早的部署规模。
+**「背景」** 现有报道显示，黄仁勋的此番表态发生在周二美国国会的作证场合，议员们就其公司先进计算芯片是否被违规转运至中国提出质询。据《纽约时报》报道，在与中国有关联的企业服务器中发现的芯片主要为英伟达 H100 和 H200，这两款曾是训练前沿 AI 模型的全球主流产品，而按照现有出口规则，其中只有 H200 可以合法销往中国。这为当前争议划定了关键界线：争论的焦点并非是否有芯片进入中国，而是在 H100 被排除在对华合法出口之外的情况下，这些芯片如何到达相关企业。
 
-**「影响」** Vera Rubin NVL72 以 Amazon EC2 P7 UltraServers/实例形式进入正式可用状态，意味着 AWS 客户可通过现有 AWS 服务直接采购这一代加速平台，而不必等待自有部署或早期预览配额；但源内容未披露区域覆盖、定价、可售容量或部署规模，因此无法量化其对 AI 算力供给的实际增量。作为代际参照，此前 AWS 的 GB200 NVL72 以 P6e-GB200 UltraServer 形式按 36 或 72 块 GPU 的固定组合出售，折算约每加速器小时 10.582 美元，这可用于理解采购方式的变化，但并非 Vera Rubin 的官方报价。
+**「影响」** 这一承认把英伟达对华出货的实际流向置于国会审查之下，可能加大其向中国客户交付先进 AI 芯片时的合规与许可审查压力；但报道未给出涉及的具体产品、数量或管制条款，因此尚无法判断哪些芯片属于受限范围，也无法量化对英伟达中国收入的影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.spheron.network/blog/aws-p6e-gb200-pricing-2026-ultraserver-cost-vs-spheron-reser/">AWS GB200 NVL 72 Cost 2026: P6e-GB200 UltraServer Pricing vs...</a></li>
+<li><a href="https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls">Smuggling, leasing and stockpiling: how China sneaks... | The Guardian</a></li>
+<li><a href="https://www.nytimes.com/2026/12/01/business/nvidia-china-ai-chips.html">Restricted Nvidia Chips Found at Firms in China Linked to Alice Huang</a></li>
 
 </ul>
 </details>
 
-**标签**: `#英伟达`, `#AI 算力`, `#Vera Rubin`, `#云计算`, `#Amazon EC2`
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
 <a id="item-chip-news-3"></a>
-### [DeepSeek 开源升腾平台生产级推理代码 DeepInfer](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f689560274034937b7e90d225e380&amp;url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612023944883428.html&amp;c=14038508214437971105&amp;mkt=en-us) ⭐️ 7.0/10
+### [英伟达高管：AI 代理落地需专门的安全基础设施](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/) ⭐️ 8.0/10
 
-12 月 1 日晚，DeepSeek 宣布正式开源 DeepInfer 在华为升腾平台上的生产级推理代码。该开源版本对核心算子、通信与内存管理、推理流程与任务调度等环节进行了系统性优化。DeepSeek 未披露具体版本号、基准测试数据或实测性能指标，也未说明所支持的升腾芯片型号与配套软件版本。
+英伟达企业业务副总裁贾斯汀·博伊塔诺（Justin Boitano）在华盛顿特区举行的 NVIDIA GTC 大会上表示，把 AI 代理投入使用需要安全、可信的基础设施，英伟达正与合作伙伴一道为各行业构建这类系统。他称“代理是让 token 真正发挥作用的新应用”，并认为信任需要“专为代理构建的基础设施控制措施”。上述内容属于高管在会议上的方向性表态与合作意向，来源未披露具体产品名称、规格、交付时间或客户名单，也未涉及中国市场或出口管制内容。
 
-rss · Bing News - China domestic chips · 12月1日 16:00
+rss · NVIDIA Newsroom · 12月1日 22:23
 
-**「背景」** 此次并非 DeepInfer 首次开源：据技术博客梳理，DeepSeek 已于 2026 年 10 月 20 日以 Apache 2.0 协议开源生产推理引擎 DeepInfer，用于支撑 DeepSeek-V4.1-Flash，该版本基于 vLLM，支持 SM100 与升腾 950，但当时缺少 KV cache 与负载均衡能力。相比之下，本次 12 月 1 日开源的版本明确面向华为升腾平台，并系统优化核心算子、通信与内存管理、推理流程与任务调度，重点从通用引擎适配转向升腾平台的生产级落地。
+**「背景」** 英伟达此前已把 AI 代理的落地与企业级安全能力绑定推进。据搜索结果，2026 年 11 月 18 日的一则报道提到，英伟达 CEO 黄仁勋在主题演讲中阐述企业 AI 代理的发展前景，并把代理定义为多种能力的组合；约 7 天前的另一则内容则预告了由 Justin Boitano 参与的演示，展示一个“AI 安全代理”如何调查可疑日志激增。此次 Boitano 在 GTC Washington, D.C. 上提出“信任需要专为代理构建的基础设施控制”，是把这一方向进一步落到基础设施层面的表述，但来源未给出具体产品名称或发布时间。
 
-**「影响」** 此次开源面向升腾平台的推理软件栈，为国内开发者在华为算力上部署推理任务提供了可复用的生产级代码，覆盖算子、通信、内存与任务调度等此前通常需要自行调优的环节，有助于降低从英伟达软件生态迁移的成本。但由于缺少实测性能与兼容性说明，实际部署效果仍需验证。
+**「影响」** 这一表态目前只给出方向而非可交付成果：英伟达把代理安全控制作为企业级 AI 算力落地的前置条件，但未公布相关产品或时间表，因此对企业采购与部署节奏的实际影响仍待具体方案披露后才能判断。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.hubwiz.com/blog/deepinfer-deepseek-open-source-inference/">DeepInfer 开 源 拆解： DeepSeek 生 产 推 理 引擎里有什么、缺什么</a></li>
+<li>Building the Technology Foundation for Safe, Secure Agents | NVIDIA Blog</li>
+<li>Trust starts with clear boundaries for what agents can do. Join NVIDIA&#x27;s ...</li>
+<li>As agents take on more responsibility, how do we make them secure and ...</li>
 
 </ul>
 </details>
 
-**标签**: `#国产芯片`, `#华为升腾`, `#AI 算力`, `#英伟达`, `#推理软件栈`
+**标签**: `#英伟达`, `#AI 算力`, `#AI 代理`, `#安全基础设施`, `#行业合作`
 
 ---
 
 <a id="item-chip-news-4"></a>
-### [Claude API 审计：238 次调用 16 次拒答，均涉国产 AI 芯片](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f689560274034937b7e90d225e380&amp;url=https%3a%2f%2fwww.sohu.com%2fa%2f1108916796_128469&amp;c=10473900094434945654&amp;mkt=en-us) ⭐️ 7.0/10
+### [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/) ⭐️ 8.0/10
 
-一名 GitHub 用户于当地时间 11 月 27 日公开了针对 Anthropic 旗下 Claude 模型的 API 审计测试，称在 238 次 API 调用中有 16 次被模型明确拒绝，且这 16 次拒绝全部集中在中国 AI 加速器与国产机器学习框架相关任务上；对英特尔 Gaudi、AMD MI300X、谷歌 TPU 和亚马逊 Trainium 等海外 AI 芯片的同类任务则未出现明确拒绝。该结果是第三方用户审计，并非 Anthropic 官方确认的政策或已生效的规则，拒绝的具体触发条件和覆盖范围尚不明确。
+AWS has made Amazon EC2 P7 UltraServers and instances based on NVIDIA&\#x27;s Vera Rubin platform, including NVL72 systems, generally available for training, inference and agentic AI workloads.
 
-rss · Bing News - China domestic chips · 12月1日 09:18
+rss · NVIDIA Newsroom · 12月1日 18:00
 
-**「事件背景」** 此前有报道称，Anthropic 指控 16 家中国 AI 机构通过大规模采集 Claude API 输出蒸馏其模型（tool-1-3）。本次 GitHub 用户审计正是在这一背景下，首次以具体 API 调用数据呈现 Claude 对国产 AI 加速器及国产机器学习框架相关任务的拒绝分布。需要说明的是，这仍是一份单方第三方审计，Anthropic 未就此作出回应或确认存在相关策略。
-
-**「影响」** 若该审计结果具有代表性，使用 Claude 辅助开发国产 AI 芯片软件栈——例如为国产加速器适配或调试国产机器学习框架——的工程师可能在实际工作中遭遇拒绝，从而需转向其他模型或本地工具链；但这只是一名用户的测试结果，尚不足以说明 Anthropic 已对国产芯片相关任务设定成文限制，实际影响取决于拒绝的触发条件是否普遍。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.webpronews.com/anthropic-alleges-chinese-ai-labs-quietly-reverse-engineered-claude-to-build-their-own-models/">Anthropic Alleges Chinese AI Labs Quietly Reverse-Engineered ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#国产芯片`, `#AI 算力`, `#中美芯片合作`, `#Claude`, `#机器学习框架`
+**标签**: `#英伟达`, `#AI 算力`, `#Vera Rubin`, `#AWS`, `#GPU 加速计算`
 
 ---
 
 <a id="item-chip-news-5"></a>
-### [英伟达联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台](https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex) ⭐️ 7.0/10
+### [黄仁勋在国会听证前否认向可能转售芯片至中国的客户供货](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a340584197bfe1040ef1f8bc7f&amp;url=https%3a%2f%2fwww.cnbc.com%2f2026%2f12%2f02%2fjensen-huang-nvidia-chips-china-testimony.html&amp;c=17305834029191455246&amp;mkt=en-us) ⭐️ 7.0/10
 
-英伟达宣布推出「NVIDIA Space Computing」全栈加速计算平台，面向轨道数据中心，采用 Vera Rubin NVL72 架构，并包含名为 Kyber Galaxy 的 AI 基础设施，合作方为 SpaceX。该消息由英伟达新闻室于 2026 年 12 月 1 日发布，但公布内容未披露制程节点、内存或带宽规格、算力数字、部署时间表与产能，因此应视为已宣布的计划与产品方向，而非已交付产品或实测成果。目前尚不清楚该平台的具体部署规模、首发时间，以及英伟达与 SpaceX 在合作中的分工与商业条款。
+英伟达首席执行官黄仁勋在国会听证会前的发言中表示，公司没有向“任何其认为正在或将会把芯片转售或转运至中国”的客户出售受限芯片。部分国会议员则指控英伟达芯片确实被转运至中国，双方说法直接对立。现有信息未披露议员所指控的具体案例、涉及芯片型号或数量，也未显示本次听证产生任何新的出口管制规则或政策变更。
 
-rss · NVIDIA Newsroom · 12月1日 10:00
+rss · Bing News - NVIDIA and China · 12月2日 02:10
 
-**「背景」** 英伟达此次发布的 Kyber Galaxy 是将其 Vera Rubin NVL72 机架级算力装入经过空间环境认证的紧凑设计，官方称结合了耐辐射、单粒子翻转恢复与低放气材料，并采用无缆化架构。该平台由英伟达与 SpaceX 合作开发，将集成到计划运行于低地球轨道的 Starmind 卫星中。不过目前披露的信息仅限于平台定位与设计特性，尚无量产、发射时间表或算力与带宽的具体数字。
+**「背景」** 这一争议发生在英伟达对华销售受美国出口管制约束的框架下：公司此前获批向中国销售部分降低规格的型号，同时须对客户用途与货物流向承担合规审查责任。美国国会此前已就相关芯片是否经第三方渠道流入中国进行过多轮质询，本次听证会属于该监督进程的延续。
 
-**「影响」** 按第三方报道的说法，SpaceX 与 NVIDIA 计划在 2027 年部署采用太阳能持续供电和真空辐射散热的轨道 AI 数据中心；NVIDIA 的 Kyber Galaxy 平台将被集成进运行于低地球轨道的 Starmind 卫星。由于 NVIDIA 本次发布未给出星上算力规模、内存带宽、卫星数量或部署时间表，短期内地面 AI 算力的供给格局不会因此改变，实际效果取决于 2027 年部署节点能否兑现以及上述未披露参数。
+**「影响」** 此次听证的直接后果是，英伟达对华销售的客户尽职调查与终端用途核查将受到国会更严格的审视；若议员后续拿出具体的转运证据，可能推动美国商务部收紧许可条件或扩大受限型号清单，进而改变英伟达可对华出货的产品范围及相应收入。
 
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">NVIDIA Launches Vera Rubin NVL 72 Space Computing Platform in...</a></li>
-<li><a href="https://forklog.com/en/nvidia-and-spacex-develop-supercomputer-for-orbital-ai-data-centers/">Nvidia and SpaceX Develop Supercomputer for Orbital AI Data Centers</a></li>
-<li><a href="https://tecnocrypter.com/en/blog/spacex-nvidia-orbital-data-centers-space-computing-2026">Orbital Data Centers : SpaceX &amp; Nvidia Space Computing Alliance</a></li>
-<li><a href="https://forklog.com/en/nvidia-and-spacex-develop-supercomputer-for-orbital-ai-data-centers/">Nvidia and SpaceX Develop Supercomputer for Orbital AI Data ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#英伟达`, `#AI 算力`, `#Vera Rubin`, `#SpaceX`, `#轨道数据中心`
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
 <a id="item-chip-news-6"></a>
-### [英伟达 CEO 黄仁勋将赴国会访谈，为对华 AI 芯片销售辩护](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f68944a764df8880fe07ae195e758&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnvidia-s-huang-to-defend-china-chip-sales-amid-scandal%2far-AA2iCT2T&amp;c=12033018276033742284&amp;mkt=en-us) ⭐️ 6.0/10
+### [英伟达总法律顾问被指主导千万美元对华售芯游说](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a340584197bfe1040ef1f8bc7f&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnvidia-lawyer-ran-10-million-lobbying-push-for-chip-sales-to-china%2far-AA2iEK3U&amp;c=16149353849275117513&amp;mkt=en-us) ⭐️ 7.0/10
 
-据事先准备的发言稿，英伟达 CEO 黄仁勋将在周二的国会访谈中为该公司向中国销售 AI 芯片辩护，并就公司行为及他本人的相关质疑作出一系列否认。现有报道仅表明访谈已安排、发言稿已准备，未披露具体政策条款、销售数字、产品型号或已确认的结果，黄仁勋的辩护与否认内容尚未在公开场合实际陈述。
+据聚合报道，英伟达总法律顾问 Tim Teter 被指主导了一场约 1000 万美元的游说行动，目的是扩大对华芯片销售；消息人士称他每天多次与政府官员通话，其中包括 Howard Lutnick。该报道仅引述未具名消息人士，未说明游说是否改变了任何出口管制规则、是否获得许可证批准，也未列出具体获批产品或出货安排，因此目前只能视为媒体披露的游说活动，而非已经落地的政策结果。
 
-rss · Bing News - NVIDIA and China · 12月1日 06:24
+rss · Bing News - NVIDIA and China · 12月1日 17:29
 
-**「背景」** 此次是黄仁勋本周在国会山接受的系列质询中的首场，形式为闭门听证，由美国众议院外交事务委员会和“中国问题特别委员会”参与，这也是议员们首次有机会就英伟达对华 AI 芯片销售及其公司行为直接追问黄仁勋。据 Axios 报道，这场闭门听证对这位处境艰难的 CEO 及其公司而言，是本周在国会山的一系列考验之一。
+**「背景」** 在本次报道之前，英伟达对华芯片销售已长期受到美国出口管制约束：其面向中国市场的 AI 加速器需在获得许可的前提下出货，相关规则的具体范围和审批节奏由美国政府决定。此次报道称，英伟达总法律顾问 Tim Teter 牵头开展规模约 1000 万美元的游说行动，并频繁与包括 Howard Lutnick 在内的政府官员沟通，目标是扩大对华芯片销售；但来源未说明该游说是否促成任何许可发放或规则调整。
 
-**「影响」** 此次国会访谈把英伟达对华 AI 芯片销售直接置于审查之下；但报道未提及拟议或已实施的新出口限制，因此目前无法判断英伟达的对华出货或许可安排是否受到影响，实际后果取决于访谈中及之后是否出现具体的政策或执法动作。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.axios.com/2026/12/01/jensen-huang-hearing-capitol-hill">Nvidia&#x27;s Huang to defend China chip sales amid scandal - Axios</a></li>
-<li><a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html">Nvidia’s Jensen Huang says he didn’t believe Alice Huang was ...</a></li>
-
-</ul>
-</details>
+**「影响」** 若报道所述游说规模和接触频率属实，其直接作用对象是美国对华 AI 芯片出口许可的决策过程，而非已生效的规则变更；在报道未给出许可结果的情况下，英伟达对华可售产品范围与相关收入仍受现行出口管制约束，尚不能据此判断出货会放宽。
 
 **标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
 <a id="item-chip-news-7"></a>
-### [纽约时报审查称英伟达在走私担忧下照常推进对华业务](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f68944a764df8880fe07ae195e758&amp;url=https%3a%2f%2fwww.nytimes.com%2f2026%2f12%2f01%2ftechnology%2fnvidia-huang-china-warning-signs.html&amp;c=10998283946532949226&amp;mkt=en-us) ⭐️ 6.0/10
+### [黄仁勋宣誓承认英伟达 AI 芯片流入中国，推翻此前否认](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a340584197bfe1040ef1f8bc7f&amp;url=https%3a%2f%2fwww.bloomberg.com%2fnews%2farticles%2f2026-12-02%2fjensen-huang-admits-nvidia-ai-chips-were-diverted-to-china&amp;c=9203262135672717627&amp;mkt=en-us) ⭐️ 7.0/10
 
-《纽约时报》的一项审查报道称，随着对中国芯片走私的担忧升温，英伟达（NVIDIA）仍将业务照常推进置于美国旨在限制中国的政策之上。所给摘要只提供了这一总体定性，未列出具体调查发现、涉及的产品型号、时间、数字或政策条款。因此目前可以确认的仅是该媒体作出的一项审查性判断，而非监管机构的裁定或已公布的调查结论。
+彭博社 12 月 2 日报道，英伟达首席执行官黄仁勋在宣誓作证时承认，公司备受追捧的 AI 芯片被转运进入中国，这与其多年来否认存在违反美国贸易管制行为的立场相反。报道未披露转运发生的时间、涉及的具体芯片型号、数量规模，也未说明美国执法部门是否已据此启动调查或处罚。由于信息仅来自一段简短的报道摘要，该承认所覆盖的产品范围和法律责任后果目前仍不清楚。
 
-rss · Bing News - NVIDIA and China · 12月1日 02:04
+rss · Bing News - NVIDIA and China · 12月2日 01:26
 
-**「背景」** 这一报道建立在美方持续收紧对华 AI 芯片出口管制、并对经由第三国或中间商转口的渠道加强执法的背景之上。此前多家媒体报道的焦点是相关客户与中国的关联以及英伟达内部合规流程，而本次《纽约时报》的审查报道进一步把矛头指向公司在警示信号出现时的处置方式。由于所给摘要未提供具体调查结论、日期或涉及的具体客户与政策条款，相关指控的细节仍有待原文披露。
+**「背景」** 此前多年，黄仁勋和英伟达一直公开否认其芯片流入中国、违反美国贸易限制。据众议院外交事务委员会资深民主党议员格雷戈里·米克斯（Gregory Meeks）在 2026 年 12 月 2 日声明中的说法，黄仁勋此次在宣誓作证时改口，承认部分英伟达芯片确曾被转运至中国，与他此前否认存在转运的表态不同。
 
-**「影响」** 由于报道未给出具体的走私渠道、涉案产品、规模与时间，目前无法据此判断对英伟达对华出货、许可申请或营收的具体影响；要评估合规风险，仍需报道全文或美国监管机构的正式文件。
+**「实际影响」** 若该证词成立，最直接的后果是英伟达对华出货的合规叙事被削弱：《卫报》报道称，相关指控已引发对芯片持续流入中国的质疑，并波及全球股市；CNN 报道则指出，在 2026 年 1 月允许 H200 对华“逐案审批”出口的规则草案中，英伟达首席律师 Tim Teter 的批注曾试图弱化“了解客户”要求并影响可出货数量。这意味着该规则下 H200 的逐案许可审批将面临更严格的审查压力，英伟达需证明其客户尽职调查有效，否则出货节奏可能受阻。上述内容为媒体报道与指控，来源未提供证词的具体范围、时间、数量或执法结论，实际许可与出货变化尚待确认。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.nytimes.com/2026/12/01/technology/nvidia-huang-china-warning-signs.html">Nvidia Ignored Warning Signs as Chinese Chip Smuggling Fears ...</a></li>
-<li><a href="https://www.newsmax.com/newsfront/nvidia-china-huang/2026/12/01/id/1278023/">Report: Nvidia Ignored Red Flags on China Customers</a></li>
-<li><a href="https://explainx.ai/blog/nvidia-megaspeed-warning-signs-nyt-compliance-team-december-2026">Nvidia Megaspeed Warnings: NYT vs Congress (Dec 2026 ...</a></li>
+<li><a href="https://gptonline.ai/huang-admits-nvidia-chips-diverted-china/">Huang Admits Nvidia Chips Diverted To China Under Oath</a></li>
+<li><a href="https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates">Top Nvidia lawyer faces lawmakers as Lutnick reverses... | The Guardian</a></li>
+<li><a href="https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls">Smuggling, leasing and stockpiling: how China sneaks... | The Guardian</a></li>
+<li><a href="https://edition.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy">Nvidia ’s top lawyer helped shape US chip policy. Now lawmakers want...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#英伟达`, `#对华出口管制`, `#AI算力`, `#中美芯片合作`
+
+---
+
+<a id="item-chip-news-8"></a>
+### [美议员将闭门质询英伟达总法律顾问，聚焦芯片走私与商务部往来](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a340584197bfe1040ef1f8bc7f&amp;url=https%3a%2f%2fwww.msn.com%2fen-ca%2fnews%2fother%2fus-lawmakers-to-question-nvidia-general-counsel-over-chip-smuggling-to-china%2far-AA2iHAKI&amp;c=10840689624544953018&amp;mkt=en-us) ⭐️ 7.0/10
+
+据路透社报道，英伟达总法律顾问将于周三接受美国议员的闭门问询，问询内容可能涉及该公司与美国商务部的互动，以及芯片走私至中国的问题。报道未说明由哪个国会委员会或哪些议员主持此次问询，也未提及是否已发出正式传票。目前公开的信息仅限于问询安排本身，尚无质询结果、指控结论或新的政策条款出台。
+
+rss · Bing News - NVIDIA and China · 12月2日 06:21
+
+**「背景」** 由于源报道被截断，除了这些事实之外未能提供更多信息：英伟达总法律顾问定于周三接受美国议员的闭门问询，问询内容可能涉及该公司与美国商务部的互动。来源中没有任何历史条目涉及这一具体问询或更早阶段；因此，关于这一问询的直接前情，现有证据中不存在可核实的记载。
+
+**「影响」** 此次闭门问询本身并不改变出口管制规则，但会将英伟达与商务部的许可及合规沟通细节置于国会审查之下；若议员此后推动立法或施压商务部收紧对华 AI 芯片出口许可，英伟达向中国客户出货的合规路径与审批节奏可能受到影响。由于报道未披露问询范围与后续安排，具体约束尚不确定。
+
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
+
+---
+
+<a id="item-chip-news-9"></a>
+### [黄仁勋承认部分 AI 芯片流入中国，美国会调查持续](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a440ac4d469b453a639d649419&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnvidias-jensen-huang-admits-ai-chips-were-diverted-to-china-as-us-lawmakers-continue-investigation%2far-AA2iHxCx&amp;c=13424871676089951308&amp;mkt=en-us) ⭐️ 7.0/10
+
+英伟达首席执行官黄仁勋承认，有 AI 芯片被转运至中国。这一表态出现在美国国会议员就出口管制、国家安全和 AI 芯片走私展开调查之际。报道未披露被转运芯片的具体型号、数量或中转方，也未点名参与调查的议员或说明调查所处阶段。黄仁勋的表态属于对公司层面既成事实的承认，而非新出台的管制规则或已生效的政策调整；美国现行对华先进 AI 芯片出口限制是否因此变化，现有信息尚不足以判断。
+
+rss · Bing News - China chip policy · 12月2日 04:40
+
+**「背景」** 黄仁勋此次表态与此前立场形成直接反差：据雅虎财经报道，他是在宣誓作证时承认英伟达 AI 芯片流入中国，而公司此前多年一直否认存在违反美国贸易规则的情况。相关国会听证聚焦于受美国商务部政策禁止对华出口的芯片，例如 Blackwell 系列；芯片走私问题此前已长期困扰业界。
+
+**「影响」** 这一承认使英伟达对华出货的合规风险从外部质疑转为公司公开确认，可能为国会调查提供直接依据，并加大对现有出口管制执行环节的审查压力。实际后果取决于调查是否导向新的许可证条件或执法行动，报道未给出时间表。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-nvidia-ai-040620540.html?fr=sycsrp_catchall">Jensen Huang Says Nvidia AI Chips Were Diverted to China</a></li>
+<li><a href="https://finance.yahoo.com/markets/article/huang-acknowledges-ai-chips-have-been-diverted-to-china-in-congressional-hearing-135351716.html?fr=sycsrp_catchall">Huang acknowledges AI chips have been diverted to China in ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`, `#芯片走私`
+
+---
+
+<a id="item-chip-news-10"></a>
+### [英伟达总法律顾问主导千万美元游说，推动对华芯片销售](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a440ac4d469b453a639d649419&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnvidia-lawyer-ran-10-million-lobbying-push-for-chip-sales-to-china%2far-AA2iEK3U&amp;c=16149353849275117513&amp;mkt=en-us) ⭐️ 7.0/10
+
+据 Bing News 聚合的报道，英伟达总法律顾问 Tim Teter 主导了一项规模约 1000 万美元的游说行动，目标是扩大该公司对华芯片销售。报道援引未具名消息人士称，Teter 与政府官员保持高频沟通，有时一天多次，沟通对象包括 Howard Lutnick。报道未说明游说针对的具体芯片型号、许可安排或政策条款，也未证实是否已取得任何政策松动或出口许可结果，因此上述内容应视为媒体报道的游说活动，而非已生效的规则变更或已完成的销售。
+
+rss · Bing News - China chip policy · 12月1日 17:29
+
+**「背景」** 此前英伟达对华芯片销售已受美国出口管制约束，公司持续就许可与销售范围与华盛顿交涉。本次报道进一步点明具体牵头人：英伟达总法律顾问蒂姆·泰特（Tim Teter）主导了约 1000 万美元的游说行动，并曾与包括霍华德·卢特尼克在内的政府官员每天多次通话，目标是扩大对华芯片销售。报道还称泰特参与塑造了美国芯片政策，如今将就相关问题作证；由于细节依赖未具名消息源、游说结果尚未得到证实，上述说法应视为媒体报道而非已确认的政策变化。
+
+**「影响」** 若该游说确有其事，其直接指向的是英伟达对华出货的政策空间，而非已落地的出货量：报道未显示任何许可获批或限制放松，意味着英伟达在华可售产品范围与收入仍取决于现行出口管制框架，游说本身不构成供货能力的变化。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.cbsnews.com/news/nvidia-tim-teter-china-chip-sales-lobbying/">Nvidia lawyer ran $10 million lobbying push for chip sales to ...</a></li>
+<li><a href="https://www.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy">Nvidia’s top lawyer helped shape US chip policy. Now ... - CNN</a></li>
 
 </ul>
 </details>
@@ -478,188 +601,215 @@ rss · Bing News - NVIDIA and China · 12月1日 02:04
 
 ---
 
-<a id="item-chip-news-8"></a>
-### [Cerebras 与英伟达合作推进智能体分离式推理](https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference) ⭐️ 6.0/10
+<a id="item-chip-news-11"></a>
+### [美国国会调查英伟达对华芯片经新加坡流转，或推动管制收紧](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a440ac4d469b453a639d649419&amp;url=https%3a%2f%2fwww.ibtimes.sg%2fcould-nvidia-face-tougher-us-export-restrictions-after-congressional-china-chip-probe-96968&amp;c=10967411840225618864&amp;mkt=en-us) ⭐️ 7.0/10
 
-Cerebras 与英伟达宣布达成多年期战略合作，将英伟达的加速计算产品与 Dynamo 推理软件，同 Cerebras 的超高速晶圆级引擎（Wafer Scale Engine）结合，用于以分离式推理（disaggregated inference）加速 AI 智能体。该消息由英伟达新闻室于 2026 年 12 月 1 日发布，属于双方公布的合作计划，而非已交付的产品或实测结果。公告未披露性能数据、部署规模、时间表或商业条款。
+据 IBTimes SG 报道，美国国会正在调查英伟达对华芯片销售是否经由新加坡公司 Megaspeed 发生转运或流向偏离，报道称这一调查可能促使美国进一步收紧对华出口管制。现有材料未披露发起调查的具体议员、所属委员会、调查程序、拟议的管制条款或生效时间，也未给出涉及芯片型号、数量或已确认的违规事实，因此目前只能确认调查存在及其潜在政策后果，而不能视为已落地的规则变化。
 
-rss · NVIDIA Newsroom · 12月1日 10:00
+rss · Bing News - China chip policy · 12月2日 02:32
 
-**「背景」** Cerebras 此前已推出解耦推理方案，并与 AMD GPU 配合部署；本次合作是把这一路径扩展到 NVIDIA 平台。据 tool-1-2 报道，新方案由 NVIDIA Dynamo 负责缓存感知路由，KVPortal 在两套平台之间搬运中间模型状态；tool-1-3 则称 GB300 NVL72 机架承担提示词处理、Cerebras CS-3 晶圆级系统承担 token 生成。
+**「背景」** 此次国会关注的直接背景是围绕新加坡数据中心公司 Megaspeed 的争议：据随附搜索结果，该公司前负责人 Alice Huang 被指为中国间谍，新加坡警方已就 Megaspeed 涉嫌违反对华出口规定展开调查。英伟达 CEO 黄仁勋在 2026 年 12 月 2 日的回应中表示，英伟达从未向任何其认为正在或将会把受限制芯片转运至中国的客户出售此类芯片，并称公司遵守了所有出口管制法律。上述指控与调查目前仍属未定论的争议，尚不构成已确认的违规裁决或新的管制规则。
 
-**「影响」** 就目前公布的信息看，这一合作把英伟达的 Dynamo 推理软件与 Cerebras 的晶圆级硬件纳入同一套分离式推理方案，采用方在部署智能体推理时可能需要同时对接两家厂商的软硬件栈；但由于缺少时间表、部署规模和性能数据，尚无法判断其对 AI 推理算力供给的实际影响。
+**「影响」** 若调查结论推动管制加码，直接受影响的是英伟达经第三地（如新加坡）向中国客户交付 AI 芯片的路径以及相应的许可与合规审查；但在调查结果和美国商务部是否修改规则明确之前，对英伟达中国营收和实际出货的影响仍属未定，报道本身未提供可量化的出货或收入数据。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.unite.ai/cerebras-pairs-wafer-scale-engines-with-nvidia-for-agentic-inference/">Cerebras Pairs Wafer-Scale Engines with NVIDIA for Agentic ...</a></li>
-<li><a href="https://explainx.ai/blog/cerebras-nvidia-disaggregated-inference-dynamo-december-2026">Cerebras Nvidia Deal: Disaggregated Inference Explained ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Jensen_Huang_scandal">Jensen Huang scandal - Wikipedia</a></li>
+<li><a href="https://www.theguardian.com/technology/live/2026/nov/13/nvidia-jensen-huang-to-testify-before-congress-live-latest-updates">Calls for crackdown on China chip exports – as it happened | Nvidia</a></li>
+<li><a href="https://www.freemalaysiatoday.com/category/highlight/2026/12/02/nvidia-ceo-says-he-never-gave-secrets-to-suspected-chinese-spy">Nvidia CEO says he never gave secrets to suspected Chinese spy</a></li>
 
 </ul>
 </details>
 
-**标签**: `#英伟达`, `#AI 算力`, `#推理加速`, `#晶圆级芯片`, `#产业合作`
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
-<a id="item-chip-news-9"></a>
-### [英伟达联合供应链伙伴扩大美国本土计算系统与零部件生产](https://nvidianews.nvidia.com/news/nvidia-and-partners-expand-us-manufacturing-create-jobs-and-invest-in-american-workers) ⭐️ 6.0/10
+<a id="item-chip-news-12"></a>
+### [英伟达据报收到美国司法部传票，涉对华芯片流向调查](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a440ac4d469b453a639d649419&amp;url=https%3a%2f%2finvezz.com%2fnews%2f2026%2f12%2f02%2fnvidia-gets-doj-subpoenas-as-china-chip-diversion-probe-escalates-report%2f&amp;c=4351494561619229125&amp;mkt=en-us) ⭐️ 7.0/10
 
-英伟达（NVIDIA）于 2026 年 12 月 1 日宣布，正与供应链伙伴合作扩大美国本土的计算系统与零部件生产，并称将创造新的制造业岗位。官方新闻稿的可用内容仅停留在这一高层表述，未披露合作方名称、投资金额、工厂选址、产能数字、时间表或具体产品型号。因此目前可确认的只是一项对外公布的扩产计划，而非已投产的产能或可量化的产出。
+据 Investzz 报道，英伟达已收到美国司法部（DOJ）发出的传票，事涉其芯片被转运至中国的调查；报道同时称，首席执行官黄仁勋正面临美国国会的审查。该报道未说明传票数量、签发时间、要求提交的文件范围，也未点名相关官员或国会委员会，因此目前只能确认这是一项报道中的执法动作，而非已公布的起诉或处罚。报道未提及涉及的具体产品型号、出货数量或任何许可安排。
 
-rss · NVIDIA Newsroom · 12月1日 10:00
+rss · Bing News - China chip policy · 12月1日 22:05
 
-**「背景」** 英伟达此前已启动美国本土制造布局：2025 年 4 月，公司宣布与制造伙伴合作，在亚利桑那州启用超过 100 万平方英尺厂房制造和测试 Blackwell 芯片，并在得克萨斯州生产 AI 超级计算机。本次公告是对这一布局的延续，合作方扩展至 Amkor、康宁、Lumentum、美光、德州仪器、台积电和纬创等，这些新工厂合计被描述为可支撑超过 30 万个美国制造业岗位。
+**「背景：从加州总检察长传票到司法部刑事调查」** 这一调查并非突然启动：CNBC 于 2026 年 11 月 19 日报道，加利福尼亚州总检察长已就英伟达芯片流向中国的问题向该公司发出传票。据阿纳多卢通讯社 12 月 2 日的每日简报，美国司法部随后在针对涉嫌芯片走私中国的刑事调查中向英伟达发出传票；同日的报道还称，英伟达 CEO 黄仁勋向一名美国议员承认部分芯片曾被转运至中国。相较加州层面的调查，司法部介入意味着程序从州级问询升级为联邦刑事调查，但现有来源未披露传票的具体范围、签发时间或涉案数量。
 
-**「影响」** 由于公告未给出产能规模、投产时间或涉及的产品，现阶段无法判断该计划对美国 AI 算力硬件供给的实际增量；对关注英伟达供应链的读者而言，可确认的信息仅是其中一部分制造环节将转移到美国本土并由伙伴参与，落地节奏仍待后续披露。
+**「影响」** 若传票属实，直接影响落在合规与出货审查层面：司法部可要求英伟达提交芯片最终流向相关记录，提高其对华销售的合规成本与审查不确定性。但报道未提及任何新的出口许可限制、禁令生效日期或出货中止，因此尚不能据此判断英伟达对华实际出货或营收会受到何种具体影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://blogs.nvidia.com/blog/nvidia-manufacture-american-made-ai-supercomputers-us/">NVIDIA to Manufacture American-Made AI Supercomputers in US ...</a></li>
-<li><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Partners-Expand-US-Manufacturing-Create-Jobs-and-Invest-in-American-Workers/default.aspx">NVIDIA Corporation - NVIDIA and Partners Expand US ...</a></li>
+<li><a href="https://www.cnbc.com/2026/11/19/nvidia-california-bonta-subpoena-china-chips.html">Nvidia gets subpoena from California AG in China chip probe</a></li>
+<li><a href="https://www.aa.com.tr/en/world/morning-briefing-dec-2-2026/4144775">Anadolu Ajansı: Morning Briefing: Dec . 2, 2026</a></li>
+<li><a href="https://sputnikglobe.com/20261202/nvidia-ceo-admits-some-chips-were-diverted-to-china---us-lawmaker-1125176731.html">Nvidia CEO Admits Some Chips Were Diverted to China - US...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#英伟达`, `#AI 算力`, `#晶圆产能`, `#供应链`
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
-<a id="item-chip-news-10"></a>
-### [更多英伟达 AI 芯片据报现于与 Alice Huang 关联的中企](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f68944a764df8880fe07ae195e758&amp;url=https%3a%2f%2fwww.yahoo.com%2fnews%2fpolitics%2farticles%2fmore-nvidia-chips-found-chinese-211817650.html&amp;c=5527876919618308900&amp;mkt=en-us) ⭐️ 5.0/10
+<a id="item-chip-news-13"></a>
+### [DeepSeek 开源升腾平台生产级推理代码 DeepInfer](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a4da114fe2aebc81b9b8b052a5&amp;url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A06M6000&amp;c=9108700028692620470&amp;mkt=en-us) ⭐️ 6.0/10
 
-据雅虎新闻转载的报道，又有本应被禁止在中国获取的英伟达先进 AI 芯片，被发现出现在与 Alice Huang 有关联的中国公司中。Alice Huang 是一名中国女商人，报道称她与英伟达首席执行官黄仁勋有婚外情关系。所提供摘要未说明具体芯片型号、数量、涉事企业名称，也未说明是否已有执法或处罚行动，因此目前只能确认这是对既有出口管制获取事件的新增披露，而不涉及新规则或新许可决定。
+12 月 1 日，国内人工智能企业深度求索（DeepSeek）宣布正式开源其推理框架 DeepInfer 在华为升腾平台上的生产级推理代码。该版本系统性优化了核心算子、通信与内存管理、推理流程与任务调度等环节；DeepSeek 称，基于这些优化，新一代国产算力已具备按最高标准提供 AI 推理服务的能力，并在真实业务中得到验证。需要说明的是，这是一次开源软件发布，并非芯片出货、产能扩张或政策变动；具体性能指标、部署规模和采用方名单均未在报道中披露。
 
-rss · Bing News - NVIDIA and China · 12月1日 13:18
+rss · Bing News - China domestic chips · 12月2日 02:27
 
-**「背景」** 此前报道已确认，Alice Huang 与英伟达 CEO 黄仁勋并无亲属关系，黄仁勋承认与其存在婚外情（《卫报》2026 年 11 月的报道）。BBC 报道称，Alice Huang 曾任英伟达新加坡客户 Megaspeed 的高管，并被指与中国情报机构有关联。据《印度时报》报道，她曾在微信上发布与黄仁勋的合影，并向客户展示这些照片以证明自己与英伟达管理层有直接联系，还被指协助将 24 万枚被禁芯片运入中国。
+**「背景」** DeepSeek 于 2026 年 10 月 16 日以 Apache 2.0 许可开源了其生产级推理框架 DeepInfer，当时的版本提供面向大规模服务的离线推理能力，已支持 DeepSeek-V4.1-Flash，并同步开源 deepseek-recipe 组件以对齐官方 API 的 Token 编解码逻辑。12 月 1 日这次开源把范围进一步扩展到华为升腾平台上的生产级推理代码，并对核心算子、通信与内存管理、推理流程与任务调度等环节做了系统性优化。
+
+**「影响」** 对国产算力软件栈而言，此次开源把升腾平台上的推理调优从各团队自用转为可复用的公开代码，其他基于升腾做模型推理的开发者可直接沿用同一套算子、通信与调度实现，从而降低在国产硬件上部署推理服务的适配成本。但由于缺少性能数据与部署规模，目前尚无法判断其对升腾实际出货量或替代进口 GPU 的量化拉动作用。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://timesofindia.indiatimes.com/technology/tech-news/alice-huang-woman-nvidia-ceo-jensen-huang-admitted-affair-with-posted-photos-with-him-on-wechat-and-helped-move-240000-banned-chips-into-china-sources-say-she-even-claimed-jensen-would-/articleshow/135736326.cms">Alice Huang , woman Nvidia CEO Jensen Huang admitted affair with...</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/nov/09/nvidia-jensen-huang-affair-trump-musk">Silicon Valley and Trump rally behind Nvidia CEO after his affair with...</a></li>
-<li><a href="https://www.bbc.com/news/articles/cj5y12ge4rd3o">Jensen Huang tells US Congress he doesn&#x27;t believe he gave sensitive...</a></li>
+<li><a href="https://github.com/deepseek-ai/DeepInfer">GitHub - deepseek-ai/DeepInfer: DeepInfer: High-performance ...</a></li>
+<li><a href="https://zhuanlan.zhihu.com/p/2096181123328100026">DeepInfer 开源：DeepSeek 内部推理框架全解析，支持华为升腾与英伟达...</a></li>
 
 </ul>
 </details>
+
+**标签**: `#国产芯片`, `#AI 算力`, `#华为升腾`, `#深度学习框架`, `#国产算力生态`
+
+---
+
+<a id="item-chip-news-14"></a>
+### [腾讯、阿里、字节拟将 2027 年英伟达芯片预算转向国产供应商](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a4da114fe2aebc81b9b8b052a5&amp;url=https%3a%2f%2fnews.mydrivers.com%2f1%2f1170%2f1170241.htm&amp;c=2357752005755399135&amp;mkt=en-us) ⭐️ 6.0/10
+
+据快科技 12 月 2 日报道，随着美国持续收紧芯片出口限制，腾讯控股、阿里巴巴和字节跳动正把 2027 年预算中原本用于采购英伟达芯片和相关计算服务的资金，逐步转向国内替代方案，报道称相关预算规模至少近千亿元人民币。腾讯的调整最为具体：消息人士称其正在评估将最多一半的英伟达芯片及相关硬件租赁、采购预算转向本土供应商；若后续完全无法获得英伟达芯片，对应领域的大部分支出将流向本土供应链。上述内容基于匿名消息源及“评估”“计划”层面的表述，尚无企业公开确认的采购变更或可核验的预算细分数据。
+
+rss · Bing News - China domestic chips · 12月2日 06:13
+
+**「背景」** 这一动向的背景是美国对华芯片出口限制持续收紧，使中国企业能否稳定获得英伟达产品存在不确定性。报道未披露此前具体的许可决定或采购协议细节，因此转向国产方案目前仍属企业的预案性评估，而非已签署的订单。
+
+**「影响」** 若腾讯按报道所述把最多一半的英伟达相关预算转出，最直接的效果是华为等国内供应商获得更大规模的 2027 年采购份额，而英伟达在中国互联网大客户中的租赁与采购收入面临下调风险；报道同时强调，这一转移以“完全无法拿到英伟达芯片”为前提条件，最终规模取决于后续出口限制的执行情况。
+
+**标签**: `#英伟达`, `#国产芯片`, `#对华出口管制`, `#AI 算力`, `#中美芯片合作`
+
+---
+
+<a id="item-chip-news-15"></a>
+### [黄仁勋承认英伟达芯片被转运至中国](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a340584197bfe1040ef1f8bc7f&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fjensen-huang-admits-nvidia-ai-chips-were-shipped-to-china%2far-AA2iHKkx&amp;c=6648685443155987826&amp;mkt=en-us) ⭐️ 5.0/10
+
+据 Bing News 聚合的报道，英伟达 CEO 黄仁勋向华盛顿的立法者承认，有英伟达芯片被转运至中国。该报道未披露涉及的具体芯片型号、数量规模或发生时间，也未说明美国出口管制条款或英伟达的合规措施是否会因此调整。这一表态来自黄仁勋本人，而非美国商务部或海关的执法认定，具体细节仍待进一步披露。
+
+rss · Bing News - NVIDIA and China · 12月2日 02:45
+
+**「背景」** 黄仁勋此前曾公开表示，没有证据表明英伟达芯片经由周边市场走私或流入中国。此次他承认部分英伟达芯片被转运至中国，与其先前说法直接相反。据众议院相关议员米克斯（Meeks）就与英伟达方面的转录访谈发表的声明，黄仁勋是在宣誓状态下作出这一承认的。
+
+**「影响」** 由于报道未给出芯片型号与数量，目前无法判断此次承认对英伟达对华可售产品范围或出口许可审查节奏的具体影响；可以确认的是，这一表态把“芯片经第三方渠道流入中国”的问题直接摆到了美国立法者面前，但后续是否引发听证、调查或更严格的许可条件，现有材料尚不足以支持。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>Jensen Huang Says Nvidia AI Chips Were Diverted to China</li>
+<li>Meeks Issues Statement on Transcribed Interview with NVIDIA ...</li>
+
+</ul>
+</details>
+
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#芯片走私/转售`
+
+---
+
+<a id="item-chip-news-16"></a>
+### [海外代工争夺服务器芯片订单，国产芯片与大模型协同提速](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a4da114fe2aebc81b9b8b052a5&amp;url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261202A0A3OB00&amp;c=5390774605746611069&amp;mkt=en-us) ⭐️ 5.0/10
+
+海外芯片代工竞争进一步加剧，服务器芯片订单成为博弈焦点；报道将这一变化与 AI 算力需求激增下客户对供应链多元化的诉求联系在一起，但未给出具体代工厂名称、制程节点或订单规模。报道同时称，国产大模型与国产芯片之间的协同迭代正在提速，并预期 2027 年国产芯片将满足更多大型模型的需求——这是前瞻性预期，而非已实现的出货或实测性能数据。原文未披露任何产品型号、产能或出货数字，也未涉及新的出口管制或产业政策条款。
+
+rss · Bing News - China domestic chips · 12月2日 06:43
+
+**「背景」** 这轮服务器芯片订单争夺发生在 AI 算力需求快速上升、芯片买家寻求分散代工来源的背景下，报道把海外供应链重塑与国内自主可控并列为当前芯片设计领域的两个驱动因素。原文并未说明此前具体的产能布局、代工协议或政策节点，因此国产芯片承接大模型需求的实际进度仍缺少可核实的细节。
+
+**「影响」** 若报道所述趋势成立，实际影响体现在订单流向与适配节奏上：服务器芯片客户在海外代工产能紧张时更倾向多点下单，而国产芯片能否在 2027 年前承接更多大模型负载，取决于大模型厂商与芯片厂商的联合适配进度，这一时间点目前只是报道的预期而非既定安排。
+
+**标签**: `#国产芯片`, `#AI 算力`, `#晶圆产能`, `#供应链多元化`, `#芯片代工`
+
+---
+
+<a id="item-chip-news-17"></a>
+### [服务器芯片代工订单竞争升温，云厂商寻求 ARM CPU 多元供应](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a4da114fe2aebc81b9b8b052a5&amp;url=https%3a%2f%2fwww.msn.cn%2fzh-cn%2fmoney%2f%25E6%258A%2580%25E6%259C%25AF%2f%25E6%259C%258D%25E5%258A%25A1%25E5%2599%25A8%25E8%258A%25AF%25E7%2589%2587%25E8%25AE%25A2%25E5%258D%2595%25E7%25AB%259E%25E4%25BA%2589%25E5%258D%2587%25E6%25B8%25A9-%25E5%259B%25BD%25E4%25BA%25A7%25E7%25AE%2597%25E5%258A%259B%25E7%2594%259F%25E6%2580%2581%25E5%258A%25A0%25E9%2580%259F%25E7%25A3%25A8%25E5%2590%2588%2far-AA2iGykc&amp;c=13401507114944757698&amp;mkt=en-us) ⭐️ 5.0/10
+
+海外芯片代工领域的服务器芯片订单争夺正在升温。据该报道，AI 算力需求快速上涨，使云服务商更重视供应链稳定性与多元化：一家海外芯片代工巨头因订单激增而承受较大交付压力，另一家芯片大厂被视为海外云服务商下一代 ARM 服务器 CPU 的潜在供应商，两家云服务商正为自研定制处理器寻找更多供应选择，以缓解产能紧张。报道未披露涉事公司名称、产品型号、制程节点、产能或订单数量，因此上述内容属于行业动态描述，而非已确认的订单或量产信息。
+
+rss · Bing News - China domestic chips · 12月1日 22:41
+
+**「背景」** 该报道未点名具体企业，也未给出工艺节点或产能数字，因此只能确认一个趋势性前提：在 AI 算力需求快速上涨后，云服务商正为自研 ARM 服务器 CPU 寻找更多代工来源，以缓解单一晶圆厂订单激增带来的交付紧张。报道称，一家海外代工巨头已因订单量激增承受较大交付压力，另一家芯片大厂被视为云服务商下一代 ARM 服务器 CPU 的潜在供应商，但未说明是否已签署订单或给出量产时间表。
+
+**「影响」** 若云厂商确实为下一代自研 ARM 服务器 CPU 引入第二供应来源，最直接的变化是代工订单从单一厂商向多家分散，交付压力的分配也会随之调整；但报道未点名厂商，也未给出订单量或时间表，因此目前无法判断哪家代工厂或芯片厂实际获得份额，也无法确认相关产品是否已进入量产。
+
+**标签**: `#AI 算力`, `#晶圆产能`, `#服务器芯片`, `#供应链多元化`, `#国产算力`
+
+---
+
+<a id="item-chip-news-18"></a>
+### [英伟达与 SpaceX 合推 Kyber Galaxy 轨道计算系统，计划 2027 年发射](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) ⭐️ 5.0/10
+
+在华盛顿特区举行的 GTC 大会上，英伟达超大规模与高性能计算副总裁 Ian Buck 于周二宣布，公司将把 Vera Rubin 超级计算机送入轨道。Buck 发布了英伟达 Kyber Galaxy——一套由英伟达与 SpaceX 共同重新设计的完整 Vera Rubin NVL72 系统，面向轨道计算，计划于 2027 年发射。这是已公布的产品路线图计划，而非已交付或在轨运行的产品；现有材料未披露架构细节、算力或带宽指标、制程节点及具体发射安排。
+
+rss · NVIDIA Newsroom · 12月1日 22:12
+
+**「背景」** Kyber Galaxy 以英伟达 Vera Rubin 这一代产品为基础，形态为 NVL72 整机柜级系统；此次变化在于由 SpaceX 参与重新设计，使其适应轨道部署环境，而非地面数据中心的运行条件。英伟达此前公布的 Vera Rubin 路线图构成了这一太空版本的技术前提。
+
+**「影响」** 若 2027 年的发射计划按期推进，英伟达将把整机柜级 AI 超级计算机的部署场景从地面数据中心扩展至轨道平台，其产品认证与集成工作需与 SpaceX 的发射和航天器设计流程对接。就目前公布的信息看，该计划不涉及中国市场准入、出口管制或国产替代，短期内也不改变地面 AI 算力供给格局。
+
+**标签**: `#英伟达`, `#AI 算力`, `#产品路线图`, `#太空计算`
+
+---
+
+<a id="item-chip-news-19"></a>
+### [前五角大楼 AI 官员谈英伟达芯片对华军事影响](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a340584197bfe1040ef1f8bc7f&amp;url=https%3a%2f%2fwww.npr.org%2f2026%2f12%2f02%2fnx-s1-6060252%2fnvidia-ai-chips-china-military-national-security&amp;c=5415035939071979470&amp;mkt=en-us) ⭐️ 4.0/10
+
+美国国家公共电台（NPR）于 2026 年 12 月 2 日播出的一期节目采访了曾参与五角大楼 AI 武器研发的格雷戈里·艾伦（Gregory Allen），由他解释先进美国芯片流入中国为何可能威胁美国的军事优势。节目没有提出新的政策条款、产品型号、性能数字或生效日期，也没有报道新的企业动向或出货安排。该内容属于围绕既有对华出口管制争论的专家评论，而非新出台的管制措施、许可证决定或芯片交付事实。
+
+rss · Bing News - NVIDIA and China · 12月2日 08:30
+
+**「背景」** 这一讨论的前提是美国此前对英伟达等厂商的高端 AI 芯片实施对华出口限制，相关争论长期集中在这些芯片的算力是否可能被用于军事用途。NPR 此次采访延续的是这一既有管制框架下的安全评估，而不是一项新的管制决定或产品发布。
 
 **标签**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#中美芯片合作`
 
 ---
 
-<a id="item-chip-news-11"></a>
-### [英伟达拟明年将 Vera Rubin 超算送入轨道](https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/) ⭐️ 5.0/10
+<a id="item-chip-news-20"></a>
+### [黄仁勋国会作证前重申支持对华售芯](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a340584197bfe1040ef1f8bc7f&amp;url=https%3a%2f%2fapnews.com%2farticle%2fjensen-huang-nvidia-chips-congress-china-7669cddb52e33b19cbfdd82d795539e6&amp;c=10324662710012958916&amp;mkt=en-us) ⭐️ 4.0/10
 
-英伟达超大规模与高性能计算副总裁 Ian Buck 在华盛顿 GTC 大会上表示，公司计划于明年将 Vera Rubin 超级计算机送入轨道，并公布与 SpaceX 联合重新设计的在轨 Vera Rubin NVL72 系统 Kyber Galaxy，计划于 2027 年发射。这两项均为公布的产品路线图计划，尚无制程、内存、带宽、算力或部署容量等具体参数，也未说明是否已有客户或搭载平台。
+英伟达首席执行官黄仁勋在赴美国国会接受质询前发表声明，表示坚持向中国销售芯片的立场，并主张这类销售对美国有利。声明于周二发布，但报道未披露其具体论证内容，也未提及国会质询的结果或任何新的许可、出货安排。
 
-rss · NVIDIA Newsroom · 12月1日 22:12
+rss · Bing News - NVIDIA and China · 12月1日 21:00
 
-**「背景」** Vera Rubin 是英伟达在现有架构之后推出的新一代超级计算平台，Kyber Galaxy 则是在其 NVL72 机架级系统形态上针对轨道运行环境重新设计的版本；此次公布把该平台的部署场景从地面数据中心扩展到太空，但英伟达未披露在轨散热、供电或抗辐射等工程细节。
+**「背景」** 黄仁勋的表态发生在 2026 年 12 月 1 日出席美国众议院外交事务委员会和“中国问题特别委员会”闭门听证之前。据 CNBC 报道，他当天抵达国会山接受这两个委员会的闭门问询；TechCrunch 和《纽约时报》报道称，他在作证中为其对华销售 AI 芯片的策略辩护，否认违反出口管制，并否认向他认为会将芯片转售至中国的公司提供先进芯片。这些报道补充了源文本未展开的听证内容，但听证的具体结论及任何后续政策动作仍未见披露。
 
-**「影响」** 若按公布时间表推进，2027 年的在轨 NVL72 系统意味着英伟达正把机架级 AI 算力作为整机输出到太空应用场景，相关采购方与发射方（SpaceX）的配合将决定实际交付节奏；在英伟达给出具体算力、功耗与在轨验证结果之前，这些系统仍属未交付的计划产品。
-
-**标签**: `#英伟达`, `#AI 算力`, `#产品路线图`, `#高性能计算`
-
----
-
-<a id="item-chip-news-12"></a>
-### [英伟达推出 cuPlasma 库，扩展 Genesis Mission 聚变研究](https://blogs.nvidia.com/blog/genesis-mission-fusion-research/) ⭐️ 5.0/10
-
-英伟达宣布推出 cuPlasma，这是一个基于 CUDA-X 的新软件库，用于模拟等离子体在磁场和辐射作用下的响应，公司称其目标是加速聚变研究背后的计算。该库被定位为英伟达 Genesis Mission 工作的延伸。源内容为节选，未提供性能数据、发布时间、支持的硬件平台或工艺节点信息。就现有披露看，这是英伟达在科学计算垂直领域的产品扩展，未涉及中国市场准入、出口管制或许可安排的变化。
-
-rss · NVIDIA Newsroom · 12月1日 10:00
-
-**「背景」** 该库是英伟达“创世纪任务”（Genesis Mission）合作工作的延伸。据 HPCwire 报道，英伟达在该任务下的合作覆盖聚变研究、材料科学与基础物理等领域，cuPlasma 是其中针对磁场与辐射条件下等离子体模拟加速的最新一项。
-
-**「影响」** 由于源内容未说明 cuPlasma 需要何种 GPU、何时可用或是否对外开放，目前无法确认其对 AI 算力供给或中国芯片供应链的具体影响；实际效果取决于英伟达后续是否公布支持的硬件平台与发布时间。
+**「实际影响」** 黄仁勋在国会闭门听证前公开为对华销售 AI 芯片辩护，并否认违反出口管制；这一表态的实际效果取决于听证后的立法或审查动作——若议员据此推动收紧对华出口条件，英伟达面向中国市场的发货与许可审批将面临更严格审查。目前没有任何新的许可、出货量或规则变更被宣布。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.hpcwire.com/off-the-wire/nvidia-expands-genesis-mission-work-with-cuplasma-library-for-fusion-research/">NVIDIA Expands Genesis Mission Work with cuPlasma Library for ...</a></li>
+<li><a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html">Huang testimony : Nvidia CEO didn&#x27;t think Megaspeed exec. was spy</a></li>
+<li><a href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/">Huang defends China chip strategy, denies national... | TechCrunch</a></li>
+<li><a href="https://www.nytimes.com/2026/12/01/us/politics/congress-jensen-huang-hearings.html">Nvidia ’s Jensen Huang Tells Congress He Doesn’t Think He...</a></li>
+<li><a href="https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/">Huang defends China chip strategy, denies national... | TechCrunch</a></li>
+<li><a href="https://edition.cnn.com/2026/12/02/politics/nvidia-lawyer-tim-teter-testimony-us-chip-policy">Nvidia ’s top lawyer helped shape US chip policy . Now lawmakers...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#英伟达`, `#CUDA-X`, `#AI 算力`, `#科学计算`, `#聚变研究`
+**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`
 
 ---
 
-<a id="item-chip-news-13"></a>
-### [英伟达称 Groq 3 LPX 量子纠错解码精度提升至多 5 倍](https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/) ⭐️ 5.0/10
+<a id="item-chip-news-21"></a>
+### [英伟达 CEO 改口承认部分 AI 芯片流入中国](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a340584197bfe1040ef1f8bc7f&amp;url=https%3a%2f%2findianexpress.com%2farticle%2fworld%2fnvidia-ceo-jensen-huang-admits-ai-chips-reached-china-left-devices-unattended-alleged-chinese-spy-alice-huang-10988818%2f&amp;c=17711140658462582394&amp;mkt=en-us) ⭐️ 4.0/10
 
-英伟达研究团队称，其原本为推理设计的 Groq 3 LPX 系统在量子纠错解码算法上取得“首创性”结果：精度最高提升 5 倍，解码速度接近 14 倍。该结果由英伟达研究部门发布，属于厂商研究声明，并非已交付产品或独立测量的性能数据。英伟达将这一进展定位为构建可用量子超级计算机的关键一步，但未说明具体量子比特规模、所用纠错码类型或商业化时间表。
+据印度快报报道，英伟达首席执行官黄仁勋改变此前说法，承认有部分英伟达 AI 芯片流入中国。他还承认自己有时会在商人 Alice Huang 身边将手机和笔记本电脑置于无人看管状态，但同时表示美国官员从未警告他 Alice Huang 可能是间谍。报道未说明涉及的具体芯片型号、数量、流入渠道或时间范围，也未说明美方是否已就此启动调查。
 
-rss · NVIDIA Newsroom · 12月1日 10:00
+rss · Bing News - NVIDIA and China · 12月2日 09:12
 
-**「背景」** NVIDIA 将原本面向推理设计的 Groq 3 LPX 系统用于量子纠错解码。现有材料没有给出可直接对比的前代产品、先前的容量或工艺里程碑，也没有说明此前相关合作处于何种阶段，因此无法据以还原更具体的前置进展。公司博客仅把这一结果称为“首次”尝试，并未披露它与既有量子纠错解码方案的性能对照条件。
+**「背景」** 此前英伟达方面一直否认或未承认其 AI 芯片被转运至中国；据 CNBC 报道，黄仁勋在国会作证时承认部分芯片流入中国，议员称这一说法与公司此前的主张似乎存在矛盾。另据《纽约时报》11 月 8 日报道，一份流传的备忘录曾警告特朗普政府高层官员，称黄仁勋与一名中国间谍关系密切。
 
-**「影响」** 若该解码能力可复现，其直接作用是降低量子纠错对实时解码算力的要求，使 LPX 这类推理加速系统获得量子计算场景的新用途；但对英伟达当前 AI 算力供给、对华销售许可以及中国本土芯片供应链没有可直接证实的短期影响。
-
-**标签**: `#英伟达`, `#AI 算力`, `#量子计算`, `#纠错解码`
-
----
-
-<a id="item-chip-news-14"></a>
-### [英伟达发布面向企业与行业场景的新一批开源模型与工具](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries) ⭐️ 5.0/10
-
-英伟达于 2026 年 12 月 1 日宣布推出新的开源模型和工具，称其目标是推进美国在企业平台、金融服务、机器人、自动驾驶和医疗健康等领域的技术领先地位。该消息由英伟达新闻室发布，但公告未披露具体模型名称、架构、参数量、性能基准、可用时间或部署方式，因此目前应视为已宣布的计划，而非可验证的交付产品。公告本身不涉及中国市场或出口管制，短期内不改变 AI 算力供给或中国芯片准入格局。
-
-rss · NVIDIA Newsroom · 12月1日 10:00
-
-**「背景」** 据英伟达投资者关系页面发布的同一份新闻稿，此次发布是 Nemotron 4 系列模型家族的首度亮相：其中 Nemotron 4 Super 面向企业智能体（agentic）任务（含编程与企业场景），英伟达称其以同级别最高效率实现每秒生成 token 速度提升 5 倍，并保持前沿精度。该家族同时包含面向金融服务、自动驾驶与医疗健康的开放模型，以及与多家技术企业合作构建的模型风险评测基准（Model Risk Bench）。这说明本次公告是在既有开放模型产品线上新增一代模型，而非首次推出开放模型。
-
-**「影响」** 英伟达表示，这批开放模型已在 Hugging Face、OpenRouter 等平台上线，但两款具名模型的时间表并不一致：Nemotron 3.5 Decision 计划于 12 月中旬发布，Nemotron 4 Super 预计要到 2027 年初才可用。这意味着企业客户当下能实际取用的只是已上架的部分模型；对于金融、机器人、自动驾驶和医疗等场景，若需 Nemotron 3.5 Decision 或 Nemotron 4 Super 的能力，则须分别等到 12 月中旬和 2027 年初，短期内不改变这些行业的模型供给节奏。
+**「影响」** 目前可确认的实际后果仅限于表态层面：黄仁勋承认有芯片进入中国，但报道未给出型号、数量或渠道，因此无法判断是否涉及受美国出口管制约束的产品，也无法评估对英伟达对华出货、许可申请或营收的具体影响。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx">NVIDIA Corporation - NVIDIA Open Models Advance Frontier for ...</a></li>
-<li><a href="https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries">NVIDIA Open Models Advance Frontier for Enterprises and Industries</a></li>
-<li><a href="https://huggingface.co/nvidia">Org profile for NVIDIA on Hugging Face, the AI community building the...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#英伟达`, `#AI 算力`, `#开源模型`, `#企业AI`
-
----
-
-<a id="item-chip-news-15"></a>
-### [英伟达发布智能体基础设施与治理软件，细节未披露](https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer) ⭐️ 5.0/10
-
-英伟达（NVIDIA）于 12 月 1 日宣布推出新的基础设施与软件，旨在加速 AI 智能体完成工作时所调用的工具，并让组织对智能体的运行方式拥有更强的控制与治理能力。该公告仅提供一句概括性描述，未披露产品名称、架构、性能或带宽数据、可用时间、价格或具名合作方。因此，目前只能将其视为一项已宣布的计划，而非已交付的产品或经过验证的结果。
-
-rss · NVIDIA Newsroom · 12月1日 10:00
-
-**「背景」** 英伟达此次公告延续了其围绕 AI 智能体构建软硬件栈的路线。据同一场活动的公开信息，12 月 1 日华盛顿 GTC 的发布覆盖基础设施、安全、开放模型、智能体与物理 AI 等议题，官方将本次内容定位为把治理与控制能力扩展到行业、公共部门和终端用户。在模型侧，第三方智能体框架 LangChain 已针对英伟达 Nemotron 3 Ultra 调优其 Deep Agents 执行框架，并称在开放模型中取得领先的智能体基准表现、成本约为闭源方案的十分之一；本次公告则把重点放在加速智能体所调用工具及治理层。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://nvidianews.nvidia.com/news/nvidia-and-us-technology-leaders-make-agents-faster-and-safer">NVIDIA and US Technology Leaders Make Agents Faster and Safer</a></li>
-<li><a href="https://www.youtube.com/watch?v=RqZM1E16sDc">NVIDIA GTC Washington, D.C. 2026: Spotlight Sessions - YouTube</a></li>
-<li><a href="https://fireworks.ai/blog/langchain-deep-agents-nvidia-nemotron-3-ultra">LangChain Deep Agents on NVIDIA Nemotron 3 Ultra | Fireworks</a></li>
-
-</ul>
-</details>
-
-**标签**: `#英伟达`, `#AI 算力`, `#AI 智能体`, `#软件基础设施`
-
----
-
-<a id="item-chip-news-16"></a>
-### [鲁比奥据报寻求调查英伟达芯片是否流入中国](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f68944a764df8880fe07ae195e758&amp;url=https%3a%2f%2fgizmodo.com%2fmarco-rubio-wants-a-probe-into-whether-nvidia-chips-got-diverted-to-china-2000847635&amp;c=16794401496893546819&amp;mkt=en-us) ⭐️ 4.0/10
-
-据 Gizmodo 报道，美国参议员马尔科·鲁比奥（Marco Rubio）据称要求就英伟达芯片是否被转运至中国展开调查。该报道未提供调查请求的具体形式、涉及的芯片型号与数量、所谓转运渠道，也未说明是否已有官方立案或回应，相关内容目前属于未经证实的说法。报道行文还大量围绕英伟达 CEO 黄仁勋的私人传闻展开，并把有关其伴侣为中国情报人员的说法归因于某位部长的叙述，这部分同样缺乏可核查依据。就现有信息看，这是一则细节有限、部分内容未经确认的报道，尚不构成出口管制执法或政策层面的实质进展。
-
-rss · Bing News - NVIDIA and China · 12月1日 14:50
-
-**「背景」** 鲁比奥此前已就英伟达芯片流向问题留下书面记录：维基百科相关条目提到其一份备忘录，并提及另一项将英伟达芯片转向中国买家的计划，该案由司法部国家安全司监督，且据知情人士称英伟达予以配合。外部报道还称，一批搭载英伟达 Blackwell Ultra（B300）加速器的服务器被登记在甘肃庆阳，被指涉及未经授权的转运。这些均为媒体报道与第三方整理的说法，尚未见到本次调查请求的正式文件细节。
-
-**「影响」** 若该调查请求被正式提出并进入程序，其直接作用对象将是英伟达对华销售链条中的转运与合规环节，而非新的出口许可规则；但在调查主体、所涉芯片型号以及是否立案均未明确之前，无法判断其对英伟达中国营收或出货的实际影响。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Jensen_Huang_scandal">Jensen Huang scandal - Wikipedia</a></li>
-<li><a href="https://diesignal.com/articles/report-alleges-7-5bn-nvidia-ai-chip-diversion-to-china">Report Alleges $7.5B Nvidia AI- Chip Diversion to China — Die Signal</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/nov/24/nvidia-trump-huang-intelligence">The Nvidia case is just the latest episode of Trump... | The Guardian</a></li>
+<li><a href="https://www.techtimes.com/articles/332017/20261202/nvidias-jensen-huang-admits-ai-chips-were-diverted-china-us-lawmakers-continue-investigation.htm">NVIDIA CEO Jensen Huang Admits AI Chips Were Diverted to China</a></li>
+<li><a href="https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html">Jensen Huang says Nvidia chips reached China: Lawmakers - CNBC</a></li>
+<li><a href="https://www.nytimes.com/2026/11/08/us/politics/rubio-nvidia-ceo-chinese-spy.html">Rubio Warned Officials About Nvidia Chief’s Entanglement With ...</a></li>
 
 </ul>
 </details>
@@ -668,244 +818,131 @@ rss · Bing News - NVIDIA and China · 12月1日 14:50
 
 ---
 
-<a id="item-chip-news-17"></a>
-### [英伟达 CEO 黄仁勋：据其所知芯片未被走私至中国](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f68944a764df8880fe07ae195e758&amp;url=https%3a%2f%2fijr.com%2fdiscover%2farticle%2fjensen-huang-nvidia-chips-china-opening-statement-8f8bc65a-96dd-40ca-b50b-be0c45d1a1db&amp;c=6680703856498317595&amp;mkt=en-us) ⭐️ 4.0/10
-
-英伟达（Nvidia）首席执行官黄仁勋在周二公开的预备证词中表示，据其所知，公司芯片并未被走私进入中国。该表态出自其听证开场陈述，报道未说明听证所在机构、具体议题或涉及哪些受出口管制的产品型号。报道也没有给出支持这一说法的证据、涉案芯片数量，或是否已有相关调查在进行。
-
-rss · Bing News - NVIDIA and China · 12月1日 07:36
-
-**「背景」** 黄仁勋此次是在美国众议院外交事务委员会与“中国问题特别委员会”负责人面前作闭门作证，其开场陈述于 12 月 1 日公开。据其陈述，英伟达“未向任何其认为正在或将会把芯片转运至中国的客户出售受限芯片”。这一表态的背景是外界持续质疑英伟达芯片是否经由第三方渠道流入中国，以及美国对华出口管制的实际执行效果。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html">Huang testimony: Nvidia CEO didn&#x27;t think Megaspeed exec. was spy</a></li>
-<li><a href="https://www.forbes.com/sites/zacharyfolk/2026/12/01/read-jensen-huangs-opening-statement-to-congress-in-full/">Read Jensen Huang’s Opening Statement To Congress In Full</a></li>
-<li><a href="https://www.cbsnews.com/news/nvidia-jensen-huang-alice-huang-congress-hearing/">Read Jensen Huang&#x27;s opening statement from his closed-door ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`
-
----
-
-<a id="item-chip-news-18"></a>
-### [黄仁勋否认向疑似中国间谍女性泄露机密，特朗普为其辩护](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f68944a764df8880fe07ae195e758&amp;url=https%3a%2f%2fwww.newsobserver.com%2fnews%2fnation-world%2fworld%2farticle318333514.html&amp;c=6270212714723629639&amp;mkt=en-us) ⭐️ 4.0/10
-
-英伟达 CEO 黄仁勋于周二表示，他不认为自己曾向一名与其有恋爱关系的女性提供过“敏感或机密信息”，也不认为存在相关不当行为。特朗普公开为黄仁勋作出辩护。由于源文内容在此处被截断，该女性的具体身份、所谓中国间谍关联的证据、是否涉及英伟达产品、技术或对华业务，以及是否已启动正式调查或司法程序，均无法从现有材料中确认。
-
-rss · Bing News - NVIDIA and China · 12月1日 10:12
-
-**「背景」** 据 CNBC 报道，特朗普在 11 月 9 日（周一）表示他已与黄仁勋通话，黄仁勋向他说自己事先并不知晓该女性“是间谍”。另据 Rediff 报道，英伟达董事会正就此进行独立调查，并表示目前未发现国家安全或公司机密遭到泄露的迹象。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/11/09/trump-jensen-huang-nvidia-chinese-spy.html">Trump : Nvidia CEO Jensen Huang denied knowing Alice Huang was...</a></li>
-<li><a href="https://www.rediff.com/news/report/huang-told-me-he-didnt-know-she-was-a-spy-trump-defends-nvidia-ceo/20261110.htm">Huang told me he didn&#x27;t know she was &#x27;a spy &#x27;: Trump defends Nvidi...</a></li>
-<li><a href="https://www.channelnewsasia.com/world/jensen-huang-nvidia-donald-trump-chinese-spy-6537361">Trump says Nvidia CEO Jensen Huang told him he did not know the...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`
-
----
-
-<a id="item-chip-news-19"></a>
-### [英伟达股价面临波动周：黄仁勋作证与出口规则风险](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f689447c041dc85aec4025a6f2677&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnvidia-stock-faces-volatile-week-with-huang-testimony-but-new-export-rules-are-the-real-risk-chip-expert-says%2far-AA2iDDXu&amp;c=11194264344925620339&amp;mkt=en-us) ⭐️ 4.0/10
-
-投资者正关注美国立法者是否会将对华半导体限制扩大到第三国买家和转售商，分析认为这可能给英伟达估值带来较长期风险。该报道同时提到英伟达首席执行官黄仁勋将作证，但未给出具体政策文本、规则名称、生效日期或已确认的立法决定，相关表述仍属推测性观察。报道未披露本周股价波动的具体幅度或作证安排细节。
-
-rss · Bing News - China chip policy · 12月1日 11:01
-
-**「背景」** 该报道本身未提供任何具体政策文本、规则名称或生效日期，仅称投资者正在关注立法者是否会把半导体限制扩大到第三国买家和转售商。因此目前无法确认这一潜在扩展与既有出口管制条款之间的直接承接关系，报道所述仍属市场观察层面的推测，而非已宣布或已生效的措施。
-
-**「影响」** 若限制范围从中国买家延伸至第三国买家和转售商，英伟达经第三方渠道向中国供货的路径将受到额外审查，相关出口许可和转售合规成本可能上升；但目前尚无规则草案或生效时间表，实际出货与许可影响仍不确定。
-
-**标签**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#政策风险`
-
----
-
-<a id="item-chip-news-20"></a>
-### [黄仁勋在国会否认向中国走私 AI 芯片](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f689447c041dc85aec4025a6f2677&amp;url=https%3a%2f%2fwww.msn.com%2fen-xl%2fnews%2fnews%2fjensen-huang-denies-smuggling-ai-chips-to-china%2far-AA2iCVyc&amp;c=9589931221553662382&amp;mkt=en-us) ⭐️ 4.0/10
-
-英伟达首席执行官黄仁勋于 12 月 1 日（当地时间）出席美国国会场合，否认公司向中国走私 AI 芯片。现有报道仅提供了这一否认表态的片段，未披露听证会的具体质询内容、涉及的产品型号、出货数量，也未提及任何新的出口管制条款或调查结论。报道还称，黄仁勋是在美国总统特朗普介入后重返英伟达 CEO 职位，但来源未说明该说法的具体背景与时间线。由于信息有限，此次作证是否伴随新的政策承诺或执法进展目前无法确认。
-
-rss · Bing News - China chip policy · 12月1日 06:45
-
-**「背景」** 黄仁勋此次作证的具体争议点，是英伟达与 Megaspeed 相关的人事与安全质疑。据 CNBC 12 月 1 日报道，黄仁勋在国会作证时表示，他在与 Megaspeed 高管 Alice Huang 的“接触”中并不认为她是中国情报人员或间谍。CNN 同日直播报道亦称，黄仁勋将向议员表示自己不相信 Alice Huang 是中国情报资产。这意味着本次闭门听证的核心并非单纯的芯片走私指控，而是围绕英伟达与相关交易对手关系的国会审查。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html">Huang testimony : Nvidia CEO didn&#x27;t think Megaspeed exec. was spy</a></li>
-<li><a href="https://www.cnn.com/2026/12/01/politics/live-news/jensen-huang-testimony-nvidia">Nvidia CEO Jensen Huang faces lawmakers: Live... | CNN Politics</a></li>
-
-</ul>
-</details>
-
-**标签**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#芯片走私`
-
----
-
-<a id="item-chip-news-21"></a>
-### [科创板芯片指数跌 1.69%，券商称出口管制压力强化国产替代](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b0f689560274034937b7e90d225e380&amp;url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261201A06F1K00&amp;c=7972070884018054306&amp;mkt=en-us) ⭐️ 4.0/10
-
-截至 2026 年 12 月 1 日 10:07，上证科创板芯片指数下跌 1.69%，成分股涨跌互现：源杰科技领涨 3.60%，沐曦股份上涨 3.00%，翱捷科技上涨 1.82%；华海清科领跌。华龙证券在当日评论中指出，半导体设备处于出口管制压力的前沿，美国拟议中的 MATCH 法案可能把已售设备的维保纳入限制范围，但该法案仍存变数；该机构认为这一外部压力并未削弱、反而持续强化了国产替代的紧迫性。报道标题提及国产 AI 高端芯片厂商“从单款量产走向多代供给”，但正文未给出具体产品、制程节点、产能、出货量或政策条款予以支撑。
-
-rss · Bing News - China domestic chips · 12月1日 02:28
-
-**「背景：出口管制压力与国产 GPU 代际推进」** 美国自 2022 年 10 月 7 日起实施的先进计算与半导体出口管制，构成了此后对华设备与算力限制的基础框架。2026 年 4 月提出的 MATCH 法案进一步试图在美国与盟国之间对齐半导体制造设备规则，报道称其限制范围超出对 ASML 最先进 EUV 设备的既有约束，荷兰方面对此表示反对。就国产供给而言，沐曦股份的首款全国产工艺 GPU 曦云 C600 已于 2026 年 5 月量产，搭载 144GB HBM3e 显存并新增原生 FP8 数据格式；公司在 2026 年 9 月的业绩说明会上称下一代曦云 C700 研发接近完成。
-
-**「影响」** 若 MATCH 法案按华龙证券所述将已售设备的维保纳入限制，受限对象将是已在中国晶圆厂装机运行的美系设备，而非仅新增销售，这意味着存量产线的维护与零部件供应可能成为下一个管制环节。由于该法案目前仅为拟议且存在变数，实际约束尚未落地，报道也未说明具体适用范围与生效时间。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/United_States_New_Export_Controls_on_Advanced_Computing_and_Semiconductors_to_China">United States New Export Controls on Advanced... - Wikipedia</a></li>
-<li><a href="https://japan-issue.com/en/post/341989/us-congress-debates-match-act-to-tighten-semiconductor">US Congress Debates MATCH Act to Tighten Semiconductor Export ...</a></li>
-<li><a href="https://keepingupwith.ai/articles/netherlands-opposes-match-act-at-risk-to-asmls-china-business/">Netherlands Opposes MATCH Act at Risk to ASML&#x27;s China Business</a></li>
-<li><a href="https://finance.sina.com.cn/tech/roll/2026-10-19/doc-inivtpwt6195526.shtml">国产GPU独角兽终于开始赚钱了！沐曦股份前三季度扭亏：曦云C600量产立...</a></li>
-<li><a href="https://www.sohu.com/a/1078801573_114984">沐曦股份首款全国产工艺GPU芯片曦云C600正式量产，公司二季度单季盈利</a></li>
-
-</ul>
-</details>
-
-**标签**: `#国产芯片`, `#AI 算力`, `#对华出口管制`, `#半导体设备`
-
----
-
 <a id="item-chip-news-22"></a>
-### [瑞萨提出 800V 直转 6V 的 AI 机柜供电方案](https://www.eetimes.com/direct-800v-to-6v-conversion-for-ai-compute-infrastructure/) ⭐️ 4.0/10
+### [A 股芯片股午后反弹，报道称国产云厂转向国内芯片、DeepSeek 开源推理代码](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b1054a4da114fe2aebc81b9b8b052a5&amp;url=https%3a%2f%2fwww.sohu.com%2fa%2f1109335530_223785&amp;c=10547886054876781016&amp;mkt=en-us) ⭐️ 4.0/10
 
-瑞萨电子（Renesas）的工程师在一篇技术文章中提出，将 AI 数据中心机柜中 xPU 的供电从 800V 直接转换为 6V，从而省去中间的 48V 和 12V 两级变换。文章称，AI 负载推动机柜功率水平超出传统服务器基础设施所能承载的范围，而这一方案可保留高压配电的优势。由于所提供内容仅为文章摘要，未披露具体产品型号、转换效率、功率或电流指标、量产时间与实测结果，因此该方案目前属于厂商阐述的架构构想，而非已发布产品或经过验证的测量数据。
+12 月 2 日 A 股午后拉升，中证芯片产业指数 V 型反弹，截至 14:30 涨近 3%，芯片 ETF 汇添富（516920）随之走高。成分股中海光信息、长川科技涨超 6%，华海清科涨超 3%，寒武纪、澜起科技涨近 3%，兆易创新、拓荆科技、中微公司涨超 2%，中芯国际涨超 1%。报道标题称“国产云厂将英伟达预算转向国内芯片”以及“DeepSeek 推理代码正式开源”，但正文未给出具体云厂商名称、预算规模、芯片型号或开源代码的技术细节，这两项说法目前仅见于标题，尚无具体信息可核实。
 
-rss · EE Times · 12月1日 15:00
+rss · Bing News - China domestic chips · 12月2日 06:41
 
-**「背景」** 此前数据中心机架供电通常采用多级降压，从高压输入经 48V 或 12V 中间总线再转换为 xPU 所需的低压。Renesas 工程师此次提出的方案即针对这一链条，主张以 800V 直接降至 6V 来省去中间级。不过，所给原文仅为导语摘录，未披露具体产品、效率数值、功率等级或实测结果，因此该方案目前仍是厂商提出的架构设想，而非已发布产品。
+**「背景：ETF 构成与尚未细化的标题表述」** 汇添富芯片 ETF（516920）跟踪中证芯片产业指数，12 月 2 日午后该指数 V 型反弹、涨幅近 3%，成分股中海光信息、长川科技涨幅居前，报道主体即为这些个股与指数的盘中表现。至于标题所称“国产云厂将英伟达预算转向国内芯片”与“DeepSeek 推理代码正式开源”，所给正文并未交代具体云厂名称、预算规模、代码仓库或技术细节，因而在现有材料中仍只是标题层面的说法，尚无可核实的先行进展可供追溯。
 
-**「影响」** 若该架构成立，其实际约束在于 xPU 供电链减少两级变换后，高密度 AI 机柜可直接采用 800V 配电，省去 48V/12V 中间级带来的损耗与器件数量；但瑞萨未给出效率、热管理和安全隔离方面的定量数据，因此仅凭现有材料尚无法判断其对 AI 算力供给的实质影响。
+**「影响」** 该报道能够确认的实际变化仅限于二级市场的股价与 ETF 表现；目前没有采购订单、交付数量或政策文件等证据表明国产云厂商已实际调整对英伟达的预算分配。若这一转向确实发生，将直接影响英伟达在中国的数据中心业务收入，并影响海光信息、寒武纪等国产算力芯片供应商的订单，但报道未提供支撑该判断的具体细节。
 
-**标签**: `#AI 算力`, `#数据中心供电`, `#电源架构`, `#Renesas`, `#xPU`
+**标签**: `#国产芯片`, `#英伟达`, `#AI 算力`, `#市场行情`
 
 ---
 
 <a id="item-chip-news-23"></a>
-### [英伟达副总裁称 AI Agent 需专用安全基础设施](https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/) ⭐️ 4.0/10
+### [MetaSilicon 慕尼黑 electronica 首展：CTO 谈车载 CIS 与全局快门路线](https://www.eetimes.com/metasilicon-at-electronica-2026-cto-on-automotive-cis-ai-vision-global-shutter-roadmap/) ⭐️ 4.0/10
 
-英伟达企业业务副总裁 Justin Boitano 在华盛顿特区 GTC 大会上表示，让 AI Agent 真正投入生产需要安全、可信的基础设施，英伟达正与生态伙伴合作为各行业搭建这类系统。他提出“Agent 是让 token 产生价值的新应用”，并称信任需要“专为 Agent 构建的基础设施控制”。不过，现有报道摘要未给出具体产品名称、硬件规格、路线图时间或政策条款，其表态属于方向性主张，并非已交付的产品或可测量的结果。
+EE Times 预告了对 MetaSilicon（元视芯）创始人兼 CTO 郑建华（Zheng Jianhua）的专访，内容围绕车载 CIS（CMOS 图像传感器）、AI 视觉以及全局快门（global shutter）技术路线展开。报道称，这家成立于 2021 年底的中国初创公司将在慕尼黑 electronica 展（展位 B4.114，11 月 10 日至 13 日）完成海外展会首秀。需要说明的是，所给材料只是专访预告且正文被截断，未披露具体产品型号、制程节点、像素规格、产能或出货数据；相关内容属于公司规划与宣传性介绍，并非已量产或已实测的结果。
 
-rss · NVIDIA Newsroom · 12月1日 22:23
+rss · EE Times · 12月1日 18:56
 
-**「背景」** 这条消息没有提供可核实的先前产品代际、政策条款或合作节点，因此无法追溯具体的前置进展。博伊塔诺的说法本身只是对既有立场的重申：企业级 AI 代理的部署需要配套的基础设施控制与可信环境，而英伟达称正与生态伙伴共同搭建这类系统。来源摘要未给出任何产品名称、路线图日期或政策细节，相关表述应视为厂商高管的公开表态，而非已交付产品或已生效规则。
+**「背景」** MetaSilicon 成立于 2021 年底，是一家中国图像传感器初创公司。EE Times 的这篇报道是其首次在海外展会亮相前对创始人兼 CTO 郑建华的专访预告，地点为慕尼黑 electronica 展会（展位 B4.114，11 月 10 日至 13 日）。由于原文在此处截断，采访中关于汽车 CIS、AI 视觉与全局快门路线图的具体产品、工艺节点或量产计划尚未披露，目前可确认的仅是参展安排与公司创立时间。
 
-**标签**: `#英伟达`, `#AI 算力`, `#企业AI`, `#AI Agent`
+**标签**: `#国产芯片`, `#图像传感器`, `#汽车芯片`, `#AI 视觉`, `#全球快门`
 
 ---
 
 <a id="item-chip-news-24"></a>
-### [英伟达发布开源 Aerial Sense：以 5G/6G 信号感知物体](https://blogs.nvidia.com/blog/wireless-networks-physical-ai/) ⭐️ 4.0/10
+### [英伟达 GTC 发布人形机器人开放模型与安全认证机器人芯片](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/) ⭐️ 4.0/10
 
-英伟达发布名为 Aerial Sense 的开源软件组合，声称可从 5G 以及未来 6G 信号中提取信息，在无需专用雷达硬件的情况下检测、跟踪和定位物体。该组合包含软件、开发者工具和数据集，属于厂商博客公布的方案，而非已量产的芯片或经独立测试的性能结果。英伟达将无线网络定位为“物理 AI”的平台，但公布内容未涉及制程节点、算力或带宽指标、出货时间表，也未提及中国市场或出口管制相关安排。
+在 GTC 华盛顿特区大会上，英伟达物理 AI 仿真副总裁 Rev Lebaredian 宣布了三项进展：面向人形机器人与导航的开放模型、一款通过安全认证的机器人芯片，以及与 Agile Robots 合作研发的研究型人形机器人。上述内容由英伟达官方博客自行发布，属于厂商公告与早期研究阶段成果，而非已量产或已交付的产品；来源未披露该芯片的名称、制程节点、算力或带宽参数、出货量，也未说明任何与中国相关的出口管制、许可或合作安排。
 
-rss · NVIDIA Newsroom · 12月1日 10:00
+rss · NVIDIA Newsroom · 12月2日 01:19
 
-**「背景」** 英伟达此前通过其 Aerial 软件框架支持在 GPU 上运行 5G 无线接入网工作负载，把无线网络视为 AI 算力的应用场景之一；此次 Aerial Sense 将同一类信号从“承载连接”扩展到“感知环境”，并以开源形式提供开发者工具与数据集。
+**「背景」** 此次发布建立在英伟达持续推进的“物理 AI”布局之上：其仿真工具链此前已用于机器人模型的训练与验证，而本次在 GTC 华盛顿站，英伟达把面向人形机器人的开源基础模型 GR00T 2、导航模型、一款通过安全认证的机器人芯片，以及与 Agile Robots 合作的研究型人形机器人一并发布，构成从模型、芯片到整机的组合。来源未披露该芯片的型号、制程、算力或出货时间，相关产品仍属发布阶段而非量产交付。
 
-**「影响」** 若该方案按英伟达所述可用，运营商和企业在部署 5G 网络后可尝试以软件方式增加感知能力，减少额外部署专用雷达硬件的需求；但目前仅为厂商声明，实际精度、覆盖范围以及对现网 GPU 基础设施的兼容要求均未披露，尚不能据此判断商用时间。
-
-**标签**: `#英伟达`, `#物理 AI`, `#AI 算力`, `#无线网络`, `#开源软件`
-
----
-
-<a id="item-chip-news-25"></a>
-### [英伟达推出 GeoNeMo 开源工具包，加快卫星数据分析](https://blogs.nvidia.com/blog/geonemo-open-toolkit/) ⭐️ 4.0/10
-
-英伟达发布名为 GeoNeMo 的开放工具包，供开发者构建地理空间基础模型和智能体，以加快卫星数据分析。英伟达博客称，当前将卫星观测转化为可执行洞察可能需要数小时乃至数天，会延误野火探测、作物监测和灾害响应，该工具包意在缩短这一周期，并覆盖地面与轨道场景。源内容未披露 GeoNeMo 的架构、模型规格、算力或内存带宽指标，也未说明发布时间表、许可条款或可用范围，因此相关能力目前属于厂商公布的计划，而非已交付产品或实测结果。该公告未涉及中国市场准入、出口管制或国产芯片替代安排。
-
-rss · NVIDIA Newsroom · 12月1日 10:00
-
-**「背景」** 英伟达此前已提供面向地理空间与卫星数据处理的加速库，例如 cuGeo 和 cuRF，用于地理空间 AI 与卫星数据处理。据 TechPowerUp 报道，GeoNeMo 工具包与这些库一同被定位为支持地面与太空环境的地理空间 AI 开发。当前来源仅说明 GeoNeMo 是帮助开发者构建地理空间基础模型与智能体的开放工具包，未披露架构、算力、带宽或发布形式等具体细节。
-
-**「影响」** 由于源内容缺少技术参数、分发渠道和授权方式，目前无法判断 GeoNeMo 对 AI 算力需求或英伟达营收的具体影响；可以确认的是，英伟达正在卫星遥感这一垂直场景推出开放开发者工具，目标是降低地理空间基础模型和智能体的构建门槛。实际效果将取决于工具包开放获取后的可用性与开发者采用情况。
+**「实际影响」** 英伟达 IGX Thor 机器人芯片已获 TÜV Rheinland 安全认证，这意味着采用该平台的机器人厂商可借助第三方认证推进产品合规与部署，而不必自行完成同等安全认证流程。与 Agile Robots 合作的研究型人形机器人 Agile ONE SN 方面，Agile Robots 正探索接入英伟达 Halos 安全平台。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.techpowerup.com/355366/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex">NVIDIA Launches Vera Rubin NVL72 Space... | TechPowerUp</a></li>
+<li><a href="https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/">NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs ...</a></li>
+<li><a href="https://www.startuphub.ai/robotics/humanoids/nvidia-gtc-washington-dc-announcements-2026-put-a-certified-robot-chip-on-the-factory-floor">NVIDIA GTC Washington DC announcements 2026 put a certified robot</a></li>
+<li><a href="https://zglg.work/en/ai/news/2026-12-02-nvidia-at-gtc-washington-open-humanoid-robot-models-a-safety-certified-robot">NVIDIA at GTC Washington: Open Humanoid Robot Models, a ...</a></li>
+<li>NVIDIA&#x27;s Rev Lebaredian: America&#x27;s Factory Comeback Pairs Humans ...</li>
+<li>Agile Robots and NVIDIA Unveil Agile ONE SN Humanoid Robot ... - Gasgoo</li>
 
 </ul>
 </details>
 
-**标签**: `#英伟达`, `#AI 算力`, `#地理空间AI`, `#开发者工具`
-
----
-
-<a id="item-chip-news-26"></a>
-### [英伟达称与伙伴扩大美国制造产能并推动工业软件合作](https://blogs.nvidia.com/blog/america-industrial-expansion-chip-production-jobs-local-suppliers/) ⭐️ 4.0/10
-
-英伟达在 12 月 1 日的企业博客中表示，正与合作伙伴在美国各地扩大制造产能，以满足加速计算的需求，同时与工业软件伙伴合作，帮助改进美国制造业的产品与工厂设计以及生产、质量与安全流程。该文由英伟达高管 Rev Lebaredian 署名，但所提供的摘录未给出任何具体工厂名称、产能数字、投资金额、制程节点或时间表。文中称这些投资正在为熟练技工等岗位创造就业并带动本地供应商，但同样没有可核实的数量。因此目前只能确认英伟达公开宣示了这一扩张与合作方向，无法确认任何已投产的产能、已签署的供应协议或具体落地地点。
-
-rss · NVIDIA Newsroom · 12月1日 10:00
-
-**「背景」** 英伟达此前已推动将部分加速计算系统的组装与供应链环节放在美国，并就美国本土芯片生产与代工伙伴进行过讨论，本次博客内容延续的是同一条供应链本地化路线。但所提供的摘录没有说明这一轮相对此前安排新增了哪些设施或产能，也未给出与早期计划的具体差异。
-
-**标签**: `#英伟达`, `#AI 算力`, `#晶圆产能`, `#美国制造`
-
----
-
-<a id="item-chip-news-27"></a>
-### [英伟达推广本地 AI：开源模型与智能体在设备端运行](https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/) ⭐️ 4.0/10
-
-英伟达在一篇博客文章中宣传其本地 AI 方案，主张开源技术让用户自行决定运行哪些模型以及在哪里、如何运行，包括在本地硬件上运行，从而让技术更易获得、成本更低且更安全。文章提及“最新本地 AI 硬件”包括 NVIDIA RTX Spark，但提供的节选只有一句预告式列举，没有给出规格、性能、价格、上市时间或具体产品路线信息。该文由英伟达作者 Gerardo Delgado 发布，属于厂商推广内容，而非已发货产品、实测结果或已生效规则的说明。
-
-rss · NVIDIA Newsroom · 12月1日 10:00
-
-**「背景」** 该文以“智能体开始代表用户行动”为前提，认为开源技术使用户能够控制所运行的模型及其运行位置和方式。所提供材料未说明 RTX Spark 此前是否有产品代际，也未给出该硬件与既有 RTX 产品线的关系，因此无法据此确认其具体定位。
-
-**「影响」** 由于节选缺少规格、价格和上市信息，目前只能确认英伟达在营销层面把“本地运行开源模型与智能体”作为卖点；对 AI 算力供应、英伟达在华业务或中国国产芯片供应链的实际影响尚无材料支撑，需等待产品与可用性细节公布后才能评估。
-
-**标签**: `#英伟达`, `#AI 算力`, `#本地 AI`, `#开源模型`
+**标签**: `#英伟达`, `#物理 AI`, `#机器人`, `#产品发布`
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [伯克希尔宣布巴菲特去世，享年 96 岁](https://www.businesswire.com/news/home/20261201817704/en/Berkshire-Hathaway-Announces-the-Passing-of-Warren-E.-Buffett-its-Chairman-Emeritus) ⭐️ 10.0/10
+### [腾讯拟将英伟达芯片预算至多一半转向国产芯片](https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/) ⭐️ 7.0/10
 
-伯克希尔·哈撒韦公司 12 月 1 日发布讣告，称公司名誉董事长沃伦·巴菲特当日去世，享年 96 岁。巴菲特 1965 年接管伯克希尔，今年 9 月 18 日卸任董事长、转任名誉董事长，由其子霍华德·巴菲特接任。
+据报道，因美国收紧高端算力租用限制，腾讯计划把 2027 年原定至少 300 亿元人民币的英伟达芯片采购预算中至多一半转向国产芯片；阿里巴巴和字节跳动也在推进类似调整。
 
-telegram · zaihuapd · 12月1日 23:16
+telegram · zaihuapd · 12月2日 05:34
 
-**「背景」** 巴菲特自 1965 年执掌伯克希尔，将这家纺织企业逐步转变为涵盖保险等业务的大型控股公司；他于今年 9 月 18 日卸任董事长，由霍华德·巴菲特接任，去世时的头衔为名誉董事长。
+**「背景」** 美国此前收紧高端芯片出口管制，堵住了中国企业借海外数据中心租用算力的通道；今年 10 月有报道称，字节跳动、阿里巴巴和腾讯合计向英伟达下单超过 350 亿美元，而北京方面一直鼓励使用国产芯片。
 
-**「后续安排」** 声明称，伯克希尔公司及巴菲特家族将在下一届年度股东大会上纪念他。
+**「影响」** 若预算转移落地，腾讯、阿里和字节跳动的人工智能算力建设将更多依赖华为、燧原、寒武纪及自研芯片；但由于先进制程代工受限且国内产能扩张有限，国产芯片短期内难以满足需求，可能拖慢这几家公司的数据中心与模型训练进度。
 
-**标签**: `#Warren Buffett`, `#Berkshire Hathaway`, `#corporate leadership`, `#obituary`, `#markets`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/">ByteDance , Alibaba , Tencent order Nvidia chips : Reuters</a></li>
+<li><a href="https://www.forbes.com/sites/siladityaray/2026/11/26/nvidia-reportedly-halts-ai-chip-shipments-to-southeast-asia-as-us-tightens-china-curbs/">Nvidia Halts Server Shipments To 4 Southeast Asian Countries Amid...</a></li>
+<li><a href="https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/">[News] Tencent, Alibaba, ByteDance Reportedly Shift 2027 ...</a></li>
+<li><a href="https://casrai.org/news/china-tech-giants-domestic-ai-chips-us-nvidia-export-curbs-2026">Tencent, Alibaba, ByteDance Cut 2027 Nvidia Spend — CASRAI</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI infrastructure`, `#semiconductors`, `#US export controls`, `#China tech`, `#corporate capex`
 
 ---
 
 <a id="item-finance-news-2"></a>
-### [Nscale 与腾讯、字节签 30 亿美元算力租约](https://www.ft.com/content/29cbb76b-4482-4515-913b-3f0fb090f20f) ⭐️ 8.0/10
+### [微软：11 月 Outlook 中断近一天，或拖累 Microsoft 365 商业云营收增速 1 至 2 个百分点](https://www.cnbc.com/2026/12/01/microsoft-outlook-outage-revenue-impact.html) ⭐️ 7.0/10
 
-Nscale signed undisclosed compute-leasing deals with Tencent and ByteDance involving at least 30MW of capacity and an FT-estimated $3 billion value, with the transactions now under U.S. export-licensing review.
+微软商业业务 CEO 阿尔托夫 12 月 1 日表示，11 月 Outlook 服务中断近一天，预计拖累 Microsoft 365 商业云业务营收同比增速 1 至 2 个百分点；CNBC 报道称损失可能近 5 亿美元，微软股价当天下跌 2%。
 
-telegram · zaihuapd · 12月1日 09:18
+telegram · zaihuapd · 12月2日 07:30
 
-**标签**: `#AI compute`, `#data centers`, `#export controls`, `#Nvidia chips`, `#cross-border deals`
+**「背景」** 微软对 Exchange Online 等付费服务承诺每月 99.9%的可用性（约合 43 分钟停机）；按服务级别协议（SLA，即可用性承诺及违约补偿规则），受影响的企业客户需自行申请服务积分，微软不会自动补偿。2026 年 11 月 12 日起，微软 365 多项服务（含 Outlook、Teams、Copilot）出现大规模中断。
+
+**「影响」** 微软称欧洲和亚洲用户受影响更重，并将按服务级别协议承担相应代价，这意味着相关企业客户的补偿取决于其合同条款。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/2026_Microsoft_outage">2026 Microsoft outage - Wikipedia</a></li>
+<li><a href="https://lazyadmin.nl/office-365/claim-microsoft-365-sla-credit-after-an-outage/">Claim Microsoft 365 SLA Credit After an Outage - LazyAdmin</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Microsoft`, `#Outlook outage`, `#cloud revenue`, `#service level agreements`, `#stock move`
 
 ---
 
 <a id="item-finance-news-3"></a>
-### [黄仁勋国会作证为婚外情道歉，否认向 Megaspeed 前高管泄露机密](https://www.politico.com/f/?id=000001a2-31e1-dd77-a5eb-f1e545860000) ⭐️ 8.0/10
+### [美国总人口 2026 年或首次出现年度下降](https://finance.yahoo.com/economy/articles/us-population-poised-historic-decline-110000703.html) ⭐️ 7.0/10
 
-英伟达 CEO 黄仁勋在美国国会听证会的开场陈述中，为婚外情道歉，并否认曾向 Megaspeed 前高管 Alice Huang 提供敏感或机密信息，也表示据他所知 Megaspeed 未向中国转运芯片。
+受特朗普政府收紧移民政策影响，美国企业研究所和布鲁金斯学会预计，美国总人口 2026 年可能出现自 1790 年有统计以来的首次年度下降，全年移民净流出 61.5 万人，超过同期人口自然增量。两家智库估计，与每年净流入约 100 万人的基准相比，移民减少或拉低 2026 年美国 GDP 增速 0.16 至 0.21 个百分点。
 
-telegram · zaihuapd · 12月1日 15:53
+telegram · zaihuapd · 12月2日 11:59
 
-**「背景」** 这场听证会同时涉及美国人工智能与出口管制政策；黄仁勋在陈述中主张美国应保持最先进芯片的优先获取权，并认为过度限制美国供应商可能让华为等中国厂商借受保护的国内市场扩大规模和技术影响力。
+**「背景」** 美国人口普查局 2023 年曾预测，美国人口要到 2081 年才开始下降；两家智库认为，特朗普政府收紧移民政策可能使这一转折提前约半个世纪到来。
 
-**「影响」** 听证会的一个焦点是英伟达是否遵守美国出口管制；相关指控仍属未获独立证实的争议说法，若国会进一步调查，可能影响美国对华芯片销售政策的讨论以及投资者对英伟达合规风险的判断。
+**「影响」** 若预测成真，美国劳动力供给增长将放缓，企业用工和消费需求可能随之减弱；两家智库估计，与每年约 100 万净移民流入的基准相比，2026 年 GDP 增速将被拉低 0.16 至 0.21 个百分点。
 
-**标签**: `#NVIDIA`, `#Jensen Huang`, `#Congressional testimony`, `#Export controls`, `#AI policy`
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time">Trump’s Immigration Crackdown Poised to Shrink US Population for...</a></li>
+<li><a href="https://finance.yahoo.com/economy/articles/us-population-poised-historic-decline-110000703.html">US Population Poised for Historic Decline Under...</a></li>
+<li><a href="https://www.brookings.edu/articles/macroeconomic-implications-of-immigration-flows-2025-2028-december-2026-update/">Macroeconomic implications of immigration flows, 2025–2028 ...</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time">Trump’s Immigration Crackdown Poised to Shrink US Population ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#immigration policy`, `#US demographics`, `#GDP growth`, `#economic forecast`, `#population decline`
 
 ---
