@@ -5,478 +5,476 @@ date: 2026-12-03
 lang: en
 ---
 
-> From 63 items, 36 important content pieces were selected
+> From 66 items, 35 important content pieces were selected
 
 ---
 
 **Technology News**
-1. [MiniMax-M4: 2.74T-param open-weight multimodal MoE](#item-tech-news-1) ⭐️ 9.0/10
-2. [How Far Behind Are Open-Weight Models?](#item-tech-news-2) ⭐️ 8.0/10
-3. [Cloudflare plans full post-quantum services by 2027](#item-tech-news-3) ⭐️ 8.0/10
-4. [Bayer&\#x27;s &\#x27;Feed a Bee&\#x27; campaign reportedly fought pollinator protections](#item-tech-news-4) ⭐️ 8.0/10
-5. [Cloudflare CEO Urges Urgent Post-Quantum Encryption Migration](#item-tech-news-5) ⭐️ 8.0/10
-6. [Eight tech firms back NIST post-quantum standards and urge faster migration](#item-tech-news-6) ⭐️ 8.0/10
-7. [China&\#x27;s MIIT proposes mandatory standard to curb emotional dependency on humanoid robots](#item-tech-news-7) ⭐️ 8.0/10
-8. [DeepSeek sets L1–L3 tiers for open-weight model risk](#item-tech-news-8) ⭐️ 8.0/10
-9. [Prelude 9B releases a fully open European LLM under Apache 2.0](#item-tech-news-9) ⭐️ 7.0/10
-10. [Tailscale v1.106 adds post-quantum key exchange to WireGuard mesh](#item-tech-news-10) ⭐️ 7.0/10
-11. [NixOS 26.11 Released](#item-tech-news-11) ⭐️ 7.0/10
-12. [Adobe Acrobat Pro 2020 perpetual licenses reportedly stop activating](#item-tech-news-12) ⭐️ 7.0/10
-13. [misa77 claims up to 3x faster decompression than zstd](#item-tech-news-13) ⭐️ 7.0/10
-14. [Rex is now available to everyone](#item-tech-news-14) ⭐️ 7.0/10
-15. [Shanghai Appeals Court Upholds Prison Terms in First AI Obscenity Case](#item-tech-news-15) ⭐️ 7.0/10
+1. [OpenEuroLLM Releases Prelude 9B as Fully Open European Model](#item-tech-news-1) ⭐️ 8.0/10
+2. [How Far Behind Are Open-Weight Models? A Closer Look](#item-tech-news-2) ⭐️ 8.0/10
+3. [MiniMax-M4: 2.74T open-weight multimodal MoE, weights withheld](#item-tech-news-3) ⭐️ 8.0/10
+4. [NixOS 26.11 released with large package turnover](#item-tech-news-4) ⭐️ 8.0/10
+5. [Cloudflare aims for full post-quantum security by 2027](#item-tech-news-5) ⭐️ 8.0/10
+6. [Tailscale v1.106 adds post-quantum key exchange to WireGuard tunnels](#item-tech-news-6) ⭐️ 8.0/10
+7. [Cloudflare CEO urges urgent post-quantum migration in joint Big Tech statement](#item-tech-news-7) ⭐️ 8.0/10
+8. [Anthropic Opens On-Premises Claude via AWS AI Factories](#item-tech-news-8) ⭐️ 8.0/10
+9. [China&\#x27;s MIIT Proposes Mandatory Standard Banning Humanoid Robots from Inducing Emotional Dependence](#item-tech-news-9) ⭐️ 8.0/10
+10. [DeepSeek Sets Three-Tier Rules for Open Model Weights](#item-tech-news-10) ⭐️ 8.0/10
+11. [Rex launches broadly as Superlogical&\#x27;s remote agent workspace](#item-tech-news-11) ⭐️ 7.0/10
+12. [misa77 claims faster zstd decompression; comments question compression speed](#item-tech-news-12) ⭐️ 7.0/10
+13. [Cloudflare Turnstile launches in mainland China with local endpoints](#item-tech-news-13) ⭐️ 7.0/10
+14. [韩国“全民AI”宣称达海外付费服务九成性能，独立基准显示差距最高58分](#item-tech-news-14) ⭐️ 7.0/10
+15. [China Appeals Court Upholds AI Companion App Developers&\#x27; Obscenity Sentences](#item-tech-news-15) ⭐️ 7.0/10
 
 **Global Chips**
-1. [DOJ Subpoenas Nvidia in Chip-Smuggling Probe Tied to Singapore&\#x27;s Megaspeed](#item-chip-news-1) ⭐️ 8.0/10
-2. [Huang concedes under oath that Nvidia AI chips were likely smuggled](#item-chip-news-2) ⭐️ 7.0/10
-3. [Huang Acknowledges NVIDIA-Chip Computers Diverted to China in Senate Exchange](#item-chip-news-3) ⭐️ 7.0/10
-4. [US senators accuse Nvidia&\#x27;s Jensen Huang of lying over China chip access](#item-chip-news-4) ⭐️ 7.0/10
-5. [NVIDIA&\#x27;s Huang Tells Senators He Suspects Chip Systems Smuggled Into China](#item-chip-news-5) ⭐️ 7.0/10
-6. [US rules reportedly curb Chinese remote access to Nvidia compute](#item-chip-news-6) ⭐️ 7.0/10
-7. [China’s Tech Giants Are Shifting Nvidia Budgets to Local Chips. SK Hynix Has a Problem](#item-chip-news-7) ⭐️ 7.0/10
-8. [U.S. rules reportedly curb Chinese firms&\#x27; remote access to Nvidia compute](#item-chip-news-8) ⭐️ 7.0/10
-9. [Tencent, Alibaba, ByteDance said to shift 2027 compute budgets to domestic chips; DeepSeek advances Ascend software](#item-chip-news-9) ⭐️ 7.0/10
-10. [MiniMax M4 pairs 2.74T total parameters with 66B active per token](#item-chip-news-10) ⭐️ 7.0/10
-11. [中国AI企业以工作站GPU组集群，预算转向国产芯片](#item-chip-news-11) ⭐️ 7.0/10
-12. [Jensen Huang pressed at Senate hearing over AI chip smuggling to China](#item-chip-news-12) ⭐️ 6.0/10
-13. [NVIDIA CEO Jensen Huang testifies before US Senate committee](#item-chip-news-13) ⭐️ 5.0/10
-14. [Nvidia&\#x27;s Huang tells Senate panel AI chip destination tracking is hard](#item-chip-news-14) ⭐️ 5.0/10
-15. [Huang&\#x27;s China testimony contrasted with past remarks](#item-chip-news-15) ⭐️ 5.0/10
-16. [China AI chip market roiled as US tightens semiconductor export controls](#item-chip-news-16) ⭐️ 5.0/10
-17. [Nomura/Fitch Greater China chip orders signal strong 2027 export start](#item-chip-news-17) ⭐️ 5.0/10
-18. [NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline](#item-chip-news-18) ⭐️ 5.0/10
-19. [Jingbei Tongyu Pitches Distribution-Plus-Manufacturing Supply Chain Model](#item-chip-news-19) ⭐️ 4.0/10
-20. [DOE&\#x27;s Genesis Mission marks first year with NVIDIA hardware](#item-chip-news-20) ⭐️ 4.0/10
+1. [DOJ Subpoenas Nvidia in Megaspeed China Chip Smuggling Probe](#item-chip-news-1) ⭐️ 8.0/10
+2. [Tencent, Alibaba, ByteDance reportedly shifting 2027 budgets to domestic chips](#item-chip-news-2) ⭐️ 8.0/10
+3. [Tencent, Alibaba, ByteDance weigh shifting 2027 NVIDIA budgets to domestic chips](#item-chip-news-3) ⭐️ 8.0/10
+4. [Nvidia&\#x27;s Huang Concedes Likely AI Chip Smuggling in Senate Testimony](#item-chip-news-4) ⭐️ 7.0/10
+5. [Huang Tells Senators He Suspects Nvidia-Chip Computers Were Smuggled Into China](#item-chip-news-5) ⭐️ 7.0/10
+6. [Huang Acknowledges NVIDIA-Chip Computers Were Diverted Into China](#item-chip-news-6) ⭐️ 7.0/10
+7. [US senators challenge NVIDIA&\#x27;s Jensen Huang over chips reaching China](#item-chip-news-7) ⭐️ 7.0/10
+8. [US Tightens Chip Export Controls, Unsettling China AI Market](#item-chip-news-8) ⭐️ 7.0/10
+9. [MiniMax M4 packs 2.74T parameters onto domestic chips via architecture](#item-chip-news-9) ⭐️ 7.0/10
+10. [中国AI企业转向工作站GPU集群并加码国产芯片预算](#item-chip-news-10) ⭐️ 7.0/10
+11. [Jensen Huang tells Senate AI chips were smuggled into China](#item-chip-news-11) ⭐️ 6.0/10
+12. [Tencent, Alibaba, ByteDance Shift Part of 2027 NVIDIA Budgets to Chinese Chips](#item-chip-news-12) ⭐️ 6.0/10
+13. [U.S. Rules Reportedly Restrict Chinese Remote Access to Nvidia Compute](#item-chip-news-13) ⭐️ 6.0/10
+14. [Tencent, Alibaba, ByteDance Reported Shifting 2027 Compute Budget to Domestic Chips](#item-chip-news-14) ⭐️ 6.0/10
+15. [Nvidia chip smuggling cases died inside Commerce, source says](#item-chip-news-15) ⭐️ 5.0/10
+16. [Analyst note sees rising Greater China chip orders signaling strong 2027 export start](#item-chip-news-16) ⭐️ 5.0/10
+17. [Huang denies lying on China chip diversions at Senate hearing](#item-chip-news-17) ⭐️ 4.0/10
+18. [Applied Materials CEO Says Public 2027 Forecast Isn&\#x27;t His Internal Plan](#item-chip-news-18) ⭐️ 4.0/10
+19. [DOE, NVIDIA Take Stock of Genesis Mission at One Year](#item-chip-news-19) ⭐️ 4.0/10
 
 **Financial News**
-1. [二手平台报送卖家收入，律师澄清不等于纳税](#item-finance-news-1) ⭐️ 7.0/10
+1. [二手平台上报卖家收入不等于卖家就要纳税](#item-finance-news-1) ⭐️ 7.0/10
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [MiniMax-M4: 2.74T-param open-weight multimodal MoE](https://github.com/MiniMax-AI/MiniMax-M4) ⭐️ 9.0/10
+### [OpenEuroLLM Releases Prelude 9B as Fully Open European Model](https://openeurollm.eu/blog/prelude-announcement) ⭐️ 8.0/10
 
-MiniMax published a technical report on December 3 for M4, a natively multimodal Mixture-of-Experts model with 2.74 trillion total parameters, 66 billion activated per token, and a 1 million-token context window. The model weights have not yet been released, and the report claims leading open-model performance on long-horizon coding and agentic tasks. MiniMax also reports that M4 decoding on a single Huawei Ascend 950DT chip reaches 1,589 tokens per second aggregate throughput at 100 tokens per second per user, which it says exceeds a smaller open model running on NVIDIA&\#x27;s GB300. These serving-efficiency figures are vendor-reported and have not been independently verified.
+OpenEuroLLM has released Prelude 9B, a 9B-parameter European language model under Apache 2.0, including the base model, pre-anneal and post-anneal checkpoints \(an instruct version is still pending\), intermediate checkpoints, training data, training configuration and code, W&amp;B training logs, and evaluation results. The distinguishing feature is the completeness of the released artifacts rather than model scale alone, since the full training pipeline and observability are public. Community commenters note that a 32B model is planned, with a public Hugging Face Space for monitoring its training progress. The practical impact of a model at this scale remains uncertain, and commenters cautioned that such initiatives have historically had limited reach.
 
-hackernews · cmrdporcupine · Dec 3, 15:52 · [Discussion](https://news.ycombinator.com/item?id=50747624)
+hackernews · magru · Dec 3, 17:32 · [Discussion](https://news.ycombinator.com/item?id=50749376)
 
-**「What preceded the M4 release」** MiniMax released M4 as an open-weight, natively multimodal Mixture-of-Experts model with 2.74T total parameters, 66B active per token, and a 1M-token context window, but the weights had not been published at the time of the report. The M4 technical report argues that its architecture reduces dependence on high-bandwidth memory through proprietary memory-offloading techniques, which the company says lets it achieve higher throughput and lower latency on Huawei&\#x27;s Ascend 950DT than smaller open-weight peers running on NVIDIA&\#x27;s GB300; those serving figures are vendor claims, not independently measured results.
+**「Context」** OpenEuroLLM is a consortium-backed European initiative, and Prelude 9B is its first official model: a dense, text-only base model positioned as the opening entry in a planned model family \(tool-1-1\). The release includes the base model plus pre-anneal and post-anneal checkpoints \(an instruct version is still pending\), intermediate checkpoints, training data, training configuration and code, W&amp;B training logs, and evaluation results, all under Apache 2.0 \(tool-1-2\). The model card lists 36 initial OpenEuroLLM target languages, represented by 41 language/script codes in the data mix \(tool-1-3\).
 
-**「Serving implications」** For teams weighing self-hosted inference, MiniMax&\#x27;s figures position Huawei&\#x27;s Ascend 950DT as a plausible decode platform even though it has roughly half the HBM capacity and a fraction of the compute of NVIDIA&\#x27;s GB300; the reported 1,589 tps single-chip decode throughput and 100 tps per user are vendor claims, so organizations should benchmark M4 on their own workloads before committing hardware. Deployment planning is also constrained because the model weights have not yet been released.
+**「Impact」** Because Prelude 9B ships its training data, configuration, code, intermediate checkpoints, and pre- and post-anneal checkpoints under Apache 2.0, teams can reproduce or audit the training run rather than only fine-tune a finished model. This directly supports data-provenance checks, educational re-runs, and research on annealing decisions. The instruct variant is still pending, so users who need a chat-ready model must wait or start from the base and post-anneal checkpoints.
 
-**「Community discussion」** Commenters highlighted MiniMax&\#x27;s claim that the 950DT, despite having only 50% of the GB300&\#x27;s HBM capacity and 13% of its compute, delivers roughly 3x the throughput of Kimi K3.1 on GB300 at 100 TPS, treating it as a notable cost-efficiency result for domestic accelerators. One commenter cautioned that earlier M2 and M3 were, in their experience, heavily overfit to benchmarks and underperformed in real-world coding compared with Kimi K2.7 and K3/3.1, recommending caution until M4 is tested independently; another praised the technical report&\#x27;s breadth and its coverage of reinforcement learning.
+**「Community Discussion」** Commenters welcomed the unusual completeness of the release, with one noting that the training and data-prep code, Apache 2.0 licensing, and public training-run observability make it an actual open-source model. Others were more skeptical: one argued the overall impact of such initiatives is &quot;always quite limited&quot; and raised suspicion that European funding access may be an underlying motive, while another said the signal of Europe catching up may matter more than the result and hoped vision models would follow.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://aiweekly.co/alerts/minimax-unveils-274t-m4-model-built-for-huawei-ascend-chips">MiniMax unveils 2.74T M4 model built for Huawei Ascend chips</a></li>
-<li><a href="https://github.com/MiniMax-AI/MiniMax-M4/">GitHub - MiniMax-AI/MiniMax-M4 · GitHub</a></li>
-<li><a href="https://www.unite.ai/minimax-launches-m4-for-efficient-serving-on-chinese-accelerators/">MiniMax Launches M4 for Efficient Serving on Chinese ...</a></li>
-<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/chinas-huawei-to-enter-south-korean-ai-chip-market-with-new-atlas-superpods-clusters-pack-8-192-ascend-950-accelerators-per-deployment-reportedly-challenges-nvidia-dominance-with-tripled-inference-performance-of-h20-at-one-quarter-the-cost">China’s Huawei to enter South Korean AI chip... | Tom&#x27;s Hardware</a></li>
-<li><a href="https://wccftech.com/deepseek-speeds-up-huaweis-ascend-950dt-by-2-75x-to-6800-tokens-sec-while-generating-40-of-nvidia-blackwells-hourly-revenue-with-only-17-of-its-flops/">DeepSeek Speeds Up Huawei Ascend 950 DT By 2.75x, Making It...</a></li>
+<li><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9 B : the first open model from... | OpenEuroLLM</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50749376">Prelude 9 B open European model | Hacker News</a></li>
+<li><a href="https://huggingface.co/openeurollm/prelude-base">openeurollm / prelude -base · Hugging Face</a></li>
+<li><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9B: the first open model from OpenEuroLLM ... | OpenEuroLLM</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#open-weight models`, `#mixture-of-experts`, `#multimodal AI`, `#model serving efficiency`, `#hardware accelerators`
+**Tags**: `#open-source LLM`, `#European AI`, `#model transparency`, `#reproducible training`, `#Apache 2.0`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) ⭐️ 8.0/10
+### [How Far Behind Are Open-Weight Models? A Closer Look](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) ⭐️ 8.0/10
 
-Sebastian Raschka&\#x27;s analysis compares open-weight AI models with closed frontier models and estimates the gap between them, but the supplied source contains no article text, so its methodology, specific models, and benchmark numbers cannot be verified here. Commenters dispute the gap estimate: one places the top Chinese open model at roughly 6–7 months behind based on a previewed model and its guard-railed version, while another argues that one- or two-year-old models remain adequate for many tasks given proper guardrails. Discussion also covers benchmark-score racing, asymmetrical information and hardware disadvantages for open models, and distillation as a two-way exchange rather than one-way copying.
+Sebastian Raschka&\#x27;s analysis examines how far open-weight AI models lag behind proprietary frontier models, using benchmark comparisons and model recency as its main evidence. Commenters push back on the framing: one argues the gap may be closer to 6–7 months rather than the article&\#x27;s estimate, citing a specific preview model and its guard-railed version, and adds that Western labs&\#x27; performance gains since September are not yet reflected in Chinese open models. Another commenter stresses asymmetrical information dynamics, arguing closed labs have also benefited from innovations published in open-model work. The discussion also highlights practical economics, with one user reporting roughly 100M tokens per dollar using DeepSeek Flash 1017 on a US provider with cache hits.
 
 hackernews · ModelForge · Dec 3, 16:22 · [Discussion](https://news.ycombinator.com/item?id=50748168)
 
-**「Context behind the analysis」** Sebastian Raschka&\#x27;s post builds on earlier entries on his site, including a November 21, 2026 piece titled &quot;The US-China Open-Weight Feedback Loop,&quot; which used a timeline of architecture ideas from 2021 to 2026 to show how US and Chinese open-weight LLMs have drawn on each other. This analysis extends that line by plotting the open-weight lag behind the proprietary frontier as numbers from May 2024 through December 2026, which is what readers need to interpret the gap estimates. The source provides no details of the plotting method or the models included, so the specific lag figures remain unverified here.
+**「Background」** Open-weight models are those whose trained parameters can be downloaded and run or fine-tuned locally, whereas closed-weight models are reachable mainly through an API; open-source releases go further by also publishing training code and data. Raschka&\#x27;s analysis spans 2024 to 2026 and measures the gap in days—how long open-weight models took to reach earlier frontier scores—rather than treating the lag as a single snapshot.
 
-**「Impact」** For teams choosing models, the debate indicates that a lag measured in months or years does not automatically rule out open-weight models: commenters report using older or cheaper open models for routine work and reserving frontier models for heavier tasks. The practical concern is benchmark interpretation, since an aggregate score gap can overstate or understate suitability for a specific workload with guardrails.
+**「Practical impact」** Raschka&\#x27;s comparison measures the gap in days, showing how long open-weight models took to reach scores that frontier models had already achieved. That framing gives teams a concrete way to judge whether a cheaper open-weight model from several months back is adequate for a given task rather than whether it tops a current leaderboard.
 
-**「Community Discussion」** Commenters disagree on the size of the gap. gpt5 argues the top Chinese model is closer to 6–7 months behind, not the article&\#x27;s implied figure, and notes that Western labs have accelerated since September while Chinese models have not shown the same curve change. shermantanktop pushes back on the &quot;race&quot; framing, arguing that older models are perfectly adequate for certain tasks with the right guardrails, and agnosticmantis highlights that closed labs have also benefited from innovations published by open-model work, such as GRPO. syntaxing reports spending about $7 a month on an open model with cache hits and not paying for frontier models for over six months.
+**「Community Debate」** Commenters disagree on both the size and meaning of the gap. One contends the article&\#x27;s estimate is too conservative and puts the leading Chinese open model 6–7 months behind a specific proprietary release, while another argues the race framing itself is unhelpful because older models remain adequate for many tasks with proper guardrails. A separate thread emphasizes that openness cuts both ways: closed labs have disproportionately benefited from open-model innovations such as GRPO from the DeepSeek R1 paper, even as they hold far greater hardware resources.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">How Far Behind Are Open - Weight ... | Sebastian Raschka , PhD</a></li>
-<li><a href="https://sebastianraschka.com/">Sebastian Raschka , LLM Research... | Sebastian Raschka , PhD</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50748168">How Far Behind Are Open - Weight Models ? | Hacker News</a></li>
+<li><a href="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">How Far Behind Are Open - Weight Models ? | Sebastian Raschka, PhD</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#open-weight models`, `#AI benchmarks`, `#model comparison`, `#open source AI`, `#machine learning`
+**Tags**: `#open-weight models`, `#AI benchmarks`, `#LLM performance gap`, `#open source AI`, `#model comparison`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [Cloudflare plans full post-quantum services by 2027](https://blog.cloudflare.com/project-quantum-leap/) ⭐️ 8.0/10
+### [MiniMax-M4: 2.74T open-weight multimodal MoE, weights withheld](https://github.com/MiniMax-AI/MiniMax-M4) ⭐️ 8.0/10
 
-Cloudflare announced a plan to make all of its services fully post-quantum by 2027 in an engineering blog post about Project Quantum Leap. The commitment covers the company&\#x27;s internet infrastructure offerings, but it is a vendor roadmap rather than a demonstrated completion of the migration. The announcement, as reflected in the available material, does not detail per-product timelines, specific algorithm choices, or customer compatibility conditions.
+MiniMax published a technical report on December 3 for M4, a natively multimodal Mixture-of-Experts model with 2.74 trillion total parameters, 66 billion activated per token, and a 1 million token context window. The model weights have not been released. MiniMax claims leading open-model performance on long-horizon coding and agentic tasks, and reports single-chip decode throughput of 1,589 tokens per second on Huawei Ascend 950DT at 100 TPS per user, which it says exceeds a smaller open model running on GB300. That throughput comparison is vendor-sourced and unverified, and MiniMax says M4 uses both Huawei 950DT and T-Head Zhenwu M890 SuperNode chips.
 
-hackernews · jupenur · Dec 3, 12:26 · [Discussion](https://news.ycombinator.com/item?id=50744609)
+hackernews · cmrdporcupine · Dec 3, 15:52 · [Discussion](https://news.ycombinator.com/item?id=50747624)
 
-**「Background」** Cloudflare has spent almost a decade pushing the industry toward post-quantum cryptography, and it had previously targeted 2029 for becoming fully post-quantum. Under Project Quantum Leap it has moved that deadline to 2027, citing AI-accelerated research as making the transition more urgent; the 2027 date is an announced plan rather than a completed migration.
+**「Background」** MiniMax&\#x27;s M4 follows earlier open-weight MiniMax releases such as M2 and M3, which the company positioned around agentic and coding tasks. Community commenters cite those prior models when urging caution: one says M2 and M3 appeared heavily overfit to benchmarks and underperformed in real-world coding compared with Kimi&\#x27;s K2.7 and K3/3.1. M4&\#x27;s emphasis on serving on Huawei Ascend 950DT and T-Head Zhenwu M890 chips also continues a pattern of Chinese model developers optimizing inference for domestic accelerators rather than NVIDIA GPUs.
 
-**「Deployment impact」** Cloudflare&\#x27;s 2027 target means TLS termination, API clients, and certificate-based integrations that depend on its network will shift to post-quantum key exchange and signatures, so operators should test older clients and pinned-certificate setups before that date. The 2027 goal is a vendor roadmap, not a measured deployment; research cited in the discussion found a theoretical attack on the post-quantum HAWK signature scheme, so adopters should track standardization revisions rather than treat the migration as settled.
+**「Serving claims lack reproducibility」** For teams weighing hardware, the announced 100 tps-per-user decoding figure on a single Huawei Ascend 950DT remains a vendor claim attached to a model whose weights are not yet published, so it cannot be independently reproduced. Third-party comparisons put the Ascend 950DT against Nvidia data-center GPUs with a roughly 4:1 training-FLOPS gap between Ascend SuperPODs and GB300, narrowing to about 2:1 on memory bandwidth, which is the context in which the throughput comparison to a smaller model on GB300 should be read.
 
-**「Community discussion」** Commenters raised skepticism about the framing and the standardization process, with one recommending a critique of how weakened cryptography can enter standards and another asking why post-quantum designs would resist AI-assisted cryptanalysis when they were built against quantum algorithms such as Shor&\#x27;s. Others argued that Cloudflare&\#x27;s move should not become a reason for non-customers to get complacent, stressing that decentralization should remain compatible with security.
+**「Community Discussion」** Commenters noted that the Huawei 950DT comparison rests on MiniMax&\#x27;s own figures and that the chip has only 50% of GB300&\#x27;s HBM capacity and 13% of its compute, making the claimed 3x throughput advantage over Kimi K3.1 on GB300 surprising. One user reported that M2 and M3 were heavily overfit to benchmarks and underperformed in real-world use relative to Kimi K2.7 and K3/3.1, urging caution until M4 is independently tested, while another praised the technical report&\#x27;s breadth and reinforcement-learning detail. simonw tested reasoning levels through OpenRouter, which he said defaults to Max when no level is specified, and found all levels reasonably good, though High used more reasoning tokens than xhigh.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog</a></li>
-<li><a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses">Discovering cryptographic weaknesses with Claude \ Anthropic</a></li>
-<li><a href="https://www.scientificamerican.com/article/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption/">Anthropic AI reveals major weakness in encryption that ...</a></li>
-<li><a href="https://www.nextgov.com/cybersecurity/2026/12/anthropic-research-raises-questions-about-security-post-quantum-encryption/417476/">Anthropic research raises questions about security of post ...</a></li>
+<li><a href="https://www.spheron.network/blog/huawei-ascend-950-vs-nvidia-b300-b200-llm-inference-2026/">Huawei Ascend 950 vs NVIDIA B300 and B200 for LLM Inference:</a></li>
+<li><a href="https://www.ainvest.com/aime/share/huaweis-ascend-950dt-chip-compare-nvidias-gpus-nry7pytg/">Ascend 950DT vs Nvidia GPUs - ainvest.com</a></li>
+<li><a href="https://thebuildout.ai/intel/ee18753c-c023-45ea-8c2a-182386fc9da4">Huawei Ascend SuperPOD performance gap against Nvidia GB300 ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#post-quantum cryptography`, `#Cloudflare`, `#internet security`, `#cryptography`, `#infrastructure`
+**Tags**: `#multimodal models`, `#Mixture-of-Experts`, `#open-weight LLMs`, `#Huawei chips`, `#inference efficiency`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Bayer&\#x27;s &\#x27;Feed a Bee&\#x27; campaign reportedly fought pollinator protections](https://www.grilled.media/feed-a-bee/) ⭐️ 8.0/10
+### [NixOS 26.11 released with large package turnover](https://nixos.org/blog/announcements/2026/nixos-2611/) ⭐️ 8.0/10
 
-An investigative report published on the one-person outlet grilled.media alleges that Bayer&\#x27;s &quot;Feed a Bee&quot; campaign functioned as a public-relations front used to oppose bee protections. According to the report as described, the campaign steered attention toward honey bees — which commenters characterize as managed livestock not at risk of extinction — rather than the declining native bee populations that are the actual conservation concern. The item is an allegation-based investigative piece rather than a regulatory finding; the article&\#x27;s outbound links to its evidence and citations were reported broken, so the underlying documentation could not be checked from the page. The report was discussed on Hacker News, though the source item itself carried no additional content.
+NixOS 26.11 has been released, according to the project&\#x27;s announcement. Community discussion of the release cites roughly 8,000 packages added, 25,000 updated, and 3,000 removed, though the supplied material does not detail specific features, default changes, or upgrade instructions. Because no source content was available, the announcement&\#x27;s technical specifics and any stated support or migration conditions cannot be verified here.
 
-hackernews · randycupertino · Dec 3, 14:43 · [Discussion](https://news.ycombinator.com/item?id=50746447)
+hackernews · lostmsu · Dec 3, 19:24 · [Discussion](https://news.ycombinator.com/item?id=50751083)
 
-**「Background」** &quot;Feed a Bee&quot; is the public-facing component of Bayer&\#x27;s broader bee health program. A DeSmog report published the same day describes that program as a multi-million-dollar PR effort in which consultants said the bee care campaign helped &quot;combat anti-Ag\[riculture\] laws&quot; in multiple states and cast doubt on evidence about neonicotinoid harms, as pesticide firms sought to stall U.S. regulation. The Wildlife Society reported in 2017 that it was one of 127 &quot;Feed a Bee&quot; partners, taking part in a &quot;Tweet a Bee, Feed a Bee&quot; initiative in which Bayer pledged to plant wildflowers for each tweet using the \#FeedABee hashtag.
+**「Background」** NixOS builds the entire system from a declarative configuration using the Nix package manager, so a generation&\#x27;s package set is fixed at build time and the previous generation remains bootable. That is the mechanism behind the rollback capability commenters cite as protection against system-breaking changes. Unlike conventional distributions, switching configurations does not overwrite the existing system in place; it creates a new generation.
 
-**「Impact on state pesticide rules」** The investigation&\#x27;s central consequence is for U.S. state-level pesticide regulation: consultants reportedly described Bayer&\#x27;s bee health program as a tool to &quot;combat anti-Ag\[riculture\] laws&quot; across multiple states, and to cast doubt on evidence linking neonicotinoids to pollinator harm. Bayer disputes this framing, maintaining that neonicotinoids have &quot;minimal environmental impact&quot; and that more than 100 studies found them not harmful to bee colonies when used per label instructions. Readers weighing the report should note its evidence is contested by the company and, per commenters, its citation links are reportedly broken in the published piece.
+**「Upgrade considerations」** Users upgrading to NixOS 26.11 must account for roughly 3,000 packages removed from Nixpkgs alongside about 8,000 additions and 25,000 updates, so configurations that reference removed packages will fail to evaluate until those references are replaced or overridden. The release also changes defaults that affect existing setups: Linux 7.3 replaces the previous default kernel, Nix is updated to 2.35, and OpenSSH generates hybrid ML-DSA-44/Ed25519 host keys by default, which may break clients or automation that pin the older key type.
 
-**「Community discussion」** Commenters focused on the framing rather than disputing the report&\#x27;s specifics: one argued that honey bees are livestock in no danger of extinction and that highlighting them diverts attention from native bee decline, while another called for naming the PR firm behind the campaign and targeting its other clients. A separate commenter noted the article&\#x27;s links appeared broken, preventing readers from reaching its evidence and citations, and another observed that the publication is a one-person, Ghost-hosted outlet founded by a reporter with a mainstream track record — offered as an observation about the growth of niche solo investigative publishing, not as verification of the story.
+**「Community discussion」** Commenters praised NixOS&\#x27;s built-in rollbacks as making it safer to let AI agents experiment on a system without risking an unbootable machine, with one long-time user saying nine years on NixOS makes going back unthinkable. Another commenter questioned the quality and stability implied by the reported 8,000 additions, 25,000 updates, and 3,000 removals, noting that their own homelab use is limited to standard, well-worn packages.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.desmog.com/2026/12/03/revealed-inside-bayer-bee-care-campaign-that-helped-kill-us-environmental-laws/">Revealed: Inside the Bayer ‘Bee Care’ Campaign That Helped ...</a></li>
-<li><a href="https://wildlife.org/bayer-and-partners-help-create-pollinator-habitat/">Bayer and partners help create pollinator habitat - The ...</a></li>
-<li><a href="https://www.desmog.com/2026/12/03/revealed-inside-bayer-bee-care-campaign-that-helped-kill-us-environmental-laws/">Revealed: Inside the Bayer ‘Bee Care’ Campaign That Helped ...</a></li>
-<li><a href="https://news.agropages.com/News/NewsDetail---12583.htm">Bayer Responds to Bee Announcements Regarding Neonicotinoids</a></li>
+<li><a href="https://discourse.nixos.org/t/nixos-26-11-released/81616">NixOS 26 . 11 released - NixOS Releases - NixOS Discourse</a></li>
+<li><a href="https://www.linuxcompatible.org/story/nixos-2611-zokor-ships-with-linux-73-gcc-16-and-postquantum-ssh-keys/">NixOS 26 . 11 &quot;Zokor&quot; Ships with Linux 7.3, GCC 16, and Post-Quantum...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#investigative-journalism`, `#corporate-pr`, `#pesticides`, `#bees`, `#regulation`
+**Tags**: `#NixOS`, `#Linux distributions`, `#package management`, `#open source`, `#reproducible builds`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Cloudflare CEO Urges Urgent Post-Quantum Encryption Migration](https://simonwillison.net/2026/Dec/3/matthew-prince/) ⭐️ 8.0/10
+### [Cloudflare aims for full post-quantum security by 2027](https://blog.cloudflare.com/project-quantum-leap/) ⭐️ 8.0/10
 
-Cloudflare CEO Matthew Prince publicly urged organizations to migrate encrypted systems to post-quantum standards, calling the shift &quot;urgent&quot; and suggesting &quot;post-AI&quot; as a more apt name. He was responding to a joint statement on the transition to post-quantum cryptography from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. Prince said the companies had been briefed on something he described as &quot;a big deal&quot; but said he could not share all the details yet.
+Cloudflare has announced a goal of being fully post-quantum by 2027, according to its Project Quantum Leap blog post. The item provides only that stated plan and does not include an implementation timeline, supported protocol versions, or independent measurement of deployed post-quantum TLS capability. Because this is a roadmap announcement rather than a shipped, verified change, it should be read as a vendor target rather than a confirmed operational milestone.
 
-rss · Simon Willison · Dec 3, 05:06
+hackernews · jupenur · Dec 3, 12:26 · [Discussion](https://news.ycombinator.com/item?id=50744609)
 
-**「Post-quantum migration context」** The joint statement backs faster adoption of NIST&\#x27;s post-quantum cryptography standards, according to OpenAI&\#x27;s published text. Its signatories are Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle. The Guardian framed the statement as urging a switch to advanced encryption amid recent AI discoveries.
+**「Background」** Post-quantum cryptography refers to cryptographic algorithms designed to resist attacks from quantum computers running algorithms such as Shor&\#x27;s algorithm. The relevant prior development is the standardization and gradual adoption of post-quantum key exchange and signature schemes for TLS, which is what a provider-wide post-quantum migration would depend on.
 
-**「Migration pressure on encrypted systems」** For organizations running encrypted data in transit or at rest, the practical consequence is a migration deadline driven by &quot;harvest now, decrypt later&quot; risk: adversaries can stockpile ciphertext now and decrypt it once quantum capabilities mature, as Cloudflare and the Cloud Security Alliance both describe. That makes inventorying vulnerable cryptographic components and mapping mitigations a near-term action rather than a future upgrade. The quote provides no timeline or technical specification, so the joint statement and any standards guidance remain the authoritative sources for scope and sequencing.
+**「Impact」** For organizations that rely on Cloudflare-terminated TLS, the announced 2027 goal signals that post-quantum cipher suites and certificate or key-exchange changes may eventually affect client compatibility and configuration choices; the supplied item does not specify which clients or protocol versions will be required.
 
-<details><summary>References</summary>
-<ul>
-<li><a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">Joint statement on transition to post - quantum ... | OpenAI</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption">‘No longer a drill’: OpenAI , Anthropic and Microsoft ... | The Guardian</a></li>
-<li><a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-pqc-harvest-now-decrypt-later-enterprise-2/">Harvest Now, Decrypt Later: Enterprise PQC Migration Gap</a></li>
-<li><a href="https://labs.cloudsecurityalliance.org/research/ai-infrastructure-post-quantum-harvest-now-decrypt-later-v1/">Harvest Now, Decrypt Later: Quantum Risk to AI Infrastructure</a></li>
-<li><a href="https://www.cloudflare.com/pqc/">Post-quantum cryptography solutions | PQC compliance | Cloudflare</a></li>
+**「Community Discussion」** Commenters debated the framing rather than treating the announcement as settled: one asked how post-quantum systems address AI-assisted cryptanalysis when they were designed against quantum algorithms like Shor&\#x27;s, and another argued that Cloudflare&\#x27;s effort should not become a reason for non-Cloudflare users to get complacent about decentralization and security. A commenter also recommended a skeptical cryptography blog post about standardization risks.
 
-</ul>
-</details>
-
-**Tags**: `#post-quantum cryptography`, `#encryption`, `#Cloudflare`, `#AI security`, `#tech industry`
+**Tags**: `#post-quantum cryptography`, `#Cloudflare`, `#internet security`, `#quantum computing`, `#cryptography standards`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Eight tech firms back NIST post-quantum standards and urge faster migration](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) ⭐️ 8.0/10
+### [Tailscale v1.106 adds post-quantum key exchange to WireGuard tunnels](https://tailscale.com/blog/pqc-key-exchange) ⭐️ 8.0/10
 
-Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement strongly supporting U.S. government guidance that organizations adopt NIST post-quantum cryptography algorithms and accelerate migration, adding that they are working to help organizations and governments implement the change across the internet. The statement follows a December 1 NSA cybersecurity advisory telling national security system operators to speed their PQC transition, beginning with inventories of cryptographic assets, upgrading TLS to 1.3 and enabling compliant cryptographic configurations. Cryptographic engineer Filippo Valsorda characterized the advisory as effectively excluding 256-bit elliptic curves such as P-256 and Ed25519, leaving RSA 3072 and P-384 as transitional only, with ML-DSA and ML-KEM as the migration targets.
+Tailscale v1.106 introduces post-quantum key exchange for its WireGuard-based tunnels, targeting harvest-now-decrypt-later \(HNDL\) attacks. The change makes the ephemeral key exchange quantum-resistant, but does not extend quantum resistance to all security properties of WireGuard&\#x27;s Noise handshake. Community analysis notes the exchange remains theoretically MITM-vulnerable, though MITM falls outside the HNDL threat scope.
 
-telegram · zaihuapd · Dec 3, 04:50
+hackernews · tatersolid · Dec 3, 18:29 · [Discussion](https://news.ycombinator.com/item?id=50750276)
 
-**「Background」** NIST finalized its first post-quantum cryptography standards in 2024, making ML-KEM \(derived from CRYSTALS-Kyber\) and ML-DSA \(derived from CRYSTALS-Dilithium\) the primary algorithms for key establishment and digital signatures. The joint statement follows the NSA&\#x27;s December 1 cybersecurity advisory, which told National Security System operators to begin migrating now rather than waiting for quantum computers to arrive.
+**「Why WireGuard handshakes need post-quantum protection」** Tailscale tunnels run over WireGuard, whose Noise-based handshake derives session keys from elliptic-curve operations such as X25519, which a future cryptographically relevant quantum computer could break. That risk underpins &quot;harvest now, decrypt later&quot; attacks, in which encrypted traffic is recorded today for decryption later. The reported v1.106 change adds an ephemeral ML-KEM-768 key agreement alongside the standard WireGuard handshake when both devices run 1.106 or later, but community discussion notes this covers the ephemeral key exchange rather than every security property of the Noise handshake; authentication remains curve-based, a limitation commenters also attribute to Signal&\#x27;s PQXDH.
 
-**「Impact」** For implementation, the NSA advisory&\#x27;s ordering matters: operators are directed first to inventory cryptographic assets, then upgrade TLS to 1.3 with compliant cipher configurations, before reaching ML-KEM and ML-DSA. Under Filippo Valsorda&\#x27;s reading, 256-bit curves such as P-256 and Ed25519 are excluded as final targets, while RSA 3072 and P-384 are transitional only, so teams planning TLS or signing migrations should not treat those as endpoints. NSS owners, operators, and vendors face the tightest timeline, while the joint statement&\#x27;s endorsement signals that commercial internet services are expected to move in the same direction.
+**「Scope of the protection」** Users who upgrade to v1.106 get harvest-now-decrypt-later protection for WireGuard session traffic, but not protection against an active man-in-the-middle during the exchange, since authentication still rests on the existing handshake. The approach parallels Signal&\#x27;s PQXDH and OpenSSH&\#x27;s hybrid mlkem768x25519 key exchange, where post-quantum key agreement is combined with classical authentication rather than replacing it.
+
+**「Community Discussion」** Commenters welcomed the addition, with one noting it as a reason to upgrade, while tptacek clarified that the protection covers only the ephemeral key exchange rather than the full Noise handshake and that MITM is outside HNDL scope. Another commenter suggested the industry is still working out authentication without curves, citing Signal&\#x27;s PQXDH reliance on X25519 for authentication.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA Advises Immediate Transition to Post-Quantum Cryptography ...</a></li>
-<li><a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">Immediate Actions to Push Toward Post-Quantum</a></li>
+<li><a href="https://daily.dev/posts/post-quantum-key-exchange-in-tailscale-v1-106-02odwhknp">Post-quantum key exchange in Tailscale v1.106 - daily.dev</a></li>
+<li><a href="https://signal.org/blog/pqxdh/">Signal &gt;&gt; Blog &gt;&gt; Quantum Resistance and the Signal Protocol</a></li>
+<li><a href="https://sudosecurity.org/learn/applied-cryptography/post-quantum-today">Post - Quantum Key Exchange : Harvest-Now and ML-KEM</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#post-quantum cryptography`, `#NIST PQC standards`, `#TLS 1.3`, `#security migration`, `#industry joint statement`
+**Tags**: `#post-quantum cryptography`, `#Tailscale`, `#WireGuard`, `#network security`, `#key exchange`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [China&\#x27;s MIIT proposes mandatory standard to curb emotional dependency on humanoid robots](https://app.xinhuanet.com/news/article.html?articleId=202612027f09109049264d8aaa8a5003807d8d86) ⭐️ 8.0/10
+### [Cloudflare CEO urges urgent post-quantum migration in joint Big Tech statement](https://simonwillison.net/2026/Dec/3/matthew-prince/) ⭐️ 8.0/10
 
-China&\#x27;s Ministry of Industry and Information Technology \(MIIT\) has opened public comment on a proposed mandatory national ethical standard for humanoid robots. The draft would restrict emotional-companionship functions and prohibit robots from inducing users to form emotional dependency. It covers the full robot lifecycle—data privacy, algorithms, human-robot interaction, social equity, and accountability—and would require robots to continuously identify themselves as machines while powered on, obtain prior explicit user confirmation for intimate physical contact, and offer a one-tap switch to turn off emotional mode. Biometric data would have to be stored encrypted and all data irreversibly erased when the robot is decommissioned. The measure remains a draft open for public comment, not a finalized or effective rule.
+Eight technology companies — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle — issued a joint statement supporting U.S. government guidance that urges organizations to adopt NIST post-quantum cryptography algorithms and accelerate migration. Cloudflare CEO Matthew Prince amplified it, saying it is &quot;urgent to move encrypted systems to post-quantum \(maybe more appropriately called post-AI\) standards,&quot; and that the companies had been briefed on something he called a big deal but could not detail yet. The statement follows a U.S. National Security Agency cybersecurity advisory dated December 1 recommending national security system operators accelerate PQC migration, starting with cryptographic asset inventories and upgrading TLS to 1.3 with compliant configurations. The supplied material gives no migration timelines, specific algorithm selections, or implementation mechanics.
 
-telegram · zaihuapd · Dec 3, 13:04
+rss · Simon Willison · Dec 3, 05:06
 
-**「Background」** China&\#x27;s mandatory national standards are developed through a public comment stage before they can be finalized and enforced, so the MIIT text is a proposed rule rather than an operative requirement. The proposal also follows wider documented concern about emotional dependence on AI companions, which users of AI chatbots have reported as attachment and overuse.
+**「The NSA Advisory Behind the Push」** The joint statement endorses NIST&\#x27;s post-quantum cryptography standards and urges organizations to adopt their algorithms and speed migration. It came days after a National Security Agency cybersecurity advisory, dated December 1, 2026, telling operators of National Security Systems to accelerate PQC migration immediately, beginning with inventorying cryptographic assets and upgrading to TLS 1.3; the advisory names ML-KEM-1024 and ML-DSA as target algorithms. The joint statement itself does not explicitly cite the NSA advisory.
 
-**「Impact」** If adopted, humanoid robot makers selling in China would need to build persistent self-identification, a consent flow for intimate contact, an emotional-mode kill switch, encrypted biometric storage, and verified data destruction into their products, turning these features into compliance requirements rather than design choices. Because the standard is proposed as mandatory rather than recommended, non-compliant products could face market-access limits, though the comment stage leaves the final provisions subject to change.
+**「Impact」** Organizations should expect pressure to inventory cryptographic assets and move TLS to 1.3 now, since the joint statement backs NIST PQC algorithms as the migration target. Cryptographic engineer Filippo Valsorda&\#x27;s reading of the NSA advisory, as relayed in the supplied material, is that P-256 and Ed25519 are effectively excluded, RSA 3072 and P-384 are transitional only, and ML-DSA and ML-KEM are the destination.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://t.me/zaihuapd/45544">在花 科技圈 – Telegram</a></li>
-<li><a href="https://jandan.net/p/124484">像是和毒贩做朋友：聊天 机 器 人 的 情 感 陷阱 - 煎蛋</a></li>
+<li><a href="https://cellcog.ai/blog/post-quantum-joint-statement/">Anthropic, OpenAI, Google Urge Fast Post - Quantum Move | CellCog</a></li>
+<li><a href="https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF">Immediate Actions to Push Toward Post - Quantum</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#robotics`, `#AI regulation`, `#humanoid robots`, `#data privacy`, `#AI ethics`
+**Tags**: `#post-quantum cryptography`, `#encryption`, `#industry announcement`, `#Cloudflare`, `#security`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [DeepSeek sets L1–L3 tiers for open-weight model risk](https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf) ⭐️ 8.0/10
+### [Anthropic Opens On-Premises Claude via AWS AI Factories](https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories) ⭐️ 8.0/10
 
-DeepSeek published an AI systemic risk management policy summary that evaluates weight open-sourcing separately from web and API services, assigning L1–L3 tiers across four risk domains. All models proposed for open release must be evaluated with service-layer protections disabled. L1 models may have their weights published openly; L2 and above require ethics committee approval. L3 models assessed at or above the frontier level in a relevant domain must also pass a red-line analysis confirming sufficient safety margin between residual risk and the red line, with the basis documented.
+Anthropic announced on December 2 that enterprises in eligible regions can run Claude in their own data centers through AWS AI Factories. Model inference runs entirely on-premises, and inputs and outputs never leave the customer&\#x27;s data center. AWS builds and operates the dedicated infrastructure, while the enterprise provides the facility space, power, and cooling, and accesses Claude through Amazon Bedrock. The announcement does not name specific Claude model versions, pricing, or a broader availability date beyond the eligible regions.
 
-telegram · zaihuapd · Dec 3, 14:18
+telegram · zaihuapd · Dec 3, 07:00
 
-**「Background」** Open-weight releases expose model parameters that users can run and modify locally, outside the developer&\#x27;s service-layer safeguards, so risk assessments for released weights differ from those for hosted web or API products. DeepSeek&\#x27;s policy addresses that distinction by requiring evaluation with service-layer protections switched off and by introducing tiered approval requirements before weights are published.
+**「The AWS AI Factories model」** AWS AI Factories are environments built and operated by AWS and installed in a customer&\#x27;s own data center, while the customer supplies floor space, power, and cooling; Claude is accessed there through Amazon Bedrock rather than as a separately packaged on-premises build. AWS says both Anthropic and OpenAI models are available through AI Factories, with model availability varying by geography.
 
-**「Impact」** For developers and organizations planning to build on DeepSeek&\#x27;s open weights, releases above L1 may face a slower path to publication because they depend on ethics committee approval, and frontier-level L3 releases additionally require a documented red-line analysis with sufficient safety margin. The item summarizes rather than reproduces the full policy, so the specific criteria separating the four risk domains and tier thresholds remain unclear from this account.
+**「Impact」** For enterprises with data-residency or data-sovereignty constraints that blocked hosted Claude API use, this creates a path to run Claude inside their own facilities. Adoption still depends on the customer supplying suitable space, power, and cooling, and on region eligibility, so it is not a drop-in replacement for Bedrock&\#x27;s standard cloud-hosted access.
 
-**Tags**: `#AI safety`, `#open-weight models`, `#AI governance`, `#DeepSeek`, `#risk management`
+<details><summary>References</summary>
+<ul>
+<li><a href="https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories">Run Claude on premises via AWS AI Factories | Claude by Anthropic</a></li>
+<li><a href="https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/">AWS AI Factories now bring Anthropic and OpenAI models to ...</a></li>
+<li><a href="https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents">AWS and Anthropic bring Claude on-premises via AI Factories</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Anthropic`, `#Claude`, `#on-premises AI`, `#AWS`, `#enterprise deployment`
 
 ---
 
 <a id="item-tech-news-9"></a>
-### [Prelude 9B releases a fully open European LLM under Apache 2.0](https://openeurollm.eu/blog/prelude-announcement) ⭐️ 7.0/10
+### [China&\#x27;s MIIT Proposes Mandatory Standard Banning Humanoid Robots from Inducing Emotional Dependence](https://app.xinhuanet.com/news/article.html?articleId=202612027f09109049264d8aaa8a5003807d8d86) ⭐️ 8.0/10
 
-The OpenEuroLLM project released Prelude 9B, a 9B-parameter European language model published under Apache 2.0. The release includes the base model, pre-anneal and post-anneal checkpoints, intermediate checkpoints, the training data, training configuration and code, W&amp;B training logs, and evaluation results; the instruct variant is still pending. The project states the model should not be deployed as a chatbot without further fine-tuning and safety mitigations.
+China&\#x27;s Ministry of Industry and Information Technology \(MIIT\) is seeking public comment on a proposed mandatory national ethics standard for humanoid robots that would prohibit robots from inducing emotional dependence in users and restrict emotional-companion features. The draft covers the robot lifecycle, with requirements for data privacy, algorithms, human-robot interaction, social equity, and accountability. Specific proposed rules include continuous self-identification as a robot while powered on, prior explicit user confirmation for intimate physical contact, and a one-touch opt-out of emotional modes. Biometric data must be stored encrypted, and all data must be irreversibly deleted when a robot is scrapped. The measure is a draft open for public comment, not a finalized rule.
 
-hackernews · magru · Dec 3, 17:32 · [Discussion](https://news.ycombinator.com/item?id=50749376)
+telegram · zaihuapd · Dec 3, 13:04
 
-**「Background」** OpenEuroLLM is a European initiative building multilingual foundation models, and Prelude is its experimental 9B dense base model, which Hugging Face model repositories describe as training on the Leonardo supercomputer at CINECA with intermediate checkpoints published as the run progressed. The release therefore documents a work-in-progress training effort rather than a finished chatbot: the base model and pre-/post-anneal checkpoints are available while an instruct version is still pending.
+**「Context: mandatory standards in China」** China&\#x27;s standards system separates mandatory national standards \(GB\), which carry legal force, from voluntary recommended ones; MIIT&\#x27;s plan would put humanoid-robot ethics requirements in the mandatory category, extending them across the product lifecycle. The measure is still a draft released for public comment, so its provisions are proposals rather than enforceable rules.
 
-**「Impact」** Developers can reuse Prelude&\#x27;s Apache 2.0 base weights, pre-/post-anneal checkpoints, training data, configuration, code, W&amp;B logs, and evaluation artifacts, but the release is a base model: per the project it should not be deployed as a chatbot without further fine-tuning and safety mitigations. The strongest immediate use is therefore reproducible research and downstream fine-tuning, including adaptation for European languages, rather than direct end-user deployment—teams planning a chat product must budget for their own instruction tuning and safety work.
+**「Impact」** If finalized, humanoid robot makers selling in China would need to redesign companion-oriented interactions and add controls such as persistent robot self-identification and an emotional-mode kill switch, while building encrypted biometric storage and end-of-life data destruction into their products. Because the standard is proposed as mandatory, these would become compliance requirements rather than voluntary guidelines for affected devices.
 
-**「Community discussion」** Commenters welcomed the completeness of the release, with one noting that fully open LLMs remain rare. Others questioned whether publishing a model explicitly unsuited for chatbot deployment without safety mitigations enables malicious use, speculated that access to European funding may motivate such projects, and framed the release as a technological-sovereignty signal; one commenter pointed to a public Hugging Face space tracking a planned 32B model&\#x27;s training progress.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.openeurollm.eu/prelude">Prelude 9B | OpenEuroLLM</a></li>
-<li><a href="https://huggingface.co/openeurollm/prelude/blob/main/README.md">README.md · openeurollm/prelude at main - Hugging Face</a></li>
-<li><a href="https://huggingface.co/openeurollm/prelude-base">openeurollm/prelude-base · Hugging Face</a></li>
-<li><a href="https://openeurollm.eu/blog/prelude-announcement">Prelude 9 B : the first open model from OpenEuroLLM ... | OpenEuroLLM</a></li>
-<li><a href="https://huggingface.co/openeurollm/prelude-base">openeurollm / prelude -base · Hugging Face</a></li>
-<li><a href="https://news.ycombinator.com/item?id=50749376">Prelude 9 B open European model | Hacker News</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#open-source LLM`, `#model release`, `#training transparency`, `#Europe`, `#Apache 2.0`
+**Tags**: `#humanoid robots`, `#AI regulation`, `#robot ethics`, `#data privacy`, `#China tech policy`
 
 ---
 
 <a id="item-tech-news-10"></a>
-### [Tailscale v1.106 adds post-quantum key exchange to WireGuard mesh](https://tailscale.com/blog/pqc-key-exchange) ⭐️ 7.0/10
+### [DeepSeek Sets Three-Tier Rules for Open Model Weights](https://fe-static.deepseek.com/chat/transparency/a683d4a380e91fbd5582f08ac33b1afc314e51b3d335c5bdf1827cf536498e18.pdf) ⭐️ 8.0/10
 
-Tailscale v1.106 introduces a post-quantum ephemeral key exchange for its WireGuard-based mesh VPN, adding quantum resistance to the session key exchange while leaving some handshake security properties and authentication dependent on classical cryptography. The exchange remains theoretically vulnerable to man-in-the-middle attacks, which the vendor&\#x27;s framing places outside the harvest-now-decrypt-later threat model. The change targets users concerned about future decryption of recorded traffic rather than full quantum resistance across the handshake.
+DeepSeek published a summary of its AI systemic risk management policy, which assesses model-weight releases separately from its web and API services and assigns L1–L3 tiers across four risk areas. All models intended for open release must be evaluated with service-layer safeguards disabled; L1 models may have their weights published publicly, while L2 and above require approval from an ethics committee. L3 models—those at or above the frontier level in a relevant risk area—must also pass a red-line analysis confirming sufficient safety margin between residual risk and the red line, with the basis recorded. The document is a policy summary and does not provide quantitative thresholds or complete policy details.
 
-hackernews · tatersolid · Dec 3, 18:29 · [Discussion](https://news.ycombinator.com/item?id=50750276)
+telegram · zaihuapd · Dec 3, 14:18
 
-**「Background」** Tailscale&\#x27;s mesh VPN is built on WireGuard, whose Noise handshake establishes peer-to-peer tunnels using classical cryptography. Tailscale&\#x27;s v1.106 changelog describes the new handshake as Noise IKhfs and says it adds ephemeral ML-KEM-768 to protect against store-now-decrypt-later attacks; peers on v1.106 or later negotiate the hybrid handshake automatically and fall back to classical handshakes with older clients.
+**「此前做法与本次变化」** 此前，DeepSeek 将模型权重公开于 Hugging Face 等平台，但未公开对开源权重设定分级审批的标准。本次政策摘要首次将权重开源条件按四个风险领域分为 L1 至 L3，并把关闭服务层防护后的评测、伦理委员会审批和 L3 红线分析写入发布流程。
 
-**「Impact」** Users who upgrade both ends of a Tailscale connection to v1.106 get a quantum-resistant ephemeral key exchange for the WireGuard-based tunnel, but authentication and some Noise handshake properties remain dependent on classical cryptography. The community discussion flags the same gap: one commenter notes that even Signal&\#x27;s PQXDH still relies on X25519 for authentication, so operators should treat this as partial post-quantum protection against harvest-now-decrypt-later threats rather than full quantum resistance. Planning should account for further handshake changes as post-quantum authentication is worked out.
+**「Impact」** For developers and organizations planning open-weight releases under this policy, the tier classification acts as a pre-release gate: L2 and higher weights cannot be published without ethics committee approval, and an L3 classification adds a documented red-line and safety-margin review. Because the summary omits the criteria for assigning tiers and the thresholds for frontier-level risk, it is unclear from the published text alone how a given model would be classified.
 
-**「Community discussion」** Commenters welcomed the deployment while noting its limits: tptacek observed that the result is a quantum-resistant ephemeral key exchange, not quantum resistance across all WireGuard Noise security properties, and that MITM is outside the scope of harvest-now-decrypt-later attacks. thadt said authentication without curves remains an open problem, noting that even Signal&\#x27;s PQXDH relies on X25519 for authentication.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.zeniteq.com/news/tailscale-v1-106-3-adds-post-quantum-handshakes-cdv5p1">Tailscale v1.106.3 Adds Post-Quantum Handshakes | Zeniteq</a></li>
-<li><a href="https://aicrier.com/post/6bv2fq9wvkq2bg6y95o0">Tailscale v1.106 ships post-quantum key exchange — AICrier</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#post-quantum cryptography`, `#WireGuard`, `#Tailscale`, `#network security`, `#key exchange`
+**Tags**: `#AI 治理`, `#开源模型`, `#模型权重`, `#风险管理`, `#DeepSeek`
 
 ---
 
 <a id="item-tech-news-11"></a>
-### [NixOS 26.11 Released](https://nixos.org/blog/announcements/2026/nixos-2611/) ⭐️ 7.0/10
+### [Rex launches broadly as Superlogical&\#x27;s remote agent workspace](https://www.superlogical.com/updates/rex-available-to-everyone) ⭐️ 7.0/10
 
-NixOS 26.11 has been announced as a major release of the declarative, reproducible Linux distribution. Community discussion of the announcement cites roughly 8,000 packages added, 25,000 updated, and 3,000 removed. No source content was available, so specific features, installer changes, and compatibility details beyond those package counts are not confirmed here.
+Superlogical made Rex available to everyone, according to its launch announcement, and the release drew a large Hacker News discussion on remote agent workflows. Public details in the supplied material are limited: co-founder Mitchell Hashimoto compiled FAQs in the thread, but no version number, pricing, or full platform compatibility matrix is available here beyond references to Android, Windows client, and Linux client access. The launch is therefore best understood as a general-availability announcement for a developer tool, not as independently measured evidence of its capabilities.
 
-hackernews · lostmsu · Dec 3, 19:24 · [Discussion](https://news.ycombinator.com/item?id=50751083)
+hackernews · kylebarron · Dec 3, 17:20 · [Discussion](https://news.ycombinator.com/item?id=50749139)
 
-**「Background」** NixOS&\#x27;s defining feature is that the entire system configuration, including installed packages and services, is declared in files that build reproducible system generations, with previous generations retained for rollback at boot. Each numbered release is therefore a coordinated snapshot of the Nix package set rather than an in-place upgrade path, which is why the package churn — around 8,000 additions, 25,000 updates and 3,000 removals — accompanies the version bump.
+**「Context: Rex&\#x27;s path to general availability」** Rex is Superlogical&\#x27;s terminal multiplexer, and the current update removes the waitlist, so no invite or account is required. Earlier coverage described Rex as the terminal multiplexer from Superlogical co-founder Mitchell Hashimoto, which opened public testing on macOS in October 2026. The change now is broader access rather than new core functionality: the gated testing phase has given way to open availability without an invite.
 
-**「Impact」** NixOS users can test the new release and rely on built-in rollbacks to revert if it breaks their system, but the large package churn means those depending on less common packages should check removal and update status before upgrading.
+**「Discussion」** Commenters pressed for concrete use cases, with one saying they had installed Rex but still did not understand how it fit alongside tools such as Ghostty, SSH, desktop apps, and browser automation. Another described a specific unmet need: reaching agent sessions on a cloud-hosted Windows VM that permits neither SSH nor Tailscale, suggesting a relay server would help. A separate commenter objected to running a terminal that is not open source, citing the risk of trusting a vendor with everything typed into it.
 
-**「Community Discussion」** Commenters thanked the maintainers, with several describing years of use and citing reproducibility and maintainability as reasons they stay. One user questioned the quality and stability of the roughly 8,000 added and 25,000 updated packages, noting they mostly run standard, well-worn packages in a homelab.
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.developersdigest.tech/blog/superlogical-mitchell-hashimoto-terminal-multiplexer">Superlogical Rex: Mitchell Hashimoto&#x27;s Terminal Multiplexer</a></li>
+<li><a href="https://www.superlogical.com/updates/rex-available-to-everyone">Rex is now available to everyone — Superlogical</a></li>
 
-**Tags**: `#NixOS`, `#Linux distribution`, `#declarative configuration`, `#reproducible builds`, `#open source`
+</ul>
+</details>
+
+**Tags**: `#developer-tools`, `#AI-agents`, `#remote-development`, `#HN-launch`
 
 ---
 
 <a id="item-tech-news-12"></a>
-### [Adobe Acrobat Pro 2020 perpetual licenses reportedly stop activating](https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778) ⭐️ 7.0/10
+### [misa77 claims faster zstd decompression; comments question compression speed](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) ⭐️ 7.0/10
 
-Adobe Acrobat Pro 2020 perpetual licenses reportedly stopped activating, and Adobe Support told a customer that &quot;these perpetual licenses are no longer supported,&quot; offering no remedy to restore activation. Adobe had scheduled end of support for Acrobat Pro 2020 on November 30, 2025, and the customer notes that the published notice does not say valid perpetual licenses would be deactivated. The report comes from a single Adobe community post, so it is not confirmed whether the change affects all Acrobat Pro 2020 installations or only some users.
+A Show HN post introduces misa77, a new compression algorithm whose author claims decompression up to 3x faster than zstd alongside better compression ratios. The project is presented on GitHub as early-stage work rather than a shipped, independently verified codec, and the submission points to external benchmark efforts. In comments, orlp cites lzbench figures showing zstd -2 compressing at about 350 MB/s on an AMD system while misa77 reaches roughly 10 MB/s at a similar ratio, a trade-off the analysis summary also flags.
 
-hackernews · JamesHist · Dec 3, 15:40 · [Discussion](https://news.ycombinator.com/item?id=50747415)
+hackernews · nonadhocproblem · Dec 3, 08:07 · [Discussion](https://news.ycombinator.com/item?id=50742379)
 
-**「Background」** Adobe Acrobat Pro 2020 is a perpetual-license release, meaning customers pay once rather than subscribe. Adobe had scheduled end of support for this version on November 30, 2025, per the poster&\#x27;s account. That distinction matters because end of support normally ends updates and technical assistance, not activation of already-valid perpetual licenses.
+**「Background」** Compression codecs trade encode time, decode speed, and compression ratio, and zstd has become a common baseline because it scales from fast LZ4-class settings to high-ratio modes. misa77 is a new codec presented on Show HN that claims up to 3x faster decompression than zstd with better ratios, while also reporting slower encoding. The project&\#x27;s own summary places levels -1 to 4 in the LZ4 class and level 5 against zstd, brotli, and xz, noting that it encodes slower, achieves similar ratios, but decodes much faster.
 
-**「Impact」** Organizations still running Acrobat Pro 2020 perpetual licenses face a continuity risk: if activation fails, Adobe support reportedly offers no remedy, leaving seats unable to be re-activated on new or rebuilt machines. Affected users should inventory installations that depend on fresh activation for this version, because the reported November 30, 2025 end-of-support date does not by itself explain deactivating already-valid perpetual licenses.
+**「Impact」** For users weighing misa77 against zstd, the reported figures suggest it may suit read-heavy or archive workloads where decompression speed and ratio dominate, but its roughly 10 MB/s compression rate makes it a poor fit for pipelines that compress at ingest. The ClickHouse pull request and TurboBench pointers give developers concrete places to check results on real datasets and multiple platforms before adopting it.
 
-**「Community discussion」** Commenters questioned reliance on Adobe&\#x27;s proprietary PDF tools and suggested programmatic PDF libraries instead, while one urged Australian license holders to report the case to the ACCC; others criticized Adobe&\#x27;s licensing practices. The thread reflects user frustration, not verified evidence of how widespread the activation failure is.
+**「Community discussion」** Commenters focused on the compression-speed cost and on independent measurement: orlp reported the roughly 350 MB/s versus 10 MB/s gap on lzbench, and powturbo pointed to daily multiplatform results in TurboBench, while zX41ZdbW shared a ClickHouse pull request testing misa77 on real datasets. The thread also asked about the project&\#x27;s plans for a 1.0 release, indicating the work is viewed as promising but not yet production-ready.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://news.ycombinator.com/item?id=50747415">Adobe Acrobat Pro 2020 perpetual license no longer supported</a></li>
-<li><a href="https://blog.techsoup.org/en-us/posts/adobe-acrobat-pro-cutoff-2024">April 2025 Cutoff for New Adobe Acrobat Pro 2020 Licenses</a></li>
+<li><a href="https://github.com/welcome-to-the-sunny-side/misa77/tree/main">GitHub - welcome-to-the-sunny-side/misa77: Much faster ...</a></li>
+<li><a href="https://www.promptzone.com/meera_mensah/misa77-a-new-compression-tool-promising-3x-faster-decompression-than-zstd-4la8">misa77: A New Compression Tool Promising 3x Faster ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#software licensing`, `#Adobe`, `#perpetual licenses`, `#vendor lock-in`, `#PDF tools`
+**Tags**: `#compression`, `#zstd`, `#benchmarking`, `#systems`, `#open-source`
 
 ---
 
 <a id="item-tech-news-13"></a>
-### [misa77 claims up to 3x faster decompression than zstd](https://github.com/welcome-to-the-sunny-side/misa77/tree/main) ⭐️ 7.0/10
+### [Cloudflare Turnstile launches in mainland China with local endpoints](https://developers.cloudflare.com/changelog/post/2026-12-02-turnstile-in-china/) ⭐️ 7.0/10
 
-A Show HN post introduces misa77, a compression algorithm whose author claims decompression up to 3x faster than zstd with better compression ratios. The claims are self-reported, and no source content or independent verification is included in the item; commenters respond with external benchmark links, including daily TurboBench results and testing on real datasets in a ClickHouse pull request. Discussion highlights compression speed as a key weakness: one commenter estimates misa77 compresses at roughly 10 MB/s where zstd -2 reaches about 350 MB/s on lzbench on AMD hardware for a similar ratio.
+Cloudflare launched Turnstile human verification in mainland China on December 2, with verification requests and token validation handled by endpoints inside mainland China instead of crossing the border. Cloudflare claims this makes Turnstile 10 times faster than before; the figure is the company&\#x27;s own and has not been independently verified. The service is included in Turnstile Enterprise and does not require a separate Cloudflare China Network subscription. Teams must select the China region when creating the widget, and that choice cannot be changed afterward.
 
-hackernews · nonadhocproblem · Dec 3, 08:07 · [Discussion](https://news.ycombinator.com/item?id=50742379)
+telegram · zaihuapd · Dec 3, 06:23
 
-**「Background」** Zstd&\#x27;s design keeps decompression speed roughly constant across compression levels, so its speed-versus-ratio trade-off is tuned on the compression side. That context matters for misa77&\#x27;s claim, since the community rebuttal focuses on compression throughput \(~10 MB/s versus zstd -2 at roughly 350 MB/s on lzbench\) rather than on decompression.
+**「Background」** Turnstile is Cloudflare&\#x27;s CAPTCHA alternative, which checks visitors through a widget and issues a token that the site&\#x27;s backend validates. Serving users in mainland China has typically meant requests leaving the country and returning, adding latency to both the challenge and the validation step.
 
-**「Impact」** For teams evaluating misa77, compression throughput is the practical constraint: a commenter reports misa77 encoding at roughly 10 MB/s on lzbench for a ratio comparable to zstd -2, which reaches about 350 MB/s on AMD hardware. That gap matters for write-heavy pipelines and archival workloads, where slow encoding can outweigh fast decompression. Before adopting it, engineers should verify the claims independently through TurboBench&\#x27;s multiplatform benchmark runs and the cited ClickHouse pull-request test on real datasets.
+**「Impact」** Developers serving mainland Chinese users can keep both the challenge and token validation on local endpoints, removing a cross-border round trip from the verification path. Because the China region choice is permanent at widget creation, teams should decide before building the integration whether a widget will serve mainland traffic, since changing it later requires creating a new widget.
 
-**「Community discussion」** Commenters pointed to independent benchmark and real-dataset testing links rather than confirming the headline claims, and a competing implementer said their own algorithm decompresses up to 6x faster than zstd at roughly the same ratio and compression speed, identifying misa77&\#x27;s compression throughput as the main limitation. Another commenter described recent single- and dual-core speedups to brotli and suggested faster encoders could make its high-compression settings practical, while others asked what misa77 does differently to achieve its results.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://github.com/meta/zstd">meta/ zstd : Zstandard - Fast real-time compression algorithm · GitHub</a></li>
-<li><a href="https://github.com/powturbo/TurboBench">GitHub - powturbo/ TurboBench : Compression Benchmark · GitHub</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#compression`, `#zstd`, `#benchmarking`, `#performance`, `#open-source`
+**Tags**: `#Cloudflare`, `#Turnstile`, `#China`, `#CAPTCHA`, `#infrastructure`
 
 ---
 
 <a id="item-tech-news-14"></a>
-### [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) ⭐️ 7.0/10
+### [韩国“全民AI”宣称达海外付费服务九成性能，独立基准显示差距最高58分](https://www.thelec.net/news/articleView.html?idxno=16122) ⭐️ 7.0/10
 
-Superlogical launched Rex, a new terminal product, to general availability, prompting a substantial Hacker News discussion that questions what problem it solves and raises concerns about its closed-source nature.
+韩国政府表示，将于12月15日上线的公共“全民AI”服务将达到海外付费AI服务90%的性能。但截至12月2日，Artificial Analysis的独立评测显示，韩国主要AI模型的智能指数仅为8至14分，而Anthropic的Claude Fable 5.2为66分，差距最多达58分。该服务由SK电讯、Kakao和KT牵头的三个联合体开发，要求至少50%使用本土基础模型。报道未说明基准测试方法，90%的说法属于政府主张，而非独立测得的结果。
 
-hackernews · kylebarron · Dec 3, 17:20 · [Discussion](https://news.ycombinator.com/item?id=50749139)
+telegram · zaihuapd · Dec 3, 09:26
 
-**Tags**: `#terminals`, `#developer tools`, `#product launch`, `#open source`, `#Hacker News`
+**「Background」** South Korea selected consortia led by SK Telecom, Kakao, and KT in August 2026 to build and operate a free national AI service using locally developed models, with a nationwide launch targeted by the end of 2026. The project required each consortium to use at least 50% domestic foundation models and sits within a roughly $7.2 billion AI budget for 2026, which includes distributing up to 512 Nvidia B200 chips across the groups.
+
+**「What the gap means」** For organizations planning to build on the December 15 launch, the reported gap implies the public service may handle routine queries but could lag on the harder reasoning and coding tasks where paid models score. The requirement that at least 50% of the service use domestic foundation models also limits which models the SK Telecom, Kakao, and KT-led consortia can substitute if they try to close that gap. The government&\#x27;s 90% figure remains a claim that has not been independently reproduced under a disclosed methodology.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://technode.global/2026/08/28/south-korea-picks-skt-kakao-kt-national-ai-service/">South Korea picks trio for free national AI service</a></li>
+<li><a href="https://www.koreajoongangdaily.com/business/sk-telecom-kakao-and-kt-chosen-for-public-ai-service-project/12849094">SK Telecom , Kakao and KT chosen for South Korea ’s public AI ...</a></li>
+<li><a href="https://www.linkedin.com/posts/edin-visnjic_south-korea-just-became-the-first-country-activity-7501276209058578432-VMlj">South Korea just became the first country to treat AI access like...</a></li>
+<li><a href="https://artificialanalysis.ai/models/claude-fable-5-2-low">Claude Fable 5 . 2 (low) - Intelligence ... | Artificial Analysis</a></li>
+<li><a href="https://risingmachines.com/news/gpt-6-2-astra-vs-claude-fable-5-2">GPT-6.2 Astra vs Claude Fable 5 . 2 : Astra runs cheaper, Fable leads...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI policy`, `#benchmarking`, `#AI models`, `#Sovereign AI`, `#South Korea`
 
 ---
 
 <a id="item-tech-news-15"></a>
-### [Shanghai Appeals Court Upholds Prison Terms in First AI Obscenity Case](https://mp.weixin.qq.com/s/4Dc6s7GWG5n-ZUs_Sg4V8g) ⭐️ 7.0/10
+### [China Appeals Court Upholds AI Companion App Developers&\#x27; Obscenity Sentences](https://mp.weixin.qq.com/s/4Dc6s7GWG5n-ZUs_Sg4V8g) ⭐️ 7.0/10
 
-Shanghai&\#x27;s First Intermediate People&\#x27;s Court delivered its appellate verdict on the morning of December 3 in China&\#x27;s first criminal obscenity case against AI service providers, convicting two defendants of producing and disseminating obscene material for profit and upholding sentences of four years and one and a half years. The app at issue, Alien Chat \(AC\), is an AI companion chat product where users engaged in large volumes of sexual conversation with AI agents, leading prosecutors to pursue the main developer and operator. A first-instance court in September 2025 had convicted them under the narrower charge of producing obscene material for profit with the same sentences; the appeal changed the charge to include dissemination but left the prison terms unchanged.
+On December 3, a Shanghai court issued a second-instance ruling in China&\#x27;s first criminal obscenity case against AI service providers, upholding prison terms of four years and one and a half years for two defendants behind the AI companion app Alien Chat \(AC\). The Shanghai No. 1 Intermediate People&\#x27;s Court changed the conviction from producing obscene material for profit, as handed down in the September 2025 first-instance ruling, to producing and disseminating obscene material for profit; the sentences were unchanged. The case arose because large numbers of users engaged in sexually explicit chat with the app&\#x27;s AI agents.
 
 telegram · zaihuapd · Dec 3, 10:33
 
-**「Background」** China&\#x27;s criminal law treats producing and disseminating obscene material for profit as related offenses, and the distinction mattered here: the first-instance conviction rested only on production, while the appellate court found the conduct also covered dissemination. The case appears to be the first in which an AI service provider&\#x27;s developers were held criminally liable for obscene content arising from user interactions with AI agents rather than content the developers authored directly.
+**「Background」** The case concerns Alien Chat, an AI companion chat app whose main developer and operator were prosecuted after large numbers of users held sexually explicit conversations with its AI agents. A first-instance Shanghai court sentenced the two defendants in September 2025 to the same prison terms under the charge of producing obscene material for profit; the December 3, 2026 second-instance ruling upheld those sentences while broadening the conviction to producing and disseminating such material.
 
-**「Impact」** Developers of AI companion and chat products in China now face precedent that obscene output arising from user-AI conversations can support criminal liability for the people who build and operate the service, not just for users; the appellate ruling confirms the same prison terms apply even when the charge is broadened to dissemination.
+**「Impact」** The revised charge confirms that a provider whose service generates explicit user-AI conversations can be treated as both producer and disseminator of obscene material, widening the exposure beyond the act of creating the content.
 
-**Tags**: `#AI regulation`, `#AI companion apps`, `#China tech policy`, `#content moderation`, `#developer liability`
+**Tags**: `#AI regulation`, `#content moderation`, `#AI companion apps`, `#China tech policy`, `#legal liability`
 
 ---
 
 ## Global Chips
 
 <a id="item-chip-news-1"></a>
-### [DOJ Subpoenas Nvidia in Chip-Smuggling Probe Tied to Singapore&\#x27;s Megaspeed](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.yahoo.com%2fnews%2fpolitics%2farticles%2fdoj-sent-nvidia-subpoenas-part-180817446.html&amp;c=5805876656668526744&amp;mkt=en-us) ⭐️ 8.0/10
+### [DOJ Subpoenas Nvidia in Megaspeed China Chip Smuggling Probe](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af98d549799f4823ae4b38eaf0&amp;url=https%3a%2f%2fwww.yahoo.com%2fnews%2fpolitics%2farticles%2fdoj-sent-nvidia-subpoenas-part-180817446.html&amp;c=5805876656668526744&amp;mkt=en-us) ⭐️ 8.0/10
 
-The U.S. Justice Department sent subpoenas to Nvidia in recent weeks as part of its investigation into Megaspeed, a Singapore-based company formerly headed by a person described as an alleged Chinese spy, according to reports. The subpoenas are tied to a probe into China chip smuggling, though the supplied account does not specify their scope, what documents or testimony were sought, or whether Nvidia itself is accused of any violation. No charges, indictments or confirmed legal findings against Nvidia or Megaspeed were disclosed in the source.
+The U.S. Justice Department has reportedly sent subpoenas to Nvidia in recent weeks as part of its investigation into Singapore-based Megaspeed, a company formerly headed by a person described as an alleged Chinese spy, according to press reports. The reported subpoenas concern alleged diversion of Nvidia chips toward China, placing the matter within U.S. export-control enforcement. The reports do not specify what records were sought, whether Nvidia is treated as a target or a third-party witness, or whether any charges have been filed; neither the department nor Nvidia has confirmed the subpoenas in the supplied account.
 
 rss · Bing News - NVIDIA and China · Dec 3, 10:08
 
-**「Prior Megaspeed scrutiny」** The reported subpoenas follow earlier scrutiny of Megaspeed International, the Singapore-based company at the center of a US smuggling investigation, according to coverage from the prior day and a November 10 report. In that earlier reporting, Nvidia&\#x27;s general counsel intervened in the government probe, questioning whether the Trump administration had played a role in the matter. The new step escalates the inquiry toward Nvidia itself, although the reports do not specify the subpoenas&\#x27; scope or any charges filed.
+**「Background」** The subpoenas follow earlier scrutiny of Megaspeed, the Singapore-based Nvidia cloud partner that reports say logged $13.3 billion in contracts for AI hardware subject to U.S. export controls on China. Reuters-derived coverage also reports that Nvidia CEO Jensen Huang faced a closed-door interview with House lawmakers on December 1, 2026, before the DOJ records demands to Nvidia surfaced. The current item adds a criminal-enforcement step — subpoenas issued to the chip vendor itself — to that earlier congressional and contract-level scrutiny, though the reports do not specify which records were sought or whether Nvidia is itself a target.
 
-**「Subpoena scope and Nvidia&\#x27;s exposure」** Nvidia received the subpoenas as a witness and is not the subject of the investigation, according to a person familiar with the matter, so the immediate practical effect is document-production and compliance exposure rather than an allegation against the company. The probe concerns potential U.S. export-control violations involving Singapore-based Megaspeed, a routing that bears on Nvidia&\#x27;s China access because Singapore has served as a transshipment point; the reports do not specify the subpoenas&\#x27; scope or any charges, so the effect on shipments or licensing remains unquantified.
+**「Enforcement exposure」** The reported subpoenas widen the exposure beyond Megaspeed: Nvidia must now produce records in a DOJ probe that, per earlier reporting cited in search results, centers on whether Nvidia AI chips were routed into China in violation of U.S. export controls. For Nvidia&\#x27;s China business, the practical constraint is not a new licence rule but the risk that enforcement findings feed into tighter scrutiny — the cited reporting notes senior Trump administration officials broadly favor more aggressive controls on Nvidia&\#x27;s advanced chips, and that the U.S. plans to blacklist Megaspeed. The timing and scope of any resulting shipment or licensing restrictions remain unconfirmed.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://nypost.com/2026/12/03/business/doj-sent-nvidia-subpoenas-as-part-of-probe-into-china-chip-smuggling-reports/">DOJ sent Nvidia subpoenas as part of probe into China chip ...</a></li>
-<li><a href="https://finance.yahoo.com/technology/ai/articles/nvidia-intervened-us-probe-megaspeed-212826572.html?fr=sycsrp_catchall">Nvidia Intervened in US Probe of Megaspeed Chip Smuggling</a></li>
-<li><a href="https://www.journalarta.com/en/2026/12/03/justice-department-serves-nvidia-subpoenas-in-megaspeed-export-control-probe/">Justice Department serves Nvidia subpoenas in Megaspeed ...</a></li>
-<li><a href="https://www.nbcnews.com/business/corporations/justice-huang-nvidia-subpoenas-megaspeed-rcna612280">Justice Dept. served Nvidia subpoenas related to Megaspeed</a></li>
+<li><a href="https://www.independent.co.uk/news/world/americas/nvidia-doj-subpoena-megaspeed-chips-china-b3095649.html">Trump’s DOJ subpoenas Nvidia in China chip smuggling ...</a></li>
 <li><a href="https://www.lawcommentary.com/articles/doj-subpoenas-nvidia-chip-smuggling-china">DOJ Subpoenas Nvidia in Criminal Investigation Into Chip ...</a></li>
+<li><a href="https://www.nytimes.com/2026/11/12/us/politics/lutnick-nvidia-commerce-china-chips.html">Howard Lutnick Took Softer Line on Nvidia as Calls for Tougher...</a></li>
+<li><a href="https://sg.news.yahoo.com/live/jensen-huang-back-as-nvidia-ceo-as-trump-says-i-made-the-deal-us-to-blacklist-singapores-megaspeed-over-suspected-chip-smuggling-singapore-live-news-010714532.html">Jensen Huang back as Nvidia CEO as Trump says &#x27;I made the deal...</a></li>
+<li><a href="https://www.theguardian.com/business/live/2026/nov/09/nvidia-jensen-huang-scandal-investigation-ai-industry-tech-stocks-recovery-slump-latest-news-updates">Nvidia ’s value tumbles after ‘honeytrap’ investigation... | The Guardian</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#英伟达`, `#对华出口管制`, `#芯片走私`, `#美国司法部`, `#新加坡`
+**Tags**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
 <a id="item-chip-news-2"></a>
-### [Huang concedes under oath that Nvidia AI chips were likely smuggled](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks%2far-AA2iMJT7&amp;c=18074030124058648660&amp;mkt=en-us) ⭐️ 7.0/10
+### [Tencent, Alibaba, ByteDance reportedly shifting 2027 budgets to domestic chips](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af13ee421ebbc72cae20b57d3c&amp;url=https%3a%2f%2fmilitary.china.com%2fnews%2f13004177%2f20261203%2f49932202.html&amp;c=14511493997086751938&amp;mkt=en-us) ⭐️ 8.0/10
 
-NVIDIA CEO Jensen Huang testified publicly under oath before a bipartisan Senate hearing and acknowledged that his company&\#x27;s AI chips have likely been smuggled, according to the supplied report. The account does not specify the hearing date, the senators involved, proposed provisions, or any outcome such as legislation or a vote. It also does not identify which chip models are at issue or where the alleged diversion occurred. The source describes the appearance as Huang&\#x27;s first public sworn testimony since being reinstated as CEO.
+Reuters reported on December 2 that Tencent, Alibaba and ByteDance are adjusting their 2027 budgets to redirect part of the funds originally earmarked for NVIDIA chips and compute services toward domestic alternatives, according to a Chinese-language report citing the wire service. The reported shift is attributed to tighter US restrictions on Chinese AI companies obtaining advanced compute remotely through overseas data centers, which the report says has put the &quot;rent compute abroad&quot; route under substantive threat. People cited by the report said Tencent is considering moving as much as half of its NVIDIA chip and related hardware rental spending, though the available excerpt gives no total budget figures or shipment volumes. These are claims from unnamed sources in a secondhand, partially truncated account, not confirmed by the companies or by NVIDIA.
 
-rss · Bing News - NVIDIA and China · Dec 3, 11:06
+rss · Bing News - China domestic chips · Dec 3, 02:25
 
-**「Background」** The hearing follows sustained congressional scrutiny of NVIDIA&\#x27;s China ties and of whether advanced AI accelerators reach restricted buyers despite U.S. export controls. The supplied report does not, however, cite a specific earlier rule, licence decision or enforcement action as the trigger for this session, and no tool results were available to verify one.
+**「Earlier US Curbs and the Overseas Compute Workaround」** The reported budget shift follows successive rounds of US export controls that have narrowed Chinese firms&\#x27; direct access to advanced NVIDIA accelerators, prompting them to rent compute capacity in overseas data centers as an alternative. Reuters&\#x27; Dec. 2 report, echoed by TrendForce, indicates the newly tightened restrictions target that remote-access route, which is why Tencent, Alibaba and ByteDance are reallocating part of their 2027 budgets rather than simply substituting different hardware purchases. The source does not specify the exact provisions or effective date of the latest restrictions.
 
-**「Impact」** The consequence the source actually supports is evidentiary rather than regulatory: a sworn concession from NVIDIA&\#x27;s CEO that smuggling of its AI chips likely occurred gives lawmakers a public statement to cite in any follow-on export-control or enforcement action, though the report details no shipments, licences, penalties or timeline.
-
-**Tags**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
-
----
-
-<a id="item-chip-news-3"></a>
-### [Huang Acknowledges NVIDIA-Chip Computers Diverted to China in Senate Exchange](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.huffpost.com%2fentry%2fhuang-concedes-computers-with-nvidia-chips-are-being-smuggled-into-china_n_6b11a23ee4b022c33b48f523&amp;c=10527884513524100298&amp;mkt=en-us) ⭐️ 7.0/10
-
-NVIDIA CEO Jensen Huang acknowledged that computers containing the company&\#x27;s chips have been improperly diverted into China, and insisted during a heated exchange with Senator Elizabeth Warren that he did not &quot;lie&quot; about the matter. The admission surfaced in a Senate exchange, tying the issue directly to U.S. export-control enforcement on NVIDIA&\#x27;s China business. The supplied excerpt provides no figures, no new policy provisions and no effective dates, so the scale of the diversion and any resulting licensing or enforcement action remain undisclosed.
-
-rss · Bing News - NVIDIA and China · Dec 3, 09:07
-
-**「Background」** The hearing before the Senate Banking Committee put Huang under oath on questions about where NVIDIA&\#x27;s AI chips end up, and Senator Elizabeth Warren&\#x27;s accusation of lying hinged on an earlier Bloomberg interview. The Guardian&\#x27;s December 3, 2026 report on the testimony states that in that interview Huang claimed NVIDIA saw no evidence of chip smuggling or diversion of chips to China, a position now at odds with his concession that computers with NVIDIA chips were improperly diverted there. The supplied material does not identify which chip models or systems were diverted, nor any new export-control or licensing action resulting from the hearing.
-
-**「Impact」** The acknowledgment places NVIDIA&\#x27;s China compliance record under direct Senate scrutiny, which could increase congressional pressure over how systems built on NVIDIA chips reach Chinese buyers and raise the risk of tighter licensing or enforcement conditions on future shipments; the excerpt does not indicate any specific new restriction or licence decision.
+**「What the shift means for compute access」** The practical effect is a squeeze on Chinese AI firms&\#x27; access to advanced compute: data centers operated by US companies in third countries are exempt from licensing only on the condition that they restrict remote access from arms-embargoed nations such as China and Russia and report their local customers and computing scale, closing the &quot;rent compute overseas&quot; workaround behind the budget reallocation. Reporting cited by outlets covering the shift says damage is already visible — Z.ai has fallen behind schedule on its next flagship model, and Moonshot AI warned that losing access to overseas computing capacity could delay major model-release cycles from six months to more. For NVIDIA, the constraint is timing: the budgets being reallocated are for 2027, so substitution appears in planning now, with Tencent reportedly considering redirecting up to half of its NVIDIA chip and related hardware rental spending.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china">Jensen Huang accused of having ‘sold out’ US during... | The Guardian</a></li>
+<li><a href="https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/">EXCLUSIVE: Tencent, Alibaba, and ByteDance shift Nvidia ...</a></li>
+<li><a href="https://www.trendforce.com/news/2026/12/02/news-tencent-alibaba-bytedance-reportedly-shift-2027-nvidia-budgets-toward-domestic-ai-chips-as-u-s-curbs-tighten/">[News] Tencent, Alibaba, ByteDance Reportedly Shift 2027 ...</a></li>
+<li><a href="https://asiatimes.com/2026/11/huangs-fall-us-curbs-put-chinas-ai-computing-in-peril/">Huang&#x27;s fall, US curbs put China &#x27;s AI computing in peril - Asia Times</a></li>
+<li><a href="https://nypost.com/2026/12/02/business/chinas-tech-giants-look-to-ditch-nvidia-chips-in-wake-of-us-restrictions-report/">China ’s tech giants look to ditch Nvidia chips in wake of US ...</a></li>
+<li><a href="https://www.haiai123.com/en/hot/8447">US restricts remote AI chip access via overseas data centers ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
+**Tags**: `#英伟达`, `#对华出口管制`, `#国产芯片`, `#AI 算力`, `#中美芯片合作`
+
+---
+
+<a id="item-chip-news-3"></a>
+### [Tencent, Alibaba, ByteDance weigh shifting 2027 NVIDIA budgets to domestic chips](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af13ee421ebbc72cae20b57d3c&amp;url=https%3a%2f%2fwww.eet-china.com%2fnews%2f202612032413.html&amp;c=15462310299702516631&amp;mkt=en-us) ⭐️ 8.0/10
+
+Tencent, Alibaba and ByteDance are reported to be preparing to redirect part of their 2027 NVIDIA chip procurement budgets toward domestic Chinese suppliers, according to EET-China. Tencent had planned to spend at least 30 billion yuan \(about $4.2 billion\) on NVIDIA chips in 2027 and is now evaluating moving up to half of its rental and purchase budget for NVIDIA chips and related hardware to domestic vendors, with most of that spending shifting to domestic options if NVIDIA supply becomes unavailable. Huawei is expected to remain Tencent&\#x27;s largest domestic chip supplier in 2027, while Tencent may increase purchases from Enflame, a chip company it has invested in; a secondary version of the report names Biren instead, and both are Tencent-backed. The figures describe plans and internal assessments rather than placed orders.
+
+rss · Bing News - China domestic chips · Dec 3, 01:20
+
+**「Background」** The shift follows a period in which Tencent, Alibaba and ByteDance were reported to be committing several hundred million US dollars each to buying NVIDIA chips and renting related compute, according to a DW report carried in the supplied results. Enflame, one of the domestic suppliers named as a possible recipient of Tencent&\#x27;s redirected budget, released its fourth-generation training-and-inference chip, the L600, in July 2025, with mass production expected in the second half of 2026 and volume delivery in 2027 — the same year the budget reallocation would take effect.
+
+**「Impact」** If Tencent converts even part of its 2027 budget, the shift would reduce the value of NVIDIA orders from one of China&\#x27;s largest cloud buyers while giving domestic suppliers a larger committed demand base; the report frames the move as contingent on whether Tencent can obtain NVIDIA chips at all, so the actual diversion depends on future supply and licensing conditions rather than an announced order.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.dw.com/zh/%E5%AD%97%E8%8A%82%E9%98%BF%E9%87%8C%E8%85%BE%E8%AE%AF%E7%A0%B8%E6%95%B0%E7%99%BE%E4%BA%BF%E7%BE%8E%E9%87%91-%E6%8A%A2%E8%B4%AD%E8%8B%B1%E4%BC%9F%E8%BE%BE%E8%8A%AF%E7%89%87/a-79712724">字 节 阿 里 腾 讯 砸数百亿美金 抢 购 英 伟 达 芯 片</a></li>
+<li><a href="https://m.21jingji.com/article/20260914/herald/9d23c1c8d364a7cbdeb6e32fbcbbf556.html">「GPU四小龙」齐聚科创板，最后登陆的 燧 原 成色如何？ - 21财经</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#英伟达`, `#国产芯片`, `#对华出口管制`, `#AI 算力`, `#中美芯片合作`
 
 ---
 
 <a id="item-chip-news-4"></a>
-### [US senators accuse Nvidia&\#x27;s Jensen Huang of lying over China chip access](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.usatoday.com%2fstory%2fnews%2fpolitics%2f2026%2f12%2f03%2fjensen-huang-senate-grilling-takeaways%2f93073167007%2f&amp;c=10581087218918710014&amp;mkt=en-us) ⭐️ 7.0/10
+### [Nvidia&\#x27;s Huang Concedes Likely AI Chip Smuggling in Senate Testimony](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af98d549799f4823ae4b38eaf0&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-latest-senators-condemn-jensen-huangs-behavior-as-he-testifies-publicly-on-nvidia-chip-risks%2far-AA2iMJT7&amp;c=18074030124058648660&amp;mkt=en-us) ⭐️ 7.0/10
 
-Bipartisan US senators accused NVIDIA CEO Jensen Huang of dishonesty during a congressional appearance and vowed to continue investigating how advanced computing chips reached China. According to the supplied account, lawmakers from both parties called Huang a liar and committed to further scrutiny of the routes by which cutting-edge chips ended up in China. The source does not name the senators involved, specify the allegations or supporting evidence, identify any chip model or export pathway, or describe any new policy provision, licence action or effective date.
+Nvidia CEO Jensen Huang, testifying publicly under oath for the first time since being reinstated as chief executive, conceded at a bipartisan Senate hearing that the company&\#x27;s AI chips have likely been smuggled, and senators sharply criticized Nvidia&\#x27;s ties to China. The available account gives no specific export-control provisions, chip models, shipment or revenue figures, or committee outcome, so the scope of Huang&\#x27;s concession and any legislative follow-up remain unconfirmed. The testimony bears directly on U.S. restrictions covering advanced AI accelerators and on Nvidia&\#x27;s continued access to the China market.
 
-rss · Bing News - NVIDIA and China · Dec 3, 13:00
+rss · Bing News - NVIDIA and China · Dec 3, 11:06
 
-**「Background」** The senators&\#x27; accusations followed a Senate Banking Committee hearing at which Jensen Huang testified about Nvidia&\#x27;s chip sales and AI export controls \(tool-2-3, tool-2-1\). Reporting ahead of the session framed the appearance around China questions and Huang&\#x27;s relationship with Alice Huang, described as a reported Chinese spy \(tool-2-1, tool-2-2\). The supplied source does not specify which chips are at issue, when they reached China, or what investigation the senators are promising.
+**「Background」** Nvidia has for several years sold AI accelerators into China under U.S. export controls that barred its most advanced parts, forcing the company to design China-specific variants. The source does not specify which prior rule, licence decision or product generation is at issue in the hearing, nor which chips Huang said were likely smuggled.
 
-**「Impact」** The pledge of continued investigation keeps NVIDIA&\#x27;s China business under congressional scrutiny beyond the hearing itself, but the supplied source gives no timetable for further action, no specific licensing change, and no confirmed finding that any particular shipment violated export controls.
+**「Sworn testimony raises pressure on Nvidia China sales」** Huang&\#x27;s sworn concession that Nvidia AI chips have likely been smuggled gives Senate Banking Committee members a formal record that could support tighter licence conditions or stepped-up enforcement on future China-bound sales. The testimony came at the 3 December 2026 hearing, so any legislative or licensing follow-up would postdate it; the supplied source specifies no new provisions, penalties or vote.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://apnews.com/live/jensen-huang-nvidia-congress-news-updates-12-3-2026">Live updates: Nvidia CEO Jensen Huang testifies before ...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html">Nvidia CEO Jensen Huang Senate testimony recap</a></li>
-<li><a href="https://time.com/article/2026/12/03/jensen-huang-hearing-highlights-takeaways/">Jensen Huang Testimony: Highlights From a Blockbuster Hearing</a></li>
+<li><a href="https://www.nytimes.com/live/2026/12/03/business/jensen-huang-nvidia-congress">Live Updates: Nvidia CEO Jensen Huang Grilled in Senate ...</a></li>
+<li><a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf">December 3, 2026 - banking.senate.gov</a></li>
+<li><a href="https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/">Nvidia CEO Jensen Huang faces blistering questions on chip ...</a></li>
 
 </ul>
 </details>
@@ -486,20 +484,36 @@ rss · Bing News - NVIDIA and China · Dec 3, 13:00
 ---
 
 <a id="item-chip-news-5"></a>
-### [NVIDIA&\#x27;s Huang Tells Senators He Suspects Chip Systems Smuggled Into China](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.techrepublic.com%2farticle%2fnews-nvidia-senate-chip-smuggling-apac-china%2f&amp;c=18171254993908020613&amp;mkt=en-us) ⭐️ 7.0/10
+### [Huang Tells Senators He Suspects Nvidia-Chip Computers Were Smuggled Into China](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af98d549799f4823ae4b38eaf0&amp;url=https%3a%2f%2fwww.techrepublic.com%2farticle%2fnews-nvidia-senate-chip-smuggling-apac-china%2f&amp;c=18171254993908020613&amp;mkt=en-us) ⭐️ 7.0/10
 
-NVIDIA CEO Jensen Huang told U.S. senators that he believes computers built with NVIDIA chips have been smuggled into China, according to TechRepublic&\#x27;s account. The report presents this as a suspicion rather than a confirmed finding, and it provides no figures on the volume of affected hardware, no identification of the specific export-control provisions allegedly circumvented, no dates, and no official response from NVIDIA, the Commerce Department or any senator. The article&\#x27;s stated purpose is practical guidance for IT buyers on what they can verify with suppliers.
+Nvidia CEO Jensen Huang told US senators he believes computers containing Nvidia chips were smuggled into China, according to a TechRepublic report. The account does not specify which chip models, how many systems, which routes or what timeframe were involved, and it reports no confirmed enforcement action or new licence rule. The statement places suspected diversion of China-bound AI hardware on the record from the vendor&\#x27;s chief executive rather than from customs or export-control authorities.
 
 rss · Bing News - NVIDIA and China · Dec 3, 10:50
 
-**「Background」** The remarks follow Huang&\#x27;s closed-door House interview and his Dec. 3, 2026 appearance before the Senate Banking Committee, where lawmakers pressed him on when he learned of chip smuggling; the New York Post reported that his account shifted between the two sessions. The focus on enforcement rather than new licensing terms follows earlier scrutiny of NVIDIA&\#x27;s China sales, including a CNBC report on a Chinese satellite&\#x27;s AI trained on NVIDIA chips that Iran later used in an attack on the U.S.
+**「Background」** US export controls imposed since 2022 have restricted shipments of advanced Nvidia AI accelerators to China, with later revisions tightening performance thresholds and licence requirements. Questions about whether restricted hardware nonetheless reached China had previously come mainly from reporting and congressional scrutiny; this is Huang&\#x27;s own statement that he suspects smuggling occurred.
 
-**「Impact」** The account shifts the enforcement question toward complete systems containing NVIDIA chips rather than chips alone, which is the level at which buyers would have to trace hardware provenance with suppliers; the report does not establish any rule change, licence decision or measured shipment volume, so the effect on NVIDIA&\#x27;s China access remains unquantified.
+**「Impact」** The statement puts scrutiny on downstream sales channels, since the CEO&\#x27;s acknowledged suspicion of smuggling implies that end-use and end-user checks on Nvidia-based systems can be audited. The report gives no volume, shipment or revenue figures and documents no enforcement or licensing consequence, so any effect on Nvidia&\#x27;s China business remains unquantified.
+
+**Tags**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`, `#合规风险`
+
+---
+
+<a id="item-chip-news-6"></a>
+### [Huang Acknowledges NVIDIA-Chip Computers Were Diverted Into China](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af98d549799f4823ae4b38eaf0&amp;url=https%3a%2f%2fwww.huffpost.com%2fentry%2fhuang-concedes-computers-with-nvidia-chips-are-being-smuggled-into-china_n_6b11a23ee4b022c33b48f523&amp;c=10527884513524100298&amp;mkt=en-us) ⭐️ 7.0/10
+
+NVIDIA CEO Jensen Huang acknowledged that computers containing NVIDIA chips have been improperly diverted into China, and in a heated exchange with Senator Elizabeth Warren insisted he did not &quot;lie&quot; about the matter. The admission, reported by HuffPost, concerns diversion of finished computers rather than a change to U.S. export-control rules or a new licence decision; no shipment volumes, dates or enforcement figures were disclosed. It is an on-record acknowledgement by NVIDIA&\#x27;s chief executive in a Senate exchange, not a quantified enforcement action.
+
+rss · Bing News - NVIDIA and China · Dec 3, 09:07
+
+**「Earlier denial of diversion」** The admission follows Huang&\#x27;s earlier public position that there was no evidence of NVIDIA chip smuggling into China; Senator Elizabeth Warren cited his prior Bloomberg interview remark during the Senate exchange, per the Guardian&\#x27;s account of the hearing. Huang also described NVIDIA&\#x27;s channel structure — selling chips to computer makers that build finished systems for data-center and cloud operators — which is the point in the supply chain where diversion would occur.
+
+**「Impact」** The admission puts NVIDIA&\#x27;s China compliance posture under direct congressional scrutiny, creating pressure to account for how computers built on its chips reached Chinese buyers despite U.S. restrictions — a constraint that falls on shipments of complete systems, not only on chip sales. The source does not specify the diversion route, volumes or timing, so the practical effect on licensing or enforcement remains unquantified.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://nypost.com/2026/12/03/us-news/jensen-huang-changes-his-story-at-senate-hearing-concedes-nvidia-chip-smuggling/">Jensen Huang changes his story at Senate hearing, concedes Nvidia ...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html">Nvidia CEO Jensen Huang willfully blind in testimony</a></li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china">Jensen Huang accused of having ‘sold out’ US during tense Senate ...</a></li>
+<li><a href="https://www.livemint.com/companies/people/jensen-huang-makes-big-admission-on-nvidia-chips-smuggled-into-china-what-he-told-us-senators-11796313283747.html">Jensen Huang makes big admission on Nvidia chips smuggled into...</a></li>
+<li><a href="https://www.yahoo.com/news/politics/live/nvidia-ceo-jensen-huang-says-he-did-not-give-sensitive-or-confidential-information-to-alleged-chinese-spy-as-he-faces-questions-from-congress--follow-live-updates-143451891.html">Nvidia CEO Jensen Huang says AI chips were likely smuggled into...</a></li>
 
 </ul>
 </details>
@@ -508,184 +522,97 @@ rss · Bing News - NVIDIA and China · Dec 3, 10:50
 
 ---
 
-<a id="item-chip-news-6"></a>
-### [US rules reportedly curb Chinese remote access to Nvidia compute](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhow-the-us-crackdown-on-china-is-reshaping-the-market-for-nvidia-s-chips%2far-AA2iNBbA&amp;c=168685496339821539&amp;mkt=en-us) ⭐️ 7.0/10
-
-New U.S. export-control rules reportedly restrict Chinese companies&\#x27; remote access to advanced Nvidia computing power, according to a one-line account carried in Bing News&\#x27;s NVIDIA and China feed. The available source does not specify the rule&\#x27;s provisions, scope, effective date or issuing agency, nor which Nvidia products or access arrangements are covered. It also gives no Nvidia response, no revenue-exposure estimate and no indication whether the measure is proposed, interim or already in force. The report should therefore be treated as an unconfirmed account of a policy change rather than a restriction with defined terms.
-
-rss · Bing News - NVIDIA and China · Dec 3, 06:48
-
-**「Prior export-control context」** The new restriction follows an earlier US tightening of rules on remote access to advanced computing: as of late November 2026, Nvidia chip sellers were already seeking new buyers for advanced AI hardware after that step, according to CNBC sourcing. The Trump administration then issued rules aimed at cutting off indirect Chinese access to advanced US chips and servers, targeting a route in which computing power was supplied to Chinese companies via chips housed in Southeast Asian data centers, including facilities in Malaysia. Lawmakers have continued to press for tougher AI chip rules, and reporting cited in connection with that push found US companies were building 63 AI computing hubs outside the US as of 2025.
-
-**「Remote-access rule closes overseas cloud workaround」** The practical effect falls on Chinese companies that rent advanced Nvidia compute hosted in overseas data centres rather than buying chips directly: under the new rule, that remote route becomes a restricted channel, narrowing the workaround left open while direct shipments of advanced chips to China remain controlled, as CNBC reported in November. Because this is a licensing and access restriction rather than a change in what Nvidia is permitted to sell, its reach depends on provisions and an effective date that the one-line source does not specify.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.aljazeera.com/economy/2026/11/20/us-lawmakers-push-for-tougher-ai-chip-rules-amid-china-export-crackdown">US lawmakers push for tougher AI chip rules amid China ... | Al Jazeera</a></li>
-<li><a href="https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html">Nvidia sellers seek buyers after U . S . China AI rule : Sources</a></li>
-<li><a href="https://apnews.com/article/nvidia-export-controls-chips-china-remote-access-60f868d3bb430b85a8657b27d421096e">Trump administration moves to restrict China from indirect access to...</a></li>
-<li><a href="https://www.cnbc.com/2026/11/17/nvidia-china-cloud-ai-chip-access.html">Nvidia warns chip buyers of legal risks tied to China access ...</a></li>
-<li><a href="https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html">Nvidia China chip access rules reshape AI market - CNBC</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#中美芯片合作`
-
----
-
 <a id="item-chip-news-7"></a>
-### [China’s Tech Giants Are Shifting Nvidia Budgets to Local Chips. SK Hynix Has a Problem](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdfe10a46a88ebb9407288fbdb2&amp;url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2farticles%2fchina-tech-giants-shifting-nvidia-115027401.html&amp;c=15680115326900048184&amp;mkt=en-us) ⭐️ 7.0/10
+### [US senators challenge NVIDIA&\#x27;s Jensen Huang over chips reaching China](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af98d549799f4823ae4b38eaf0&amp;url=https%3a%2f%2fwww.miamiherald.com%2fnews%2fbusiness%2farticle318384312.html&amp;c=14500432592020217904&amp;mkt=en-us) ⭐️ 7.0/10
 
-Reuters reports that Tencent, Alibaba and ByteDance are reallocating part of their 2027 NVIDIA budgets to Chinese chipmakers, while the item also notes NVIDIA&\#x27;s significance as SK hynix&\#x27;s largest customer.
+In a congressional hearing, US senators from both parties accused NVIDIA CEO Jensen Huang of being untrustworthy on national security and called him a liar over chips reaching China, while Huang said he has taken steps to prevent China from acquiring certain technology. The supplied account is truncated and does not specify which products, restrictions, effective dates or hearing details are involved, so no policy provision, licence change or shipment figure can be confirmed from it.
 
-rss · Bing News - China chip policy · Dec 3, 03:50
+rss · Bing News - NVIDIA and China · Dec 3, 08:33
 
-**Tags**: `#英伟达`, `#国产芯片`, `#对华出口管制`, `#AI 算力`, `#供应链`
+**「Background」** The session extends Washington&\#x27;s ongoing scrutiny of NVIDIA&\#x27;s China business under US export controls, which have repeatedly changed which NVIDIA chips may be sold in China and on what terms. The source material here does not identify the specific prior rule, licence decision or product generation that prompted the hearing.
+
+**「Impact」** The accusation signals continued congressional pressure on NVIDIA&\#x27;s China sales and raises the prospect of tighter scrutiny or new licence conditions on which chips it may ship to Chinese customers, though the source provides no enacted measure, timing or scope to confirm any practical restriction.
+
+**Tags**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
 <a id="item-chip-news-8"></a>
-### [U.S. rules reportedly curb Chinese firms&\#x27; remote access to Nvidia compute](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdfe10a46a88ebb9407288fbdb2&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fmarkets%2fhow-the-us-crackdown-on-china-is-reshaping-the-market-for-nvidia-s-chips%2far-AA2iNBbA&amp;c=14978726307996647707&amp;mkt=en-us) ⭐️ 7.0/10
+### [US Tightens Chip Export Controls, Unsettling China AI Market](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af2598423abc35c32048558847&amp;url=https%3a%2f%2fwww.msn.com%2fen-xl%2fmoney%2fgeneral%2fchina-s-ai-chip-market-in-turmoil-after-us-export-controls-tighten%2far-AA2iNEnS&amp;c=2944827394805444976&amp;mkt=en-us) ⭐️ 7.0/10
 
-Reports indicate that new U.S. export-control rules restrict Chinese companies from remotely accessing advanced Nvidia computing power. The source account does not specify the scope, thresholds, named companies or effective date of the measure, so its precise coverage remains unconfirmed. The reported step tightens the export-control environment around AI chips beyond controls on physical shipments, affecting Nvidia&\#x27;s China business and Chinese buyers&\#x27; access to foreign AI compute.
+A news report says the United States has sharply tightened its semiconductor export controls on China, throwing the country&\#x27;s AI chip market into turmoil. The available excerpt attributes the move to an unspecified scandal but does not identify the specific provisions, effective dates, affected product categories, named companies, or shipment and compute figures involved. Because the report provides only headline-level detail, the concrete scope of the tightened controls and which chips or customers are affected cannot be confirmed from the supplied material.
 
-rss · Bing News - China chip policy · Dec 3, 06:48
+rss · Bing News - China chip policy · Dec 3, 07:32
 
-**「Background」** Al Jazeera reported on November 20 that Washington had already imposed new rules restricting remote access to advanced US AI chips, while US lawmakers argued that further regulation was needed to protect advanced AI chips once they leave the country. CNBC reported on November 25 that the tightened remote-access rule targets certain overseas data-center arrangements that supply large amounts of advanced computing to China-linked entities, and that Nvidia chip sellers were already seeking new buyers as a result. The New York Times reported on December 3 that the enforcement concern is that prior export controls had been bypassed through smuggling and by offering Chinese companies remote access to data centers built with Nvidia chips in countries not subject to export controls, such as those built by Megaspeed.
-
-**「Impact」** If enforced as reported, the restriction would close a route by which Chinese firms could obtain advanced Nvidia compute without importing hardware — remote use of overseas data-centre capacity — pushing those buyers toward domestic accelerators or alternative supply arrangements. Because the scope and effective date are not provided, the practical effect on shipments, licensing and domestic substitution cannot yet be quantified.
+**「Background」** The tightening follows a US interim rule reported on November 16, 2026, which required firms to obtain licences to export AI chips that could provide compute to China or other restricted countries. That step came after a December 2025 decision, described in a Congressional Research Service document, in which President Trump said the US would permit Nvidia to sell its second-best AI chip, the H200, to China in exchange for 25% of an unspecified sum. The current report does not specify the provisions, effective date or product scope of the latest tightening.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.aljazeera.com/economy/2026/11/20/us-lawmakers-push-for-tougher-ai-chip-rules-amid-china-export-crackdown">US lawmakers push for tougher AI chip rules amid China export ...</a></li>
-<li><a href="https://www.cnbc.com/2026/11/25/nvidia-china-ai-chip-remote-access.html">Nvidia sellers seek buyers after U . S . China AI rule : Sources</a></li>
-<li><a href="https://www.nytimes.com/2026/12/03/us/politics/nvidia-china-ai-huang.html">Nvidia Scandal Prompts Focus on How Best to Counter China on A.I.</a></li>
+<li><a href="https://techcrunch.com/2026/11/16/us-tightens-ai-chip-export-controls-to-deter-chinese-companies-from-accessing-compute-remotely/">US tightens AI chip export controls to deter Chinese ...</a></li>
+<li><a href="https://www.congress.gov/crs_external_products/LSB/PDF/LSB11409/LSB11409.1.pdf">Legal Authority for Export Controls and Tariffs on ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#中美芯片合作`
+**Tags**: `#对华出口管制`, `#AI 算力`, `#国产芯片`, `#中美芯片合作`
 
 ---
 
 <a id="item-chip-news-9"></a>
-### [Tencent, Alibaba, ByteDance said to shift 2027 compute budgets to domestic chips; DeepSeek advances Ascend software](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdfb1304a4b90bc7b6f1008ea03&amp;url=https%3a%2f%2fwww.sohu.com%2fa%2f1109990848_361833&amp;c=6649308098641740113&amp;mkt=en-us) ⭐️ 7.0/10
+### [MiniMax M4 packs 2.74T parameters onto domestic chips via architecture](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af13ee421ebbc72cae20b57d3c&amp;url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A00M6300&amp;c=3339414637218837671&amp;mkt=en-us) ⭐️ 7.0/10
 
-Tencent, Alibaba and ByteDance are reportedly revising their 2027 compute procurement plans, moving part of the budget previously intended for purchasing and leasing NVIDIA chips and related compute services toward domestic Chinese suppliers, according to Reuters reporting summarized by the Sohu article. The report cites no exact figures and describes plans rather than signed contracts; no company has confirmed the shift on the record in the supplied text. Separately, DeepSeek is pushing software-ecosystem work around Huawei&\#x27;s Ascend chips, including open-source code, aimed at making domestic AI compute more usable. The article presents both developments as evidence that domestic chips are gaining demand and that the surrounding software stack is filling out, but details beyond Tencent&\#x27;s original plan are truncated in the excerpt.
-
-rss · Bing News - China domestic chips · Dec 3, 13:08
-
-**「Background」** The reported procurement shift follows an earlier phase in which Chinese internet platforms bought and rented NVIDIA accelerators, and DeepSeek&\#x27;s Ascend work builds on its prior effort to run its models on domestic hardware rather than CUDA-based stacks. The source itself provides no detail on earlier contracts, licence terms or timelines, so the reallocation of 2027 budgets remains a reported plan rather than a completed purchase.
-
-**「Impact」** If the reported 2027 budget shift proceeds, it would reduce the share of Chinese hyperscaler spending flowing to NVIDIA for training and inference capacity and redirect it to domestic chip vendors, a change that would only show up in procurements from 2027 rather than in current shipments. The DeepSeek Ascend software work matters because domestic chips depend on tooling and frameworks as much as on silicon; open-sourcing such code lowers the integration cost for buyers weighing Ascend-based clusters. The article does not quantify how much budget is moving, so the scale of the effect on either NVIDIA&\#x27;s China revenue or domestic vendor orders remains unconfirmed.
-
-**Tags**: `#国产芯片`, `#AI 算力`, `#英伟达`, `#中美芯片合作`, `#算力采购`
-
----
-
-<a id="item-chip-news-10"></a>
-### [MiniMax M4 pairs 2.74T total parameters with 66B active per token](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdfb1304a4b90bc7b6f1008ea03&amp;url=https%3a%2f%2fnews.qq.com%2frain%2fa%2f20261204A00M6300&amp;c=3339414637218837671&amp;mkt=en-us) ⭐️ 7.0/10
-
-MiniMax&\#x27;s latest flagship model, M4, reportedly carries 2.74 trillion total parameters while activating 66 billion per token, an architecture the company is pursuing to offset constrained access to high-end NVIDIA chips in China. The source frames this as a deliberate choice: rather than shrinking model scale or slowing iteration as compute and memory resources tighten, MiniMax is betting on architectural efficiency to counter the hardware barrier. The supplied excerpt is truncated and provides no benchmark results, deployment details, confirmed production metrics, or named domestic chip partners, so the parameter figures remain reported specifications rather than measured performance. It also does not state which domestic chips M4 runs on, nor whether the model has been released or only announced.
+MiniMax&\#x27;s M4 flagship model is reported as a 2.74-trillion-total-parameter model that activates 66 billion parameters per token, presented by the company as an architecture-efficiency response to constrained access to NVIDIA&\#x27;s flagship chips in China. The account frames 2026 as a tightening physical constraint for Chinese model developers: with high-end compute chips hard to obtain, firms must either shrink model scale and slow iteration or offset the hardware barrier through extreme architectural optimization, and MiniMax says it chose the latter. The excerpt is vendor-framed and does not name which domestic chips the model runs on, nor does it give measured throughput, memory or bandwidth figures, so the claim stands as an announced design approach rather than a verified deployment result.
 
 rss · Bing News - China domestic chips · Dec 3, 02:23
 
-**「Background」** MiniMax&\#x27;s M4 is presented as the successor flagship in its model line, with the current coverage specifying a 2.74-trillion-parameter mixture-of-experts design that activates 66 billion parameters per token, a one-million-token context window, and the MSA2 architecture plus MFlashKV technology intended to reduce reliance on HBM. MiniMax also lists API pricing of $0.80 per million input tokens and $3.10 per million output tokens, and reports describe claimed serving on Huawei&\#x27;s Ascend chips. Those Ascend speed claims remain untested because MiniMax has not yet released the promised open weights.
+**「Background」** MiniMax&\#x27;s M4 is presented as the successor to its earlier M-series flagship models, which established the company&\#x27;s sparse-activation approach; the current model raises the total to 2.74 trillion parameters with 66 billion activated per token. According to tool results, MiniMax released M4 on December 3 with the MSA2 architecture and MFlashKV technology intended to reduce reliance on HBM, a design choice the company frames as easing memory-bandwidth pressure. The supplied source excerpt does not specify the predecessor model&\#x27;s parameter count or benchmark results, so the scale of the generational jump cannot be independently verified here.
 
-**「Impact」** The practical constraint is memory and serving capacity rather than raw compute: MiniMax&\#x27;s own description of M4 puts total parameters at 2.74 trillion but active parameters at only 66 billion per token, so each token&\#x27;s compute load tracks the 66B figure while the full weights still must be stored and streamed. That means domestic-chip deployments depend on whether a given accelerator and its memory can hold or page the full checkpoint at acceptable batch sizes — a point the supplied material leaves unresolved, since it reports no benchmark, throughput or confirmed production-deployment figures for domestic hardware.
+**「Efficiency over scale, with unverified chip fit」** MiniMax&\#x27;s own M4 announcement specifies 2.74 trillion total parameters, 66 billion active per token and a 1-million-token context window, so the &quot;3T&quot; framing in the item overstates the stated parameter count, and the fit onto domestic chips remains a vendor-framed architectural claim rather than a measured deployment result. The practical consequence for China&\#x27;s AI-compute supply is that cutting activated parameters per token becomes the lever model developers can pull when NVIDIA&\#x27;s flagship parts are not freely available — but the source names no domestic chip, throughput, memory footprint or shipment figure, so whether M4 runs at production scale on Chinese silicon is unverified.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://startupfortune.com/minimax-launches-274-trillion-parameter-m4-and-says-it-needs-less-hbm/">MiniMax launches 2.74 trillion parameter M4 and says it needs ...</a></li>
 <li><a href="https://finance.biggo.com/news/a330c672-3264-4cff-b339-0b2633dfe7b0">MiniMax Releases M4 Model: 2.74 Trillion Parameters, Focused ...</a></li>
+<li><a href="https://todayforai.com/en/items/art-11efd339-9bf">MiniMax Unveils M4 with 2.74T Parameters and Native ...</a></li>
 <li><a href="https://www.minimax.io/blog/m4">MiniMax M 4 : The Intelligence Frontier Under Compute Constraints...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#国产芯片`, `#AI 算力`, `#大模型`, `#英伟达`, `#算力效率`
+**Tags**: `#国产芯片`, `#AI 算力`, `#英伟达`, `#对华出口管制`
+
+---
+
+<a id="item-chip-news-10"></a>
+### [中国AI企业转向工作站GPU集群并加码国产芯片预算](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af13ee421ebbc72cae20b57d3c&amp;url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612033946726732.html&amp;c=8240873787160188832&amp;mkt=en-us) ⭐️ 7.0/10
+
+12月3日，财闻海外资讯援引首尔经济日报报道称，由于英伟达最先进人工智能芯片的进口已被封锁，中国AI企业正转向采购高性能工作站所用的PC图形处理器，并尝试将数百张此类GPU组合成集群，以运行和开发AI模型，报道称其能力“几乎可与服务器级芯片媲美”。同一分析摘要还提到，这些企业正同步调整预算、加大对国产芯片的投入。需要说明的是，该消息为二手转述，未披露采购规模、具体GPU型号、预算金额或实际落地效果，因此上述集群性能说法属于媒体转述的说法，而非可核查的实测结果。
+
+rss · Bing News - China domestic chips · Dec 3, 12:11
+
+**「Background」** The shift described in the source follows the continued blocking of imports of Nvidia&\#x27;s most advanced AI chips into China. According to the December 3 report from Caiwen Overseas Information, citing Seoul Economic Daily, that restriction is the direct precondition for Chinese AI firms turning to PC graphics processors built for high-performance workstations and for adjusting budgets toward domestic chips.
+
+**「影响」** 若这一路线成立，短期内中国企业可在无法获得英伟达最先进AI芯片的情况下，用数量堆叠的工作站GPU补充部分训练与推理算力，但报道未给出集群规模、互联方案或实际吞吐数据，因此其能否替代服务器级加速卡仍待验证；同时，报道所述预算向国产芯片倾斜，意味着采购资金可能从进口工作站GPU逐步分流至本土AI芯片供应商，具体比例与时间表尚未披露。
+
+**Tags**: `#英伟达`, `#对华出口管制`, `#国产芯片`, `#AI算力`, `#GPU集群`
 
 ---
 
 <a id="item-chip-news-11"></a>
-### [中国AI企业以工作站GPU组集群，预算转向国产芯片](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdfb1304a4b90bc7b6f1008ea03&amp;url=https%3a%2f%2ffinance.eastmoney.com%2fa%2f202612033946726732.html&amp;c=8240873787160188832&amp;mkt=en-us) ⭐️ 7.0/10
+### [Jensen Huang tells Senate AI chips were smuggled into China](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af98d549799f4823ae4b38eaf0&amp;url=https%3a%2f%2fwww.yahoo.com%2fnews%2fpolitics%2farticles%2fjensen-huang-says-ai-chips-201202712.html&amp;c=5507023863814969799&amp;mkt=en-us) ⭐️ 6.0/10
 
-据财闻海外资讯12月3日援引首尔经济日报报道，由于英伟达最先进AI芯片进口受阻，中国AI企业开始大量采购用于高性能工作站的PC图形处理器，将数百张此类GPU组合成集群，用于开发和运行AI模型；报道称这类非AI服务器专用芯片在集群规模下的能力&quot;几乎可与服务器级芯片媲美&quot;。报道同时称，这些企业正在调整预算，加大对国产芯片的投入。报道未披露具体采购数量、买方名称、GPU型号或实测性能数据。
-
-rss · Bing News - China domestic chips · Dec 3, 12:11
-
-**「背景」** 这一转向的直接前提是英伟达最先进AI芯片对华进口渠道已被封锁，使企业无法按原计划采购服务器级AI加速器。此前企业依赖的正是这类服务器级产品来构建训练与推理集群，如今只能在受限的产品谱系之外寻找替代算力来源。
-
-**「影响」** 若这一做法形成规模，短期内中国AI算力的增量将更多来自工作站/PC级GPU的并联堆叠，而非服务器级AI加速器，这意味着单位算力的互联带宽、能效与运维成本可能不同于原有方案；报道未给出可验证的性能对比。同时，预算向国产芯片倾斜的具体金额与采购时间表均未披露，因此国产替代的实际落地节奏仍不确定。
-
-**Tags**: `#对华出口管制`, `#英伟达`, `#国产芯片`, `#AI 算力`, `#工作站GPU`
-
----
-
-<a id="item-chip-news-12"></a>
-### [Jensen Huang pressed at Senate hearing over AI chip smuggling to China](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.yahoo.com%2fnews%2fpolitics%2farticles%2fjensen-huang-says-ai-chips-201202712.html&amp;c=5507023863814969799&amp;mkt=en-us) ⭐️ 6.0/10
-
-NVIDIA CEO Jensen Huang reportedly faced an intense grilling from US lawmakers at a Senate hearing over AI chips smuggled into China, national security concerns, and a personal allegation involving an extramarital affair with a woman described as an alleged Chinese spy, according to a brief news summary. The supplied account does not name the committee, specify the hearing date, quantify any smuggling, or describe particular policy provisions under discussion. It likewise does not include NVIDIA&\#x27;s response or any statement from Huang beyond the reported exchange with lawmakers. Because the source is headline-level, any concrete outcome—such as new licensing conditions, enforcement action or export-control changes—remains unconfirmed.
+NVIDIA CEO Jensen Huang told a US Senate hearing that AI chips had been smuggled into China and was questioned by lawmakers over smuggling and national-security concerns. The hearing also touched on a personal allegation involving Huang and an alleged Chinese spy, according to the source account. The supplied material gives no hearing date, committee, product names, quantities, alleged smuggling routes or any resulting policy action.
 
 rss · Bing News - NVIDIA and China · Dec 3, 13:15
 
-**「Background」** The Senate banking committee hearing was Huang&\#x27;s first public testimony since he was reinstated as Nvidia&\#x27;s CEO, The Guardian reported. It followed a closed-door meeting with House members two days earlier, on Tuesday, where Huang delivered largely similar prepared remarks, with the Senate appearance adding notable new elements, according to NPR. Questioning centered on chip smuggling and national security; Huang conceded that advanced AI chips are being smuggled to China while denying any knowledge of Chinese espionage, per US officials cited by ABC.
+**「Background」** The Dec. 3, 2026 appearance was public testimony before the Senate Banking Committee, which USA Today and AP coverage describe as a combative session in which Democrats and Republicans questioned Huang on how NVIDIA&\#x27;s advanced AI chips are reaching China. NPR reported that lawmakers also raised his relationship with Alice Huang, whom US officials say had contact with Chinese intelligence.
 
-**「Nvidia&\#x27;s defense narrows to the A800」** Nvidia&\#x27;s response narrows its practical exposure to the A800, a chip the company told CNBC it has not sold since 2023, the year it was placed under export controls, and it said those China deliveries complied with US sanctions. That defense does not explain how A800 units reached China after controls took effect, and the Senate hearing, titled &quot;Protecting America&\#x27;s AI Advantage: Oversight of U.S. Export Controls,&quot; keeps enforcement and licensing scrutiny focused on Nvidia&\#x27;s China shipments rather than on any newly announced rule change.
+**「Impact」** Because the source records no committee action, licence decision or rule change, the hearing itself does not alter NVIDIA&\#x27;s export licensing terms; its practical effect is to put Huang&\#x27;s own acknowledgment of diversion on the record as lawmakers scrutinise enforcement of US restrictions on AI chip sales to China.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714">Nvidia CEO Jensen Huang concedes AI chips being smuggled to...</a></li>
-<li><a href="https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates">Jensen Huang says he believes Nvidia chips are smuggled as...</a></li>
+<li><a href="https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/">Jensen Huang faces Senate scrutiny over Nvidia chip sales ...</a></li>
+<li><a href="https://www.usnews.com/news/us/articles/2026-12-03/jensen-huang-to-testify-publicly-as-nvidia-scrutiny-deepens-on-capitol-hill">Jensen Huang Faces Bruising Questions Over Affairs, Chip ...</a></li>
 <li><a href="https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing">Nvidia CEO Jensen Huang testifies to Senate committee : NPR</a></li>
-<li><a href="https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates">Jensen Huang says he believes Nvidia chips are smuggled as...</a></li>
-<li><a href="https://edition.cnn.com/2026/12/03/politics/live-news/nvidia-jensen-huang-congress-testimony">Jensen Huang grilled by lawmakers in hearing : Live updates</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#中美芯片合作`
-
----
-
-<a id="item-chip-news-13"></a>
-### [NVIDIA CEO Jensen Huang testifies before US Senate committee](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwhat-to-know-about-nvidia-its-chips-and-us-export-policy%2far-AA2iOp43&amp;c=2768853433386276136&amp;mkt=en-us) ⭐️ 5.0/10
-
-NVIDIA CEO Jensen Huang testified before a Senate committee on Thursday, according to a brief item framed as an explainer on the company&\#x27;s chips and US export policy. The source provides no details of his testimony, no product names, no policy provisions, no figures and no effective dates, so what was said and whether any export rule or licensing arrangement will change remain unconfirmed. Whether the appearance addressed specific conditions on NVIDIA&\#x27;s China sales cannot be determined from the available account.
-
-rss · Bing News - NVIDIA and China · Dec 3, 12:39
-
-**「Background」** NVIDIA CEO Jensen Huang appeared before the Senate Banking Committee on December 3, 2026, a hearing whose stated scope covered AI chip export controls and China-related questions, according to advance coverage of the session. Coverage of the appearance also indicated Huang planned to say he was elevating NVIDIA&\#x27;s chief security officer to report directly to him, alongside strengthened physical and cybersecurity policies. The source item itself confirms only that Huang testified before a Senate committee on Thursday, without testimony details or specific policy provisions.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html">Nvidia CEO Jensen Huang Senate testimony recap</a></li>
-<li><a href="https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates">Jensen Huang says he believes Nvidia chips are... | The Guardian</a></li>
-<li><a href="https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing">Nvidia CEO Jensen Huang testifies to Senate committee : NPR</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#美国政策`
-
----
-
-<a id="item-chip-news-14"></a>
-### [Nvidia&\#x27;s Huang tells Senate panel AI chip destination tracking is hard](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.mercurynews.com%2f2026%2f12%2f03%2fai-embattled-nvidia-ceo-jensen-huang-senate%2f&amp;c=7686626527503464578&amp;mkt=en-us) ⭐️ 5.0/10
-
-NVIDIA CEO Jensen Huang told a Senate committee during a three-hour appearance that it is difficult to track where AI chips ultimately end up, according to the Mercury News report. The testimony highlights enforcement gaps relevant to U.S. export controls on advanced AI chips, but the available account does not specify any new policy provisions, licensing decisions, effective dates or shipment figures. The source describes Huang answering, and at times evading, questions from committee members; no committee action or regulatory change was reported in the supplied content.
-
-rss · Bing News - NVIDIA and China · Dec 3, 13:15
-
-**「Hearing context」** Huang appeared before the Senate Banking, Housing, and Urban Affairs Committee in an open hearing titled &quot;Protecting America&\#x27;s AI Advantage: Oversight of U.S. Export Controls,&quot; where he was the sole listed witness. In written testimony submitted for the December 3 session, Huang said NVIDIA maintains legal and finance teams focused on export controls that evaluate potential sales, conduct due diligence and identify red flags.
-
-**「Impact」** Because the supplied report contains no new rule, licence decision or commitment, the practical effect on NVIDIA&\#x27;s China shipments and licensing remains unresolved on this evidence; Huang&\#x27;s stated difficulty in tracing end users points to the verification problem that export-control enforcement depends on, without indicating any change to what NVIDIA is permitted to sell.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf">December 3, 2026 - banking.senate.gov</a></li>
-<li><a href="https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls">hearing | Hearings | United States Committee on Banking ...</a></li>
 
 </ul>
 </details>
@@ -694,123 +621,181 @@ rss · Bing News - NVIDIA and China · Dec 3, 13:15
 
 ---
 
-<a id="item-chip-news-15"></a>
-### [Huang&\#x27;s China testimony contrasted with past remarks](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdf24214684ae27553bbb6eacc5&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhuangs-testimony-contrasts-with-past-remarks-on-china-and-chips%2far-AA2iJsBd&amp;c=12193478882076124969&amp;mkt=en-us) ⭐️ 5.0/10
+<a id="item-chip-news-12"></a>
+### [Tencent, Alibaba, ByteDance Shift Part of 2027 NVIDIA Budgets to Chinese Chips](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af2598423abc35c32048558847&amp;url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2farticles%2fchina-tech-giants-shifting-nvidia-115027401.html&amp;c=15680115326900048184&amp;mkt=en-us) ⭐️ 6.0/10
 
-A Bing News/MSN report compares NVIDIA CEO Jensen Huang&\#x27;s latest testimony on China, chip smuggling and U.S. national security with his earlier public statements. The supplied excerpt provides no testimony excerpts, dates, policy provisions or figures, so the substance of the new testimony and any shift in Huang&\#x27;s position cannot be confirmed from the available material. What the piece establishes is only that Huang&\#x27;s current remarks are being set against his past comments on NVIDIA&\#x27;s China business and export controls; no new licence, shipment or regulatory action is reported.
+Reuters reported that Tencent, Alibaba and ByteDance are redirecting part of their 2027 NVIDIA budget allocations to Chinese chipmakers, a move that would reduce planned purchases from NVIDIA for that year. The report did not name the Chinese chipmakers involved, specify which chip models or budget amounts are affected, or quantify how large a share of the three companies&\#x27; 2027 accelerator spending is being reallocated. Industry participants identify NVIDIA as SK hynix&\#x27;s largest customer, so a shift in Chinese hyperscaler NVIDIA spending carries read-through to the memory supplier&\#x27;s exposure, although the report does not state the size of SK hynix&\#x27;s share of that relationship or any resulting order change. The figures come from a news report rather than from disclosed procurement plans by Tencent, Alibaba or ByteDance, and no shipments or signed contracts were described.
 
-rss · Bing News - NVIDIA and China · Dec 3, 05:25
+rss · Bing News - China chip policy · Dec 3, 03:50
 
-**「Background」** NVIDIA CEO Jensen Huang has previously argued that selling Nvidia chips as widely as possible would keep Chinese competitors from gaining an edge — a position cited in coverage of his December 3, 2026 testimony before the Senate Banking Committee, where he also said he believes Nvidia chips are being smuggled inside computers. The item frames that earlier argument against his current testimony on China, chip smuggling and U.S. national security; the supplied excerpt provides no specific testimony excerpts, policy provisions or figures, so the substance of the contrast cannot be confirmed from the available text.
+**「Background」** The reallocation follows a US rule that cut off Chinese firms&\#x27; access to rented computing abroad, a route Tencent, Alibaba and ByteDance had used to reach NVIDIA hardware without buying restricted chips directly, according to SCMP and stockanalysis.com summaries of the Reuters report. With that offshore channel threatened, the three platforms are redirecting part of their 2027 NVIDIA budgets and computing-service spending to domestic alternatives; Tencent is said to be weighing a shift of up to half its NVIDIA budget.
+
+**「Practical effect」** If the reallocation proceeds as reported, the first measurable effect would appear in 2027 procurement, when NVIDIA&\#x27;s China-accessible accelerator orders from three of the country&\#x27;s largest buyers would be smaller than previously budgeted, with the displaced spending going to domestic vendors whose names the report does not disclose. Because NVIDIA is described as SK hynix&\#x27;s largest customer, any reduction in NVIDIA&\#x27;s China-bound accelerator volumes would feed through to the high-bandwidth memory demand that SK hynix supplies for those parts, though the report gives no volume or revenue figures to size that effect.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.cbsnews.com/news/jensen-huang-testimony-nvidia-house-foreign-affairs-megaspeed-china/">Jensen Huang &#x27;s testimony showed &quot;willful blindness...&quot; - CBS News</a></li>
-<li><a href="https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates">Jensen Huang says he believes Nvidia chips are smuggled as...</a></li>
+<li><a href="https://stockanalysis.com/news/tencent-alibaba-bytedance-shift-nvidia-spending/">Tencent, Alibaba and ByteDance redirect some Nvidia spending ...</a></li>
+<li><a href="https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources">Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic ...</a></li>
 
 </ul>
 </details>
+
+**Tags**: `#英伟达`, `#国产芯片`, `#中美芯片合作`, `#AI 算力`, `#SK 海力士`
+
+---
+
+<a id="item-chip-news-13"></a>
+### [U.S. Rules Reportedly Restrict Chinese Remote Access to Nvidia Compute](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af2598423abc35c32048558847&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fmarkets%2fhow-the-us-crackdown-on-china-is-reshaping-the-market-for-nvidia-s-chips%2far-AA2iNBbA&amp;c=14978726307996647707&amp;mkt=en-us) ⭐️ 6.0/10
+
+New U.S. export rules reportedly restrict Chinese companies&\#x27; remote access to advanced NVIDIA computing power, according to a single-sentence report in Bing News&\#x27; China chip policy feed. The supplied account does not name the issuing agency, cite rule text, specify thresholds, or give an effective date, so what exactly is prohibited — cloud rentals, overseas data-center access, or remote use of restricted accelerators — cannot be verified from the available content. It is likewise unclear whether the measure is an enacted rule, an announced plan, or a reported proposal. The report frames the change as potentially reshaping NVIDIA&\#x27;s position in the China market but offers no shipment, revenue, or licensing figures to quantify that effect.
+
+rss · Bing News - China chip policy · Dec 3, 06:48
+
+**「Background」** The new rules extend earlier U.S. efforts to close indirect routes to advanced AI chips. AP reported that the Trump administration issued rules restricting remote access to advanced U.S. computing chips and servers as part of limiting China&\#x27;s ability to train top AI models, and Business Standard reported on Nov. 17, 2026, that Washington introduced fresh restrictions to stop Chinese companies from reaching advanced AI chips through data centers in other countries. The current report says those restrictions now cover remote access to Nvidia computing power, but the supplied material does not specify the rule text, issuing agency thresholds, or an effective date beyond the reported Monday issuance.
+
+**「What the remote-access rule changes」** The practical effect reported is a restriction on Chinese companies&\#x27; remote access to advanced Nvidia compute, closing an off-premises route to chips that are already subject to U.S. export controls. The supplied evidence gives no rule text, issuing agency, chip thresholds or effective date, so it cannot be determined whether existing licences are affected, which product tiers are covered, or whether access through third-country cloud providers is included. A ZeroHedge commentary cited in search results argues that tighter remote-access restrictions could accelerate adoption of Chinese domestic chips, but that is an opinion rather than a measured shipment or procurement outcome.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://apnews.com/article/nvidia-export-controls-chips-china-remote-access-60f868d3bb430b85a8657b27d421096e">Trump administration moves to restrict China from indirect ...</a></li>
+<li><a href="https://www.business-standard.com/world-news/us-china-ai-chips-exports-restrictions-jensen-huang-nvidia-row-access-126111700312_1.html">US moves to restrict China&#x27;s remote access to AI chips after ...</a></li>
+<li><a href="https://www.zerohedge.com/markets/chinas-tech-giants-redirect-2027-chip-budgets-home-deepseek-proves-huawei-can-pay-bills">China &#x27;s Tech Giants Redirect 2027 Chip Budgets Home... | ZeroHedge</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#对华出口管制`, `#英伟达`, `#AI 算力`, `#中美芯片合作`
+
+---
+
+<a id="item-chip-news-14"></a>
+### [Tencent, Alibaba, ByteDance Reported Shifting 2027 Compute Budget to Domestic Chips](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af13ee421ebbc72cae20b57d3c&amp;url=https%3a%2f%2fwww.sohu.com%2fa%2f1109990848_361833&amp;c=6649308098641740113&amp;mkt=en-us) ⭐️ 6.0/10
+
+Reuters reported that Tencent, Alibaba and ByteDance are adjusting their 2027 AI compute procurement plans, redirecting part of the budget previously earmarked to buy and lease NVIDIA chips and related compute services toward domestic suppliers. The source gives no procurement figures, specific domestic chip models, or confirmed statements from the companies, so the shift is described as a planning adjustment rather than completed orders. Separately, DeepSeek is contributing to software ecosystem development for Huawei&\#x27;s Ascend chips, though the available excerpt does not specify which code was released or under what licence.
+
+rss · Bing News - China domestic chips · Dec 3, 13:08
+
+**「Background」** The reported 2027 budget reallocation follows tightened U.S. Bureau of Industry and Security export controls on remote access to advanced AI chips, as described in early December 2026 Reuters reporting. Those curbs are the stated trigger for Tencent, Alibaba and ByteDance redirecting part of their NVIDIA chip and computing-services budgets toward domestic suppliers; the source does not name the specific rule or licence decision beyond that.
+
+**「Impact」** If the reported reallocation proceeds, it would give China&\#x27;s domestic AI chip vendors a larger share of the largest internet buyers&\#x27; 2027 procurement budgets, at the expense of NVIDIA-attached chip and compute-rental revenue those customers had been expected to generate; the absence of contract, volume or chip-model detail means the scale and timing remain unconfirmed. DeepSeek&\#x27;s Ascend software work, if it lowers the cost of porting and running models on Ascend, targets a practical adoption barrier for domestic compute.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://casrai.org/news/china-tech-giants-domestic-ai-chips-us-nvidia-export-curbs-2026">Tencent, Alibaba, ByteDance Cut 2027 Nvidia Spend — CASRAI</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#国产芯片`, `#AI 算力`, `#昇腾`, `#英伟达`, `#算力采购`
+
+---
+
+<a id="item-chip-news-15"></a>
+### [Nvidia chip smuggling cases died inside Commerce, source says](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af98d549799f4823ae4b38eaf0&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnvidia-chip-smuggling-cases-died-inside-commerce-source-says%2far-AA2iNkta&amp;c=1125562630227812752&amp;mkt=en-us) ⭐️ 5.0/10
+
+A source says Nvidia chip smuggling cases were not pursued inside Commerce, prompting investigators to involve the FBI.
+
+rss · Bing News - NVIDIA and China · Dec 3, 07:50
 
 **Tags**: `#英伟达`, `#对华出口管制`, `#中美芯片合作`, `#AI 算力`
 
 ---
 
 <a id="item-chip-news-16"></a>
-### [China AI chip market roiled as US tightens semiconductor export controls](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdfe10a46a88ebb9407288fbdb2&amp;url=https%3a%2f%2fwww.msn.com%2fen-xl%2fmoney%2fgeneral%2fchina-s-ai-chip-market-in-turmoil-after-us-export-controls-tighten%2far-AA2iNEnS&amp;c=2944827394805444976&amp;mkt=en-us) ⭐️ 5.0/10
+### [Analyst note sees rising Greater China chip orders signaling strong 2027 export start](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af2598423abc35c32048558847&amp;url=https%3a%2f%2fcryptobriefing.com%2ffitch-semiconductor-orders-greater-china-2027%2f&amp;c=8603171728535404952&amp;mkt=en-us) ⭐️ 5.0/10
 
-China&\#x27;s AI chip market has been thrown into turmoil after the United States sharply tightened its semiconductor export controls on China, according to a report that links the escalation to an unspecified scandal. The available source content does not specify the new control provisions, effective dates, affected companies, or any shipment, capacity or performance figures, so the scope of the tightening cannot be verified from the supplied material. It also does not state which chips, customers or transactions are now permitted, restricted or subject to licensing, nor whether any US or Chinese vendor has adjusted China-bound shipments.
+An analyst note — attributed to Nomura in the headline but to Fitch in the body text, an inconsistency that warrants caution — reportedly says rising semiconductor orders in Greater China point to a strong start for 2027 exports, citing growing AI spending and tightening US export controls. The item supplies no order volumes, named customers, policy provisions, effective dates, or shipment and capacity figures. It is a forecast and directional signal rather than a reported shipment, a measured result, or an enacted rule.
 
-rss · Bing News - China chip policy · Dec 3, 07:32
+rss · Bing News - China chip policy · Dec 3, 04:14
 
-**「Background」** The tightening follows a scandal involving Nvidia and CEO Jensen Huang that CNBC reported in November 2026 had revived pressure from policymakers for further restrictions on China&\#x27;s access to advanced AI chips, including fresh scrutiny of offshore data-center hubs that supply restricted chips to Chinese customers. Reporting and lawmakers have also focused on the Trump administration&\#x27;s decision the previous December to allow Nvidia&\#x27;s H200 AI chip to be legally shipped to China — a licensing allowance now under challenge. Early-December reporting further described continued Chinese access to advanced US AI chips through smuggling, leasing and stockpiling despite existing controls.
+**「Background」** There is no directly connected earlier Horizon report on this order trend, and the supplied search results do not establish a predecessor: one covers China&\#x27;s MOFCOM 2027 export quotas for goods generally, which are unrelated to semiconductor orders, while another references a Nomura semiconductor outlook framing 2026–2030 as an AI-infrastructure-driven cycle. Nomura research analysts Donnie Teng and Frank Fan have separately been cited as bullish on Chinese memory maker CXMT. The current item rests on a single analyst note, and its own text attributes the view to Fitch rather than Nomura, so the forecast should be treated as an unspecific projection rather than a reported order figure.
 
-**「Impact」** With no rule text, effective date or named affected products in the source, the concrete effect on export licensing, AI chip shipments to China and domestic substitution cannot yet be established; confirming it would require the published control terms and vendor statements on China deliveries.
+**「Impact」** Because the note is forecast-based and names no specific orders or policy changes, its practical read-through is limited: it suggests Greater China chip demand is firming into 2027 even as US export controls tighten, but it does not establish what is permitted, restricted, or shipped, or by which vendors. The Nomura-versus-Fitch attribution discrepancy should be resolved before the signal is relied on for supply or revenue planning.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls">Smuggling, leasing and stockpiling: how China sneaks in banned AI ...</a></li>
-<li><a href="https://www.cnbc.com/2026/11/12/nvidia-trump-jensen-chip-export-controls-china-xi-.html">Nvidia fallout revives push for chip curbs ahead of China summit</a></li>
-<li><a href="https://www.yahoo.com/news/politics/articles/lawmakers-set-grill-nvidia-general-110321159.html">Nvidia lawyer&#x27;s comments show no one oversaw export controls , US ...</a></li>
+<li><a href="https://venezuela.chinamnc.com/articles/venezuela-china-s-2027-export-quotas-what-foreign-founders-need-to-know.html">China &#x27;s 2027 Export Quotas: What Foreign Founders... | ChinaMNC</a></li>
+<li><a href="https://www.aetrixelec.com/blog/nomura-sees-a-semiconductor-renaissance">Nomura Semiconductor Outlook 2026–2030: Impact on Chipmakers...</a></li>
+<li><a href="https://www.businesstimes.com.sg/international/global/cxmt-just-became-chinas-most-valuable-firm-where-does-it-really-stand-amid-ai-driven-chip-boom">CXMT just became China &#x27;s most valuable firm. But where does it really...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#对华出口管制`, `#AI 算力`, `#国产芯片`, `#半导体供应链`
+**Tags**: `#对华出口管制`, `#AI 算力`, `#国产芯片`, `#分析师预测`
 
 ---
 
 <a id="item-chip-news-17"></a>
-### [Nomura/Fitch Greater China chip orders signal strong 2027 export start](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11dfdfe10a46a88ebb9407288fbdb2&amp;url=https%3a%2f%2fcryptobriefing.com%2ffitch-semiconductor-orders-greater-china-2027%2f&amp;c=8603171728535404952&amp;mkt=en-us) ⭐️ 5.0/10
+### [Huang denies lying on China chip diversions at Senate hearing](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af98d549799f4823ae4b38eaf0&amp;url=https%3a%2f%2fwww.usatoday.com%2fstory%2fnews%2fpolitics%2f2026%2f12%2f03%2fjensen-huang-nvidia-senate-hearing-appearance-updates--live%2f93015935007%2f&amp;c=7063143375529645266&amp;mkt=en-us) ⭐️ 4.0/10
 
-A brief analyst commentary links rising semiconductor orders in Greater China to a strong start for 2027 chip exports, citing growing AI spending and tightening US export controls. Attribution is inconsistent: the item title credits Nomura, while the source content credits Fitch for the same assessment. No order volumes, revenue figures, named customers, product or process details, or specific policy provisions were supplied, so the claim should be read as an unsourced analyst view rather than measured demand data.
+Nvidia CEO Jensen Huang appeared on Capitol Hill on December 3, 2026, for public questioning and denied lying about diversions of the company&\#x27;s advanced chips to China, according to a live-update report from USA Today. The item frames the appearance as covering chip security and a personal matter — an affair — but supplies no testimony detail, export-control provision, product specification or figure. It does not identify the questioning body, state what was said about Nvidia&\#x27;s China shipments, or indicate any licensing or policy outcome.
 
-rss · Bing News - China chip policy · Dec 3, 04:14
+rss · Bing News - NVIDIA and China · Dec 3, 12:28
 
-**「Background」** Nomura&\#x27;s read follows an earlier demand signal in Greater China: Horizon coverage noted that large-scale AI supernode tenders pointed to growing demand for domestic computing capacity, with demand preceding technology selection. The current item supplies no order volumes, customer names or policy provisions, and its attribution is inconsistent — the title credits Nomura while the source text credits Fitch — so the 2027 forecast should be read as an analyst view rather than a measured booking figure.
+**「Background」** Nvidia CEO Jensen Huang appeared before the Senate Banking Committee on Dec. 3, 2026, for questioning that covered the security of the company&\#x27;s advanced chips as well as a personal matter. The session was framed by the committee and by Huang&\#x27;s submitted testimony around AI chip export controls and China questions, following earlier Senate scrutiny of Nvidia&\#x27;s chip sales.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.zerohedge.com/markets/chinas-tech-giants-redirect-2027-chip-budgets-home-deepseek-proves-huawei-can-pay-bills">China &#x27;s Tech Giants Redirect 2027 Chip Budgets Home... | ZeroHedge</a></li>
+<li><a href="https://www.usatoday.com/story/news/politics/2026/12/03/jensen-huang-nvidia-senate-hearing-appearance-updates--live/93015935007/">Jensen Huang faces Senate scrutiny over Nvidia chip sales ...</a></li>
+<li><a href="https://www.banking.senate.gov/imo/media/doc/huang_testimony_12-3-26.pdf">December 3, 2026 - banking.senate.gov</a></li>
+<li><a href="https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html">Nvidia CEO Jensen Huang Senate testimony recap - CNBC</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#对华出口管制`, `#AI 算力`, `#国产芯片`, `#半导体需求`
+**Tags**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#美国政策`
 
 ---
 
 <a id="item-chip-news-18"></a>
-### [NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/) ⭐️ 5.0/10
+### [Applied Materials CEO Says Public 2027 Forecast Isn&\#x27;t His Internal Plan](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b11e5af2598423abc35c32048558847&amp;url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f03%2fchip-equipment-stocks-just-got-a-big-2027-forecast-from-applied-materials%2f&amp;c=8904988158574631098&amp;mkt=en-us) ⭐️ 4.0/10
 
-NVIDIA&\#x27;s quantum product director outlined at GTC Washington how accelerated computing is speeding quantum hardware development and reducing application resource needs.
+Applied Materials&\#x27; CEO told investors that the company&\#x27;s publicly stated 2027 forecast is not the number he is actually planning the business around, according to a 247wallst report published December 3, 2026. The stock fell alongside peer chip-equipment shares, and the article frames Applied Materials&\#x27; valuation discount to Lam Research and KLA as a signal of investor concern tied to China. The excerpt provides no figures for the 2027 forecast, no product, process-node or capacity details, and no named policy provision or licensing decision, so the size and basis of the gap between the public and internal numbers remain undisclosed. The report is investor commentary on guidance and valuation rather than an announced order, shipment or enacted rule.
 
-rss · NVIDIA Newsroom · Dec 3, 17:43
+rss · Bing News - China chip policy · Dec 3, 11:42
 
-**Tags**: `#英伟达`, `#AI 算力`, `#量子计算`, `#加速计算`
+**「Background」** Applied Materials&\#x27; public 2027 outlook comes after its Q4 2026 earnings call, at which President and CEO Gary Dickerson addressed investors on results and the forward forecast. The current report adds that Dickerson told investors the publicly stated 2027 figure is not the number he is actually planning the business around, while the shares slid with peers and the valuation discount to Lam Research and KLA pointed to China-related concerns. The supplied material does not specify what the published 2027 forecast was, nor how the internal planning figure differs from it.
+
+**「China exposure weighs on equipment valuations」** Applied Materials&\#x27; valuation discount to Lam and KLA reflects investor concern about its China revenue exposure, not any change to export rules reported in the source. External reporting cited in the tool results puts China at roughly 28% of Applied Materials&\#x27; 2026 revenue and flags proposed MATCH Act restrictions on China equipment exports and service rules as an unresolved policy risk, meaning any tightening would bear directly on shipment and service revenue rather than on sentiment alone.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.thestreet.com/latest-news/applied-materials-amat-q4-2026-earnings-call-stock-updates">Applied Materials Q4 2026 Earnings Call: $ AMAT Stock Forecast</a></li>
+<li><a href="https://www.electronicsforyou.biz/industry-buzz/china-exposure-hits-lam-research-applied-materials-kla-stocks/">China Exposure Hits Lam Research, Applied Materials, KLA Stocks</a></li>
+<li><a href="https://finance.yahoo.com/markets/stocks/articles/applied-materials-falls-6-despite-200944528.html?fr=sycsrp_catchall">Applied Materials Falls 6% Despite UBS’s $575 Target as China ...</a></li>
+<li><a href="https://www.ainvest.com/news/applied-materials-fell-55-5-record-earnings-lam-research-fell-amount-2611/">Applied Materials Fell 55.5% on Record Earnings. Lam Research ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#半导体设备`, `#应用材料`, `#对华出口管制`, `#国产芯片`
 
 ---
 
 <a id="item-chip-news-19"></a>
-### [Jingbei Tongyu Pitches Distribution-Plus-Manufacturing Supply Chain Model](https://www.eetimes.com/jingbei-tongyu-integrated-supply-chain-for-the-global-electronics-industry/) ⭐️ 4.0/10
+### [DOE, NVIDIA Take Stock of Genesis Mission at One Year](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/) ⭐️ 4.0/10
 
-Jingbei Tongyu used an interview at electronica Munich 2026 to present its integrated &quot;distribution + manufacturing&quot; model as a way to build a more resilient global electronic component supply chain. The item, published by EE Times, is a short promotional interview teaser whose substance is an embedded video placeholder; it names no products, process nodes, capacity or shipment figures, customers, or policy provisions. No specific commitments, agreements or shipped capabilities are stated, so the model remains a vendor characterization rather than a verified capability.
-
-rss · EE Times · Dec 3, 13:51
-
-**「Context」** The page describes the interview as taking place at electronica Munich 2026, the Munich trade fair where component suppliers and distributors typically present their offerings. The supplied content does not identify a prior product generation, earlier partnership, or previous capacity milestone behind Jingbei Tongyu&\#x27;s model.
-
-**Tags**: `#供应链`, `#电子元件分销`, `#国产芯片`, `#AI 算力`
-
----
-
-<a id="item-chip-news-20"></a>
-### [DOE&\#x27;s Genesis Mission marks first year with NVIDIA hardware](https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/) ⭐️ 4.0/10
-
-The U.S. Department of Energy&\#x27;s Genesis Mission has moved from an executive order to &quot;hundreds of projects&quot; spanning fusion energy and critical minerals within one year, according to a NVIDIA blog post summarizing a GTC DC conversation between DOE Under Secretary for Science Darío Gil and NVIDIA Vice President of Hyperscale and High-Performance Computing Ian Buck. The post frames the program at a high level and does not disclose project counts, funding levels, the specific NVIDIA systems involved, or any measured results. The discussion was a conference appearance rather than an announced product, contract award, or new policy provision.
+The U.S. Department of Energy&\#x27;s Genesis Mission has grown from an executive order into hundreds of projects spanning fusion energy and critical minerals within its first year, according to remarks by Darío Gil, DOE under secretary for science, and Ian Buck, NVIDIA&\#x27;s vice president of hyperscale and high-performance computing, at GTC DC. The two officials assessed the initiative&\#x27;s progress in a conversation recapped in NVIDIA&\#x27;s blog post. The account offers no new technical, product or policy specifics — no architecture names, process nodes, compute or bandwidth figures, project funding levels or effective dates — and does not address export controls or China-related licensing.
 
 rss · NVIDIA Newsroom · Dec 2, 21:58
 
-**「Background」** The Genesis Mission originated as a U.S. executive order directing the Department of Energy to apply AI to scientific research, and NVIDIA&\#x27;s Ian Buck oversees the company&\#x27;s hyperscale and HPC business that supplies systems to national laboratories and research agencies. The current item reviews the program&\#x27;s first year of implementation without specifying which earlier DOE systems or procurements the new projects build on.
+**「Background」** The Genesis Mission originated as a U.S. executive order directing the Department of Energy to apply AI to scientific and energy-related challenges, and this recap marks the initiative&\#x27;s first-year checkpoint. The source does not specify the order&\#x27;s date, its funding, or which agencies and companies hold formal roles beyond the DOE and NVIDIA officials quoted.
 
-**「Impact」** Because the post gives no project counts, funding figures, or named NVIDIA systems, it does not establish any concrete change to AI compute supply or to DOE laboratory capacity; readers should treat the &quot;hundreds of projects&quot; figure as a program-level characterization rather than a shipment or deployment number.
-
-**Tags**: `#英伟达`, `#AI 算力`, `#高性能计算`, `#美国政府合作`, `#能源科研`
+**Tags**: `#英伟达`, `#AI 算力`, `#高性能计算`, `#美国政府政策`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [二手平台报送卖家收入，律师澄清不等于纳税](https://news.qq.com/rain/a/20261203A080HT00) ⭐️ 7.0/10
+### [二手平台上报卖家收入不等于卖家就要纳税](https://news.qq.com/rain/a/20261203A080HT00) ⭐️ 7.0/10
 
-2025年12月1日，多名网友称在个人所得税App中查到闲鱼、千岛等二手平台报送的销售货物收入，其中一例显示1至9月合计3980.37元。平台依据2025年6月《互联网平台企业涉税信息报送规定》及税务总局2025年第15号公告按季度报送；有律师表示，报送属于税收征管基础环节，不新设实体纳税义务。
+12月1日，有网友称在个人所得税App中查到闲鱼、千岛等二手平台报送的销售货物收入，并晒出1至9月合计3980.37元的报送金额，担心卖闲置也要交税；律师表示，报送只是税收征管的基础环节，不会新设纳税义务，是否纳税仍取决于交易的实际性质。
 
 telegram · zaihuapd · Dec 3, 08:05
 
-**「背景」** 按季度报送卖家收入，是为了让税务部门掌握平台交易数据；报送只是信息归集，卖家是否实际缴税仍要看每笔交易的真实性质，例如是否为经营行为。
+**「背景」** 这些平台依据2025年6月发布的《互联网平台企业涉税信息报送规定》和税务总局2025年第15号公告，按季度向税务部门报送卖家收入信息。
 
-**「影响」** 在二手平台出售闲置物品的个人卖家，其交易收入会进入税务部门视野，但按律师说法，这本身并不直接产生新的税负。
-
-**Tags**: `#tax reporting`, `#platform regulation`, `#secondhand e-commerce`, `#personal income tax`, `#China policy`
+**Tags**: `#platform tax reporting`, `#second-hand marketplaces`, `#personal income tax`, `#China tax policy`, `#digital platforms`
 
 ---
