@@ -127,6 +127,46 @@
         "content_extractor": "trafilatura"
       },
       {
+        "name": "YouTube - Dwarkesh Patel",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXl4i9dYBrFOabk0xGmbkRA",
+        "enabled": true,
+        "category": "ai-video",
+        "profile": "tech-blog",
+        "content_extractor": "youtube_transcript"
+      },
+      {
+        "name": "YouTube - Y Combinator",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCcefcZRL2oaA_uBNeo5UOWg",
+        "enabled": true,
+        "category": "ai-video",
+        "profile": "tech-blog",
+        "content_extractor": "youtube_transcript"
+      },
+      {
+        "name": "YouTube - Andrej Karpathy",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXUPKJO5MZQN11PqgIvyuvQ",
+        "enabled": true,
+        "category": "ai-video",
+        "profile": "tech-blog",
+        "content_extractor": "youtube_transcript"
+      },
+      {
+        "name": "YouTube - AI Explained",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNJ1Ymd5yFuUPtn21xtRbbw",
+        "enabled": true,
+        "category": "ai-video",
+        "profile": "tech-blog",
+        "content_extractor": "youtube_transcript"
+      },
+      {
+        "name": "YouTube - AI Engineer",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCLKPca3kwwd-B59HNr-_lvA",
+        "enabled": true,
+        "category": "ai-video",
+        "profile": "tech-blog",
+        "content_extractor": "youtube_transcript"
+      },
+      {
         "name": "GitHub Trending - Daily",
         "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
         "enabled": true,

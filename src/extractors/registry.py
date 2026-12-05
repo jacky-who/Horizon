@@ -5,16 +5,19 @@ from typing import Dict, Optional
 from .base import BaseExtractor
 from .firecrawl import FirecrawlExtractor
 from .trafilatura import TrafilaturaExtractor
+from .youtube_transcript import YouTubeTranscriptExtractor
 from ..models import (
     ExtractorConfig,
     ExtractorType,
     FirecrawlExtractorConfig,
     TrafilaturaExtractorConfig,
+    YouTubeTranscriptExtractorConfig,
 )
 
 _DEFAULTS: Dict[str, ExtractorConfig] = {
     ExtractorType.TRAFILATURA: TrafilaturaExtractorConfig(),
     ExtractorType.FIRECRAWL: FirecrawlExtractorConfig(),
+    ExtractorType.YOUTUBE_TRANSCRIPT: YouTubeTranscriptExtractorConfig(),
 }
 
 
@@ -24,6 +27,8 @@ def _build(cfg: ExtractorConfig) -> BaseExtractor:
             return TrafilaturaExtractor(cfg)
         case FirecrawlExtractorConfig():
             return FirecrawlExtractor(cfg)
+        case YouTubeTranscriptExtractorConfig():
+            return YouTubeTranscriptExtractor(cfg)
         case _:
             raise NotImplementedError(f"Extractor type '{cfg.type}' is not yet implemented")
 

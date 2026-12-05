@@ -295,6 +295,7 @@ class HackerNewsConfig(BaseModel):
 class ExtractorType(str, Enum):
     TRAFILATURA = "trafilatura"
     FIRECRAWL = "firecrawl"
+    YOUTUBE_TRANSCRIPT = "youtube_transcript"
 
 
 class TrafilaturaExtractorConfig(BaseModel):
@@ -309,8 +310,16 @@ class FirecrawlExtractorConfig(BaseModel):
     only_main_content: bool = True
 
 
+class YouTubeTranscriptExtractorConfig(BaseModel):
+    type: Literal[ExtractorType.YOUTUBE_TRANSCRIPT] = ExtractorType.YOUTUBE_TRANSCRIPT
+    languages: List[str] = Field(
+        default_factory=lambda: ["zh-Hans", "zh-CN", "zh", "zh-Hant", "en", "en-US", "en-GB"]
+    )
+    max_chars: int = 24000
+
+
 ExtractorConfig = Annotated[
-    Union[TrafilaturaExtractorConfig, FirecrawlExtractorConfig],
+    Union[TrafilaturaExtractorConfig, FirecrawlExtractorConfig, YouTubeTranscriptExtractorConfig],
     Field(discriminator="type"),
 ]
 
