@@ -232,8 +232,17 @@ CSS = """
 .hz-refs summary{cursor:pointer;font-size:13.5px;font-weight:600;color:var(--ink2)}
 .hz-refs ul{margin:8px 0 2px;padding-left:20px}
 .hz-refs li{font-size:13.5px;margin-bottom:4px;word-break:break-all}
-.hz-tags{margin-top:13px;display:flex;flex-wrap:wrap;gap:6px}
+.hz-tags{margin-top:13px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .hz-tag{background:#f1f2f8;color:#5b6478;font-size:12px;padding:3px 9px;border-radius:20px}
+.hz-idea-btn{margin-left:auto;border:1px solid #d7d2ee;background:#f5f3ff;color:#454789;font-size:12px;font-weight:600;padding:4px 11px;border-radius:20px;cursor:pointer;display:inline-flex;align-items:center;gap:4px;transition:all .15s}
+.hz-idea-btn:hover{background:#454789;color:#fff;border-color:#454789}
+.hz-top3{background:linear-gradient(135deg,#eef2ff 0%,#f5f3ff 100%);border:1px solid #c7d2fe;border-radius:14px;padding:16px 20px;margin-bottom:18px}
+.hz-top3 h2{font-size:15px;margin:0 0 10px;color:#3730a3;letter-spacing:.3px}
+.hz-top3 ol{margin:0;padding:0;list-style:none;display:grid;gap:9px}
+.hz-top3 li{background:#fff;border:1px solid #e0e7ff;border-radius:10px;padding:10px 13px;font-size:14px}
+.hz-top3-t{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-weight:650;margin-bottom:3px}
+.hz-top3-t a{color:#1a1d29}
+.hz-top3-p{margin:0;font-size:13px;color:var(--ink2);line-height:1.55}
 .hz-foot{text-align:center;font-size:12.5px;color:var(--ink3);padding:18px 24px 26px;
   border-top:1px solid var(--line);margin-top:8px}
 .hz-foot a{color:var(--b)}
@@ -270,6 +279,24 @@ def render(meta, toc_groups, sections, date_str) -> str:
     p.append("</div></div>")
 
     p.append('<div class="hz-inner">')
+
+    # 30秒速览：挑出全场最高分的 Top 3
+    all_items = [it for sec in sections for it in sec["items"]]
+    top3 = sorted(all_items, key=lambda x: float(x["score"]), reverse=True)[:3]
+    if top3:
+        p.append('<section class="hz-top3"><h2>⚡ 30 秒速览（今日必读 Top 3）</h2><ol>')
+        for it in top3:
+            plain = re.sub(r"<[^>]+>", "", it["body"][0]).strip() if it["body"] else ""
+            brief = plain.split("。", 1)[0] + ("。" if "。" in plain else "")
+            if len(brief) > 95:
+                brief = brief[:95] + "…"
+            href = f'#{it["anchor"]}' if it["anchor"] else H.escape(it["url"])
+            p.append(
+                f'<li><div class="hz-top3-t"><a href="{href}">{H.escape(it["title"])}</a>'
+                f'<span class="hz-sc hi">⭐ {it["score"]}</span></div>'
+                f'{f"<p class=hz-top3-p>{H.escape(brief)}</p>" if brief else ""}</li>'
+            )
+        p.append("</ol></section>")
 
     if toc_groups:
         p.append('<nav class="hz-toc"><h2>📋 本期目录</h2>')
@@ -313,14 +340,33 @@ def render(meta, toc_groups, sections, date_str) -> str:
                 p.append("</div>")
             if it["refs"]:
                 p.append(it["refs"])
+            plain_summary = re.sub(r"<[^>]+>", "", it["body"][0]).strip() if it["body"] else ""
+            idea_clip = f"【Horizon日报 {date_str}】{it['title']}\n链接：{it['url']}"
+            if plain_summary:
+                idea_clip += f"\n\n{plain_summary[:260]}"
+            p.append('<div class="hz-tags">')
             if it["tags"]:
-                p.append('<div class="hz-tags">')
                 p.extend(f'<span class="hz-tag">{H.escape(t)}</span>' for t in it["tags"])
-                p.append("</div>")
+            p.append(
+                f'<button type="button" class="hz-idea-btn" data-idea-clip="{H.escape(idea_clip, quote=True)}">'
+                '✦ 存为灵感</button>'
+            )
+            p.append("</div>")
             p.append("</article>")
         p.append("</section>")
 
     p.append("</div>")
+    p.append(
+        "<script>(function(){document.addEventListener('click',function(e){"
+        "var b=e.target.closest('.hz-idea-btn');if(!b)return;"
+        "var text=b.getAttribute('data-idea-clip')||'';"
+        "var done=function(){var old=b.textContent;b.textContent='✓ 已复制，去粘贴 →';"
+        "setTimeout(function(){b.textContent=old;},2200);"
+        "window.open('https://ideas.askwhoai.com:8443/','_blank','noopener');};"
+        "if(navigator.clipboard&&navigator.clipboard.writeText){"
+        "navigator.clipboard.writeText(text).then(done).catch(done);}else{done();}"
+        "});})();</script>"
+    )
     p.append('<div class="hz-foot">由 Horizon AI 资讯雷达自动生成 · '
              f'{date_str}<br><a href="https://jacky-who.github.io/Horizon/" target="_blank" rel="noopener">'
              "查看完整站点与往期回顾</a></div>")
