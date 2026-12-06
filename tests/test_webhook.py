@@ -415,6 +415,21 @@ class TestWebhookRedaction:
             == "https://example.com/hook"
         )
 
+    def test_redact_url_hides_discord_webhook_token_in_path(self):
+        assert redact_url(
+            "https://discord.com/api/webhooks/123456789/secret-token?wait=true"
+        ) == "https://discord.com/api/webhooks/123456789/<redacted>"
+
+    def test_redact_url_hides_versioned_discord_webhook_token_in_path(self):
+        assert redact_url(
+            "https://discord.com/api/v10/webhooks/123456789/secret-token?wait=true"
+        ) == "https://discord.com/api/v10/webhooks/123456789/<redacted>"
+
+    def test_redact_url_hides_slack_incoming_webhook_path(self):
+        assert redact_url(
+            "https://hooks.slack.com/services/T000/B000/secret-token"
+        ) == "https://hooks.slack.com/services/<redacted>"
+
     def test_redact_headers_masks_sensitive_values(self):
         assert redact_headers({"Authorization": "Bearer secret", "X-Trace": "ok"}) == {
             "Authorization": "<redacted>",
@@ -1273,6 +1288,66 @@ class TestSendDailySummary:
             assert overview_vars["message_title"] == "Horizon 2026-04-24 总览"
         del os.environ[_TEST_URL_ENV]
 
+    def test_russian_message_titles_are_localized(self):
+        """Every delivery mode uses Russian message titles for lang='ru'."""
+        os.environ[_TEST_URL_ENV] = _TEST_URL
+        summarizer = DailySummarizer()
+        items = [_make_item()]
+
+        def titles(**config_kwargs):
+            notifier = WebhookNotifier(
+                WebhookConfig(enabled=True, url_env=_TEST_URL_ENV, **config_kwargs)
+            )
+            messages = notifier.build_daily_summary_messages(
+                summary="# Сводка",
+                important_items=items,
+                all_items_count=10,
+                date="2026-04-24",
+                lang="ru",
+                summarizer=summarizer,
+            )
+            return [message["message_title"] for message in messages]
+
+        assert titles() == ["Horizon 2026-04-24: ежедневный дайджест"]
+        assert titles(delivery="summary_and_items")[0] == "Horizon 2026-04-24: обзор"
+        assert titles(platform="feishu", layout="collapsible") == [
+            "Horizon 2026-04-24: дайджест с панелями"
+        ]
+        del os.environ[_TEST_URL_ENV]
+
+    def test_russian_feishu_collapsible_card_is_localized(self):
+        """Feishu collapsible card header and overview use Russian labels."""
+        os.environ[_TEST_URL_ENV] = _TEST_URL
+        notifier = WebhookNotifier(
+            WebhookConfig(
+                enabled=True,
+                url_env=_TEST_URL_ENV,
+                platform="feishu",
+                layout="collapsible",
+            )
+        )
+        summarizer = DailySummarizer()
+
+        messages = notifier.build_daily_summary_messages(
+            summary="# Сводка",
+            important_items=[_make_item()],
+            all_items_count=10,
+            date="2026-04-24",
+            lang="ru",
+            summarizer=summarizer,
+        )
+        card = messages[0]["_request_body_override"]["card"]
+        overview = card["body"]["elements"][0]["content"]
+
+        assert card["header"]["title"]["content"] == "Horizon 2026-04-24: дайджест с панелями"
+        assert "Ежедневный дайджест Horizon - 2026-04-24" in overview
+        assert "Отобрано 1 из 10 материалов." in overview
+        assert "Разверните панели ниже" in overview
+
+        empty = notifier._build_feishu_collapsible_overview(0, 10, "2026-04-24", "ru")
+        assert "ни один не достиг порога значимости" in empty
+        del os.environ[_TEST_URL_ENV]
+
 # ── send_failure_notification ──
 
 
@@ -1580,18 +1655,20 @@ class TestHTTPStatusHandling:
 
         mock_console = MagicMock()
 
-        with patch("httpx.AsyncClient") as mock_client_cls:
-            mock_client = AsyncMock()
-            mock_client.get = AsyncMock(return_value=mock_response)
-            mock_client.__aenter__ = AsyncMock(return_value=mock_client)
-            mock_client.__aexit__ = AsyncMock(return_value=False)
-            mock_client_cls.return_value = mock_client
-
+        # safe_request follows redirects and validates every hop, so it never
+        # returns a 3xx that still carries a Location header. Patch it to feed
+        # the response straight into the status handler under test.
+        with patch(
+            "src.services.webhook.safe_request",
+            AsyncMock(return_value=mock_response),
+        ):
             notifier.console = mock_console
-            _run_async(notifier.notify({"date": "2026-04-24"}))
+            result = _run_async(notifier.notify({"date": "2026-04-24"}))
 
             printed = " ".join(str(c) for c in mock_console.print.call_args_list)
             assert "redirect" in printed.lower()
+            assert result.status == WebhookDeliveryStatus.HTTP_FAILURE
+            assert result.status_code == 301
         self._cleanup()
 
     def test_4xx_client_error_prints_warning(self):

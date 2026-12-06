@@ -17,6 +17,8 @@ class SourceType(str, Enum):
     TELEGRAM = "telegram"
     TWITTER = "twitter"
     OPENBB = "openbb"
+    # Retired: OSS Insight shut down on 2026-12-04. Kept so previously stored
+    # items with source_type="ossinsight" still deserialize.
     OSSINSIGHT = "ossinsight"
     GDELT = "gdelt"
     GOOGLE_NEWS = "google_news"
@@ -38,10 +40,13 @@ SOURCE_REGISTRY = {
     SourceType.TELEGRAM.value: SourceDefinition("telegram", item_fields=("channels",)),
     SourceType.TWITTER.value: SourceDefinition("twitter", item_fields=("users", "keywords")),
     SourceType.OPENBB.value: SourceDefinition("openbb", item_fields=("watchlists",)),
-    SourceType.OSSINSIGHT.value: SourceDefinition("ossinsight"),
     SourceType.GDELT.value: SourceDefinition("gdelt"),
     SourceType.GOOGLE_NEWS.value: SourceDefinition("google_news"),
 }
+
+# Source types that no longer have a working scraper and are excluded from
+# SOURCE_REGISTRY. Their config sections are still accepted but ignored.
+RETIRED_SOURCE_TYPES = frozenset({SourceType.OSSINSIGHT.value})
 
 ProfileRoute = Optional[Union[str, List[str]]]
 
@@ -131,6 +136,7 @@ class AIProvider(str, Enum):
     MINIMAX = "minimax"
     DEEPSEEK = "deepseek"
     SILICONFLOW = "siliconflow"
+    ATLASCLOUD = "atlascloud"
     OLLAMA = "ollama"
 
 
@@ -164,7 +170,7 @@ AI_PROVIDER_DEFAULTS = {
         "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
     },
     AIProvider.GEMINI: {
-        "model": "gemini-1.5-flash",
+        "model": "gemini-3.6-flash",
         "api_key_env": "GOOGLE_API_KEY",
         "base_url": None,
     },
@@ -187,6 +193,11 @@ AI_PROVIDER_DEFAULTS = {
         "model": "${HORIZON_AI_MODEL}",
         "api_key_env": "SILICONFLOW_API_KEY",
         "base_url": "https://api.siliconflow.cn/v1",
+    },
+    AIProvider.ATLASCLOUD: {
+        "model": "deepseek-ai/deepseek-v4-flash",
+        "api_key_env": "ATLASCLOUD_API_KEY",
+        "base_url": "https://api.atlascloud.ai/v1",
     },
     AIProvider.OLLAMA: {
         "model": "llama3.1",
@@ -267,6 +278,9 @@ class AIConfig(BaseModel):
         invalid = [language for language in languages if not language_tag.fullmatch(language)]
         if invalid:
             raise ValueError(f"invalid language code: {invalid[0]!r}")
+        language_keys = [language.replace("_", "-").casefold() for language in languages]
+        if len(language_keys) != len(set(language_keys)):
+            raise ValueError("output languages must be unique")
         return languages
 
 
@@ -296,6 +310,8 @@ class ExtractorType(str, Enum):
     TRAFILATURA = "trafilatura"
     FIRECRAWL = "firecrawl"
     YOUTUBE_TRANSCRIPT = "youtube_transcript"
+    OUTCRAWL = "outcrawl"
+    SPECSTREAM = "specstream"
 
 
 class TrafilaturaExtractorConfig(BaseModel):
@@ -318,8 +334,25 @@ class YouTubeTranscriptExtractorConfig(BaseModel):
     max_chars: int = 24000
 
 
+class OutcrawlExtractorConfig(BaseModel):
+    type: Literal[ExtractorType.OUTCRAWL] = ExtractorType.OUTCRAWL
+    api_key_env: str = "OUTCRAWL_API_KEY"
+    only_main_content: bool = True
+
+
+class SpecStreamExtractorConfig(BaseModel):
+    type: Literal[ExtractorType.SPECSTREAM] = ExtractorType.SPECSTREAM
+    api_key_env: str = "SPECSTREAM_API_KEY"
+
+
 ExtractorConfig = Annotated[
-    Union[TrafilaturaExtractorConfig, FirecrawlExtractorConfig, YouTubeTranscriptExtractorConfig],
+    Union[
+        TrafilaturaExtractorConfig,
+        FirecrawlExtractorConfig,
+        YouTubeTranscriptExtractorConfig,
+        OutcrawlExtractorConfig,
+        SpecStreamExtractorConfig,
+    ],
     Field(discriminator="type"),
 ]
 
@@ -451,14 +484,12 @@ class OpenBBConfig(BaseModel):
 
 
 class OSSInsightConfig(BaseModel):
-    """OSS Insight trending repos source configuration.
+    """Deprecated OSS Insight source configuration.
 
-    Pulls top star-gain repositories from the OSS Insight public API and
-    emits them as ContentItems. Optional `keywords` filter limits results
-    to repos whose description, repo name, or collection names contain at
-    least one of the listed substrings (case-insensitive). Leave
-    `keywords` empty to ingest everything trending in the configured
-    languages.
+    OSS Insight shut down on 2026-12-04 and api.ossinsight.io now returns
+    410 Gone. This model is kept only so existing configs containing a
+    `sources.ossinsight` section still load; the section is ignored and a
+    warning is printed when `enabled` is true.
     """
 
     enabled: bool = False
@@ -615,7 +646,18 @@ class CollectionConfig(BaseModel):
 
     model_config = ConfigDict(extra="forbid")
 
+    # Positivity is collection_hours(), applied once before a run. This field
+    # stores the configured number and does not check it again.
     time_window_hours: int = 24
+
+    @field_validator("time_window_hours", mode="before")
+    @classmethod
+    def reject_boolean_time_window(cls, value: Any) -> Any:
+        # Pydantic's lax int conversion accepts bool as 0/1, so reject it before
+        # collection_hours() can only see the coerced integer.
+        if isinstance(value, bool):
+            raise ValueError("time_window_hours must be an integer, not a boolean")
+        return value
 
 
 class DigestConfig(BaseModel):

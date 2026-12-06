@@ -4,8 +4,18 @@ import os
 import re
 from abc import ABC, abstractmethod
 from typing import Any, Dict, List, Optional
-from openai import AsyncAzureOpenAI, AsyncOpenAI, APIStatusError as OpenAIStatusError
-from anthropic import AsyncAnthropic, BadRequestError as AnthropicBadRequestError
+import httpx
+from openai import (
+    APIConnectionError as OpenAIConnectionError,
+    APIStatusError as OpenAIStatusError,
+    AsyncAzureOpenAI,
+    AsyncOpenAI,
+)
+from anthropic import (
+    APIConnectionError as AnthropicConnectionError,
+    AsyncAnthropic,
+    BadRequestError as AnthropicBadRequestError,
+)
 from google import genai
 from google.genai import types
 
@@ -38,6 +48,7 @@ _DEFAULT_API_KEY_ENVS = {
     AIProvider.MINIMAX: "MINIMAX_API_KEY",
     AIProvider.DEEPSEEK: "DEEPSEEK_API_KEY",
     AIProvider.SILICONFLOW: "SILICONFLOW_API_KEY",
+    AIProvider.ATLASCLOUD: "ATLASCLOUD_API_KEY",
 }
 
 
@@ -100,6 +111,8 @@ def _is_temperature_unsupported(message: str) -> bool:
         or "only the default" in lowered
         or "may only be set to 1" in lowered
         or "only 1 is allowed" in lowered
+        # Anthropic: "temperature: Extra inputs are not permitted"
+        or "extra inputs are not permitted" in lowered
     )
 
 
@@ -599,6 +612,7 @@ def _create_single_client(config: AIConfig) -> AIClient:
         AIProvider.MINIMAX,
         AIProvider.DEEPSEEK,
         AIProvider.SILICONFLOW,
+        AIProvider.ATLASCLOUD,
         AIProvider.OLLAMA,
     }:
         return OpenAIClient(config)
@@ -667,6 +681,11 @@ class ChainedAIClient(AIClient):
         """Determine if an error warrants fallback to the next provider."""
         if isinstance(exc, AIProviderUnavailableError):
             return False
+        if isinstance(
+            exc,
+            (OpenAIConnectionError, AnthropicConnectionError, httpx.RequestError),
+        ):
+            return True
         msg = str(exc).lower()
         if "429" in msg or "rate limit" in msg:
             return True

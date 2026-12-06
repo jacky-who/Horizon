@@ -4,12 +4,16 @@ from typing import Dict, Optional
 
 from .base import BaseExtractor
 from .firecrawl import FirecrawlExtractor
+from .outcrawl import OutcrawlExtractor
+from .specstream import SpecStreamExtractor
 from .trafilatura import TrafilaturaExtractor
 from .youtube_transcript import YouTubeTranscriptExtractor
 from ..models import (
     ExtractorConfig,
     ExtractorType,
     FirecrawlExtractorConfig,
+    OutcrawlExtractorConfig,
+    SpecStreamExtractorConfig,
     TrafilaturaExtractorConfig,
     YouTubeTranscriptExtractorConfig,
 )
@@ -18,6 +22,8 @@ _DEFAULTS: Dict[str, ExtractorConfig] = {
     ExtractorType.TRAFILATURA: TrafilaturaExtractorConfig(),
     ExtractorType.FIRECRAWL: FirecrawlExtractorConfig(),
     ExtractorType.YOUTUBE_TRANSCRIPT: YouTubeTranscriptExtractorConfig(),
+    ExtractorType.OUTCRAWL: OutcrawlExtractorConfig(),
+    ExtractorType.SPECSTREAM: SpecStreamExtractorConfig(),
 }
 
 
@@ -29,6 +35,10 @@ def _build(cfg: ExtractorConfig) -> BaseExtractor:
             return FirecrawlExtractor(cfg)
         case YouTubeTranscriptExtractorConfig():
             return YouTubeTranscriptExtractor(cfg)
+        case OutcrawlExtractorConfig():
+            return OutcrawlExtractor(cfg)
+        case SpecStreamExtractorConfig():
+            return SpecStreamExtractor(cfg)
         case _:
             raise NotImplementedError(f"Extractor type '{cfg.type}' is not yet implemented")
 
