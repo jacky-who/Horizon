@@ -19,6 +19,7 @@ import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -341,32 +342,26 @@ def render(meta, toc_groups, sections, date_str) -> str:
             if it["refs"]:
                 p.append(it["refs"])
             plain_summary = re.sub(r"<[^>]+>", "", it["body"][0]).strip() if it["body"] else ""
-            idea_clip = f"【Horizon日报 {date_str}】{it['title']}\n链接：{it['url']}"
-            if plain_summary:
-                idea_clip += f"\n\n{plain_summary[:260]}"
+            idea_qs = urllib.parse.urlencode({
+                "capture": "1",
+                "title": f"Horizon日报 {date_str}｜{it['title']}",
+                "content": plain_summary[:300],
+                "source_url": it["url"],
+                "tags": ",".join((it["tags"] or [])[:4]),
+            })
+            idea_href = f"https://ideas.askwhoai.com:8443/?{idea_qs}"
             p.append('<div class="hz-tags">')
             if it["tags"]:
                 p.extend(f'<span class="hz-tag">{H.escape(t)}</span>' for t in it["tags"])
             p.append(
-                f'<button type="button" class="hz-idea-btn" data-idea-clip="{H.escape(idea_clip, quote=True)}">'
-                '✦ 存为灵感</button>'
+                f'<a class="hz-idea-btn" style="text-decoration:none" href="{H.escape(idea_href, quote=True)}" target="_blank" rel="noopener">'
+                '✦ 存为灵感</a>'
             )
             p.append("</div>")
             p.append("</article>")
         p.append("</section>")
 
     p.append("</div>")
-    p.append(
-        "<script>(function(){document.addEventListener('click',function(e){"
-        "var b=e.target.closest('.hz-idea-btn');if(!b)return;"
-        "var text=b.getAttribute('data-idea-clip')||'';"
-        "var done=function(){var old=b.textContent;b.textContent='✓ 已复制，去粘贴 →';"
-        "setTimeout(function(){b.textContent=old;},2200);"
-        "window.open('https://ideas.askwhoai.com:8443/','_blank','noopener');};"
-        "if(navigator.clipboard&&navigator.clipboard.writeText){"
-        "navigator.clipboard.writeText(text).then(done).catch(done);}else{done();}"
-        "});})();</script>"
-    )
     p.append('<div class="hz-foot">由 Horizon AI 资讯雷达自动生成 · '
              f'{date_str}<br><a href="https://jacky-who.github.io/Horizon/" target="_blank" rel="noopener">'
              "查看完整站点与往期回顾</a></div>")
