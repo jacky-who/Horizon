@@ -80,6 +80,13 @@ def parse(md: str):
     while i < len(lines):
         s = lines[i].strip()
 
+        # 上游 orchestrator 会用 Liquid raw 块包裹日报正文（防止正文里的 Liquid
+        # 标签被 Jekyll 执行）。本脚本直接读 Markdown，需剔除这对标签，否则
+        # 末尾的 {% endraw %} 会被当作正文段落渲染进 HTML。
+        if re.match(r"^\{%\s*-?\s*(?:raw|endraw)\s*-?\s*%\}$", s, re.IGNORECASE):
+            i += 1
+            continue
+
         if mode == "head" and s.startswith(">"):
             meta["lead"] = inline(s.lstrip("> ").strip())
             i += 1
