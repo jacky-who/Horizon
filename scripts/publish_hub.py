@@ -387,7 +387,8 @@ def render(meta, toc_groups, sections, date_str) -> str:
             if it["tags"]:
                 p.extend(f'<span class="hz-tag">{H.escape(t)}</span>' for t in it["tags"])
             p.append(
-                f'<a class="hz-idea-btn" style="text-decoration:none" href="{H.escape(idea_href, quote=True)}" target="_blank" rel="noopener">'
+                f'<a class="hz-idea-btn" style="text-decoration:none" href="{H.escape(idea_href, quote=True)}" target="_blank" rel="noopener" '
+                'onclick="this.textContent=\'✓ 已发起存灵感\';this.style.opacity=\'0.75\'">'
                 '✦ 存为灵感</a>'
             )
             p.append("</div>")
