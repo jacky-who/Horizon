@@ -57,6 +57,33 @@ def inline(s: str) -> str:
     return s
 
 
+def _trim_sentence(text: str, limit: int) -> str:
+    text = re.sub(r"\s+", " ", text).strip()
+    if len(text) <= limit:
+        return text
+    cut = text[:limit]
+    for sep in ("。", "！", "？", ". ", "; ", "；"):
+        idx = cut.rfind(sep)
+        if idx >= limit // 2:
+            return cut[: idx + len(sep)].strip()
+    return cut.rstrip() + "…"
+
+
+def _build_idea_content(it: dict) -> str:
+    parts = []
+    if it.get("body"):
+        plain_body = re.sub(r"<[^>]+>", "", " ".join(it["body"])).strip()
+        if plain_body:
+            parts.append(f"摘要：{_trim_sentence(plain_body, 300)}")
+    for e in it.get("enrich") or []:
+        en_text = re.sub(r"<[^>]+>", "", e.get("text", "")).strip()
+        if en_text:
+            label = e.get("label", "要点").strip()
+            parts.append(f"{label}：{_trim_sentence(en_text, 180)}")
+            break
+    return "\n".join(parts)
+
+
 def strip_md(s: str) -> str:
     return re.sub(r"<[^>]+>", "", inline(s)).strip()
 
@@ -348,11 +375,10 @@ def render(meta, toc_groups, sections, date_str) -> str:
                 p.append("</div>")
             if it["refs"]:
                 p.append(it["refs"])
-            plain_summary = re.sub(r"<[^>]+>", "", it["body"][0]).strip() if it["body"] else ""
             idea_qs = urllib.parse.urlencode({
                 "capture": "1",
                 "title": f"Horizon日报 {date_str}｜{it['title']}",
-                "content": plain_summary[:300],
+                "content": _build_idea_content(it),
                 "source_url": it["url"],
                 "tags": ",".join((it["tags"] or [])[:4]),
             })
