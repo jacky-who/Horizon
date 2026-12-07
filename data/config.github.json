@@ -167,6 +167,14 @@
         "content_extractor": "youtube_transcript"
       },
       {
+        "name": "YouTube - Computerphile",
+        "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC9-y-6csu5WGm29I7JiwpnA",
+        "enabled": true,
+        "category": "ai-video",
+        "profile": "tech-blog",
+        "content_extractor": "youtube_transcript"
+      },
+      {
         "name": "GitHub Trending - Daily",
         "url": "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",
         "enabled": true,
