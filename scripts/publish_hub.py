@@ -18,6 +18,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -487,17 +488,30 @@ def main():
     )
 
     print(f"[hub] 推送 → {ENDPOINT}  id={payload['id']}")
-    try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-            resp = r.read().decode("utf-8", "replace")
-            print(f"[hub] ← HTTP {r.status}")
-            print(resp[:800])
-    except urllib.error.HTTPError as e:
-        print(f"[hub] ← HTTP {e.code} 推送失败")
-        print(e.read().decode("utf-8", "replace")[:800])
-        return 1
-    except Exception as e:
-        print(f"[hub] ← 请求异常：{type(e).__name__}: {e}")
+    resp = None
+    last_err = None
+    for attempt in range(1, 4):
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                resp = r.read().decode("utf-8", "replace")
+                print(f"[hub] ← HTTP {r.status}（第 {attempt} 次尝试）")
+                print(resp[:800])
+                break
+        except urllib.error.HTTPError as e:
+            print(f"[hub] ← HTTP {e.code} 推送失败（第 {attempt} 次尝试）")
+            print(e.read().decode("utf-8", "replace")[:800])
+            if e.code < 500:
+                return 1
+            last_err = e
+        except Exception as e:
+            print(f"[hub] ← 请求异常（第 {attempt} 次尝试）：{type(e).__name__}: {e}")
+            last_err = e
+        if attempt < 3:
+            wait_s = attempt * 5
+            print(f"[hub] {wait_s}s 后重试...")
+            time.sleep(wait_s)
+    if resp is None:
+        print(f"[hub] ❌ 重试 3 次仍失败：{last_err}")
         return 1
 
     try:
