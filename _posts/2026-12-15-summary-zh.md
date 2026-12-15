@@ -6,268 +6,273 @@ lang: zh
 ---
 
 {% raw %}
-> 从 32 条内容中筛选出 10 条重要资讯。
+> 从 45 条内容中筛选出 10 条重要资讯。
 
 ---
 
 **科技新闻**
-1. [DeepSeek-v4.1-Flash-1214 发布：代理编码基准领先](#item-tech-news-1) ⭐️ 8.4/10
-2. [OpenAI 展示语音免手操作电脑的 Skydive](#item-tech-news-2) ⭐️ 8.0/10
-3. [美国安全公司 Kryptos Logic 被曝为 Predator 间谍软件提供代码](#item-tech-news-3) ⭐️ 8.0/10
-4. [Google Antigravity CLI 被指 3.5 小时写入 287 GB](#item-tech-news-4) ⭐️ 8.0/10
-5. [反对 H.R. 1130：开放模型不该强制身份验证](#item-tech-news-5) ⭐️ 8.0/10
-6. [Google 推出 Gemini Agent，限四国个人账户免费使用](#item-tech-news-6) ⭐️ 7.0/10
-7. [GPUI Kit 1.0 发布：基于 Zed GPUI 的 Rust 原生 UI 工具包](#item-tech-news-7) ⭐️ 7.0/10
-8. [HashiCorp HCP Terraform 周末持续宕机，恢复需客户手动重新启用](#item-tech-news-8) ⭐️ 7.0/10
+1. [OpenAI 演示 Skydive：免手语音操作电脑](#item-tech-news-1) ⭐️ 8.0/10
+2. [GPT-6.3 Astra 在视频生成与 3D 建模上获 HN 用户好评](#item-tech-news-2) ⭐️ 7.5/10
+3. [《Principles of Loop Engineering》：AI 编码代理的反馈回路](#item-tech-news-3) ⭐️ 7.0/10
+4. [Gemini Agent 向四国消费者账户推出](#item-tech-news-4) ⭐️ 7.0/10
+5. [项目演示用 MacBook 内置运动传感器推断键盘输入](#item-tech-news-5) ⭐️ 7.0/10
+6. [Oxide RFD 0801 讨论 LLM 代码注释与 AI 辅助审查](#item-tech-news-6) ⭐️ 7.0/10
+7. [Sarah Drasner：AI 让 WebAssembly 的取舍改变，值得重新评估](#item-tech-news-7) ⭐️ 7.0/10
 
 **全球芯片**
-1. [荷兰首相拟在 G20 向特朗普交涉涉及 ASML 对华销售的美国出口管制](#item-chip-news-1) ⭐️ 8.0/10
+1. [英伟达据报暂停对华出货多款合规 AI 芯片](#item-chip-news-1) ⭐️ 7.0/10
+2. [DeepSeek 发布主力模型升级，训练混用英伟达与华为芯片](#item-chip-news-2) ⭐️ 7.0/10
 
 **科技博客**
-1. [编译式推理：把请求变成可自检程序](#item-tech-blog-1) ⭐️ 8.0/10
+1. [RAD-TFM：用自适应合成数据补足表格基础模型盲点](#item-tech-blog-1) ⭐️ 8.0/10
 
 ---
 
 ## 科技新闻
 
 <a id="item-tech-news-1"></a>
-### [DeepSeek-v4.1-Flash-1214 发布：代理编码基准领先](https://api-docs.deepseek.com/zh-cn/updates/) ⭐️ 8.4/10
+### [OpenAI 演示 Skydive：免手语音操作电脑](https://openai.com/index/meet-skydive/) ⭐️ 8.0/10
 
-据 DeepSeek API 文档更新页 12 月 14 日条目，DeepSeek 发布了新模型 DeepSeek-v4.1-Flash-1214。社区转述的基准表显示，其在 SWE-sweep 上得 13.1%，高于 GPT-6.2 Sol 的 11.6%、MiniMax M4 的 3.9% 与 Claude Opus 5.5 的 3.6%；在 Terminal-Bench 4.1 上则落后于 Kimi K3.1 Pro 的 68.2%。以上分数来自论坛用户的转贴，官方技术细节与完整评测条件尚未在页面中给出。
+OpenAI 公布名为 Skydive 的新演示，展示以语音免手操作电脑。一位评论者引述的说明称，Skydive 会持续向模型发送整个桌面的实时视频流，即使操作正在执行也不中断；使用者说话时，语音以音频 token 流直接进入模型，而应用中的图像、视频和音频不会被存储或保留。目前尚缺版本、支持平台和开放范围等具体信息。
 
-hackernews · dares2573 · 12月14日 12:40 · [社区讨论](https://news.ycombinator.com/item?id=50889013)
+hackernews · OpenAI News · 12月14日 19:02 · [社区讨论](https://news.ycombinator.com/item?id=50895017)
 
-**「前期版本与评测背景」** DeepSeek 此前已发布 V4.1-Flash 及 V4.1-Flash-1017，本次 1214 版本是在此基础上的升级，官方称系统性解决了前代的关键短板，重点增强智能体能力并加快任务完成。另据 Artificial Analysis 介绍，社区讨论中引用的 Terminal-Bench 4.1 由 Laude Institute 与斯坦福研究者等构建，66 项任务覆盖软件、机器学习、科学、运维、安全、硬件与媒体；因此它与 SWE-sweep 这类软件工程修复评测衡量的并不是同一类能力。
+**「背景」** 在此之前，OpenAI 已分别提供过面向计算机操作的智能体能力与语音交互能力，因此 Skydive 的关键并非从零新增功能，而是把两者以低延迟方式结合起来，并配套一套能跟上其速度的安全机制（tool-1-1）。从产品形态看，它并非独立应用，而是 ChatGPT 桌面端 Mac 版中的一项新功能（tool-1-3）。
 
-**「影响」** 有用户称自 10 月启用旧版 v4.1-Flash 后，通过 OpenRouter 接入 Claude Code 的账单成本大幅下降而 token 用量上升，若这一性价比延续，预算敏感的开发团队可先小范围替换日常编码代理并核对实际计费。
+**「影响」** 若采用该界面，用户和企业需先回答一个具体问题：是否接受在操作电脑时持续把整个桌面画面与语音流交给模型，并核验“不存储、不保留”的承诺。评论者已明确表示，不愿通过这种方式发送信用卡号、密码等敏感信息。
 
-**「社区讨论」** 有评论者认为 DeepSeek 比 GLM、Kimi 更“实在”，后者在基准上表现不错却存在思维循环和非英语小语种支持弱的问题；另一用户把该模型与 Gemini-4-Neon 放在同一套药物化学任务上比较，称二者均能完成抽取与构效分析，而 Neon 作图更好。这些均为个人使用体验，而非独立评测。
+**「社区讨论」** HN 讨论对语音优先交互整体持怀疑态度：有评论者称键盘比语音更精确，且演示中角色毫无犹豫与怀疑，未反映真实创作中的探索和试错；也有人描述对 AI 说话会产生表演焦虑，并担心思考被压缩成纯语言。另有评论直接以隐私为由拒绝使用。
 
 <details><summary>参考链接</summary>
 <ul>
-<li>DeepSeek on X: &quot;🚀 DeepSeek-V4.1-Flash-1214 is here! More autonomy. Less effort. Now live across Web, App &amp; API, with stronger agentic capabilities and faster task completion. API calls remain unchanged. V4.1-Flash-1214 systematically addresses key limitations of its predecessor and dramatically… / X</li>
-<li>deepseek-ai/DeepSeek-V4.1-Flash-1214 · Hugging Face</li>
-<li><a href="https://artificialanalysis.ai/evaluations/terminalbench-4-1">Terminal-Bench 4.1 Benchmark | Artificial Analysis</a></li>
+<li><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI &#x27;s Skydive offers high-speed voice -controlled computer use</a></li>
+<li><a href="https://www.nacionale.com/en/articles/what-is-openai-skydive-chatgpt-control-mac-by-voice-who-can-use-it">Skydive : ChatGPT now drives your Mac by voice | Nacionale News</a></li>
 
 </ul>
 </details>
 
-**标签**: `#LLM release`, `#AI coding agents`, `#benchmarks`, `#inference cost`, `#model comparison`
+**标签**: `#OpenAI`, `#AI agents`, `#voice interfaces`, `#human-computer interaction`, `#Hacker News`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [OpenAI 展示语音免手操作电脑的 Skydive](https://openai.com/index/meet-skydive/) ⭐️ 8.0/10
+### [GPT-6.3 Astra 在视频生成与 3D 建模上获 HN 用户好评](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) ⭐️ 7.5/10
 
-OpenAI 公布了名为 Skydive 的免手操作电脑交互演示，用户可推开键盘、合上笔记本后完全以语音驱动桌面。该消息在 Hacker News 获得 925 分、867 条评论，但公开材料未提供产品架构、可用性或基准测试数据。讨论集中在其与电影《Her》式交互的相似性，以及对语音精度和信任的疑虑。
+Hacker News 上围绕 GPT-6.3 Astra 的讨论称，它在视频生成和 3D 建模上明显强于此前模型；但所给材料只有标题、链接和用户评论，没有原文章或可独立验证的技术细节。评论者用自制基准、工业设计建模和完整 3D 场景生成等案例支持这一说法，并把 token 成本下降视为主要吸引力之一。
 
-hackernews · OpenAI News · 12月14日 19:02 · [社区讨论](https://news.ycombinator.com/item?id=50895017)
+hackernews · bigwheels · 12月15日 00:41 · [社区讨论](https://news.ycombinator.com/item?id=50899404)
 
-**「背景」** OpenAI 此前已分别提供让 AI 操作电脑的产品和语音交互功能。据 TechCrunch 报道，Skydive 的主要进展在于以低延迟把两者结合起来，并配套一套能同步跟进的安全机制。OpenAI 官方页面则说明，Skydive 可让 ChatGPT 实时“看到”并操作你的 Mac，接受键入或语音指令，并允许用户在它执行过程中进行引导。
+**「背景」** 据 OpenAI 的产品介绍，GPT-6.3 Astra 被定位为面向营销、设计、游戏与娱乐等创意工作的旗舰模型，重点增强了视频与动画的生成和编辑，并借助视觉推理与编码能力的提升更好地遵循分镜脚本。在实际 3D 流程中它并不单独完成建模：第三方教程显示其可与 Tripo 的图生 3D 工具配合，生成带贴图的网格后导入 Blender，并用参考视频驱动角色动画。
 
-**「影响与风险」** 对开发者而言，Skydive 的实时屏幕画面与麦克风音频采集意味着部署前必须评估隐私与合规边界：语音模式能“看到”屏幕内容，若用于办公环境，敏感信息可能进入模型上下文。同时，语音替代键鼠在需要精确操作的任务上仍不如键盘可靠，团队引入时应限定在检索、导航等低精度场景，并保留手动接管手段。
+**「对使用成本的影响」** 对做 3D 建模和视频生成的开发者来说，最直接的后果是同等任务消耗的额度大幅下降：一位 Hacker News 评论者称，过去用 Claude Opus 5.5 做二战工业设计要耗尽一整周、约合 200 美元/月套餐的全部额度，改用 Astra 6.3 后同样工作量只占 20%–30%。外部报道也提到 GPT-6.3 Astra 的 token 效率约为最接近竞品的 5 倍，API 定价维持在每百万 token 输入 8 美元、输出 40 美元。需要注意，上述成本对比主要来自用户自述与相关报道，尚无独立复现验证，团队在切换主力模型前应先用自己的工作负载实测。
 
-**「社区讨论」** 多位评论者认为键盘输入仍比语音精确，并指出演示缺少真实创作过程中的犹豫与试错。也有人担心把机器控制权交给私营公司会带来依赖、隐私与安全风险，并提到使用额度限制会引发对着 AI 说话的表演焦虑。
+**「社区讨论」** 一位评论者称，其自制“车祸模拟引擎”基准原本认为已被 Fable 5.2 饱和，而 GPT-6.3 Astra 的表现远超预期；另一位从事二战工业设计 3D 建模的用户表示，Astra 6.3 在其工作流中已取代 Claude Opus 5.5，同样工作量只消耗约 20–30% 的 $200/月额度。也有用户提醒，据称由 Astra 3 小时生成的场景仍包含人类一眼可见的错误，并在部分区域明显变慢。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">OpenAI&#x27;s Skydive offers high-speed voice-controlled computer ...</a></li>
-<li><a href="https://openai.com/index/meet-skydive/">Meet Skydive - OpenAI</a></li>
-<li>Skydive - ChatGPT Learn</li>
-<li>OpenAI&#x27;s Skydive offers high-speed voice-controlled computer use</li>
+<li><a href="https://openai.com/index/introducing-gpt-6-3-astra/">Introducing GPT‑6.3 Astra | OpenAI</a></li>
+<li><a href="https://www.tripo3d.ai/blog/gpt-6-3-astra-3d-models">How to Make 3D Models with GPT-6.3 Astra and Tripo</a></li>
+<li>Introducing GPT‑6.3 Astra | OpenAI</li>
+<li>GPT-6.3 Astra Disrupts 3D Modeling and Industrial Workflows | KuCoin</li>
+<li>GPT-6.3 Astra Launch: Release Date, Benchmarks, Pricing</li>
 
 </ul>
 </details>
 
-**标签**: `#OpenAI`, `#voice computing`, `#human-computer interaction`, `#AI interfaces`, `#developer tools`
+**标签**: `#AI models`, `#video generation`, `#3D modeling`, `#LLM capabilities`, `#AI coding`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [美国安全公司 Kryptos Logic 被曝为 Predator 间谍软件提供代码](https://www.lighthousereports.com/investigation/hidden-exploits/) ⭐️ 8.0/10
+### [《Principles of Loop Engineering》：AI 编码代理的反馈回路](https://jonathannen.com/principles-of-loop-engineering/) ⭐️ 7.0/10
 
-Lighthouse Reports 的一项调查称，美国网络安全公司 Kryptos Logic 向 Intellexa 提供了支撑 Predator 间谍软件的代码。评论者引用了 Amnesty International 的技术分析，并讨论零日漏洞销售的出口管制问题。报道未说明相关监管机构或涉事公司是否已作出回应。
+jonathannen.com 的技术随笔《Principles of Loop Engineering》把循环/反馈工程用于软件开发与 AI 编码代理，并在 Hacker News 上引发关于 TDD 和代理可靠性的讨论。文章是概念性论述，不是新版本、新模型或独立基准结果，争论焦点是开发者如何用测试与反馈回路约束 LLM 代理的工作流。
 
-hackernews · bhrlady · 12月14日 17:30 · [社区讨论](https://news.ycombinator.com/item?id=50893491)
+hackernews · goatley · 12月15日 11:35 · [社区讨论](https://news.ycombinator.com/item?id=50903585)
 
-**「背景」** Predator 是 Intellexa 联盟开发的商用手机间谍软件，其入侵高度依赖针对主流软件的零日漏洞利用链。大赦国际安全实验室与 Lighthouse Reports 依据文件证据及技术分析指出，美国安全公司 Kryptos Logic 在至少 2021 至 2024 年间持续向 Intellexa 提供此类漏洞利用代码。
+**「背景」** 循环工程（loop engineering）指的是设计一套让 AI 反复行动、测量结果并自行纠偏的流程，它成立的前提是先明确要迭代的目标是什么。作者 Jon Williams 在文中给出九条原则，包括用开放 PR 数量上限制造背压、每个产出只设一个负责人、把执行框架放进代码仓库，以及循环必须有权删除代码。他举出的实践数据是：某天合并的 100 个 PR 中有 23 个自动合入、77 个手动合入，同时把 CI 构建时间从十分钟缩短到 90 秒。
 
-**「社区讨论」** 评论者关注美国对出售利用未公开漏洞的软件有何法律限制，并追问执法力度是否充足；有人担忧能开发此类工具的人正在增多。上述均为社区观点，并非已核实事实。
+**「影响」** 对采用 LLM 代理的开发者，评论中的一个可操作经验是：测试仍用于防止回归和锚定行为，但代理工作流需要反复调整，测试目标通常不是 100% 正确性。
+
+**「社区讨论」** 评论者 Geof25 认为软件业只是在重新发现制造业自 1950 年代已有的反馈驱动流程，TDD 只是第一步；bearinmind 表示用测试配合代理仍未满意；zumtrotz 提出可用最弱前置条件演算、Hoare 逻辑等形式化方法作后备。jrflo 则称曾用复杂 harness 让代理运行一两小时就算成功，但如今 Opus 4.5 等前沿模型已擅长长时程任务，这些 harness 不再必要。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.amnesty.org/en/latest/news/2026/12/spyware-supply-chain-abuses/">Amnesty: US and UK firms linked to spyware human rights abuses</a></li>
-<li><a href="https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal/">The Spyware Supply Chain: behind Intellexa’s zero-day arsenal</a></li>
-<li><a href="https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html">Researchers Identify Kryptos Logic as Supplier of Zero-Days ...</a></li>
+<li><a href="https://jonathannen.com/principles-of-loop-engineering/">Principles of Loop Engineering - jonathannen.com</a></li>
+<li><a href="https://hn.today/s/principles-of-loop-engineering">Principles of Loop Engineering - hn.today</a></li>
+<li><a href="https://daily.dev/posts/principles-of-loop-engineering-kfmioi29d">Principles of Loop Engineering - daily.dev</a></li>
 
 </ul>
 </details>
 
-**标签**: `#security`, `#spyware`, `#zero-day exploits`, `#export controls`, `#surveillance`
+**标签**: `#AI coding agents`, `#software engineering`, `#feedback loops`, `#test-driven development`, `#LLM agents`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Google Antigravity CLI 被指 3.5 小时写入 287 GB](https://github.com/google-antigravity/antigravity-cli/issues/1641) ⭐️ 8.0/10
+### [Gemini Agent 向四国消费者账户推出](https://gemini.google/overview/agent/) ⭐️ 7.0/10
 
-GitHub 上一份针对 Google Antigravity CLI 的 issue 记录了异常磁盘写入：一个约 25 MB 的后台任务日志，在约 3.5 小时内伴随产生 287 GB 写入量。该报告来自用户而非厂商确认，未给出根因或修复时间表，讨论将其归为 AI 编码代理的可靠性缺陷，并担忧对 SSD 寿命的实际影响。
+Google 的 Gemini Agent 正在向部分国家的个人 Google 账户推出：目前面向美国、加拿大、澳大利亚和韩国 18 岁以上用户免费提供，覆盖移动端、网页和桌面端。现有信息未说明这些地区之外的开放时间，也未提及对第三方集成或 MCP 的支持。
 
-hackernews · paulgdp · 12月14日 10:40 · [社区讨论](https://news.ycombinator.com/item?id=50888073)
+hackernews · asdfologist · 12月14日 17:12 · [社区讨论](https://news.ycombinator.com/item?id=50893169)
 
-**「背景」** Antigravity 是 Google 推出的 AI 编码代理工具，同时提供 CLI 和 GUI 形态。正常情况下，后台任务日志的大小应与其产生的磁盘 I/O 大致相当；一旦程序反复重写或复制同一文件，实际写入量就会远超日志体积。
+**「背景」** 在面向个人账户之前，Google 已通过 Google Cloud 博客宣布向从小型企业到跨国公司的各类组织开放 Gemini agent 的全球访问。相关介绍将该产品定位为可主动提供建议的代理，并称用户可直接在 Gemini 应用内试用其功能。此次消费端推广是同一产品在企业与个人两条线上并行推进的一环。
 
-**「影响」** 受影响的是在本地或虚拟机中运行 Antigravity 的开发者：持续高写入会加速消费级 NVMe SSD 的磨损，并使虚拟化环境的磁盘驱动 CPU 占用出现尖峰。在厂商修复前，监控自身磁盘写入量是可行的自查手段。
+**「影响」** 对不在首发四国或使用 Google Workspace 账号的用户来说，这条链接目前只会跳转到普通的 Gemini 订阅页面，没有可用的申请或开通入口，因此短期内无法使用该代理；有评论者表示，自己付费购买 Workspace 后仍不清楚已有与缺失的 Gemini 能力边界。页面本身也未提及任何第三方集成或 MCP 支持，开发者若想把外部工具接入该代理，需要先等 Google 明确相关接口。
 
-**「社区讨论」** 多名评论者报告了类似经历：有人称 GUI 版 Antigravity 每天写入约 25 GB、并随运行时长增加而上升，担心廉价 NVMe 硬盘撑不过五年；也有人贴出 OpenAI Codex 仓库中的同类 issue 及 SSD 磨损估算作为参照。这些均为用户个体经验，尚不构成对问题范围的独立验证。
+**「社区讨论」** 有用户称它在了解个人偏好方面“出奇地好”，会主动推送用户遗忘但相关的本地信息；也有人质疑 Google 为何先面向消费者账户而非 Workspace，而不是先服务工作场景。
 
-**标签**: `#AI coding agents`, `#developer tools`, `#storage I/O`, `#SSD wear`, `#software reliability`
+<details><summary>参考链接</summary>
+<ul>
+<li>Whats new with the Gemini agent | Google Cloud Blog</li>
+<li>Google introduces the new proactive Gemini agent</li>
+
+</ul>
+</details>
+
+**标签**: `#AI agents`, `#Google Gemini`, `#LLM products`, `#product launch`, `#consumer AI`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [反对 H.R. 1130：开放模型不该强制身份验证](https://osaidefense.org/campaigns/stop-the-trace-act/) ⭐️ 8.0/10
+### [项目演示用 MacBook 内置运动传感器推断键盘输入](https://github.com/ds-kimi/keytremor) ⭐️ 7.0/10
 
-OSAI Defense 发起请愿，反对 H.R. 1130（TRACE Act）要求访问开放 AI 模型前进行身份验证。该运动在 Hacker News 引发大量讨论，焦点集中在开源模型的分发、开发者日常调用与自托管是否会因此受阻。评论者还引用法案文本指出，“derived from” 将微调、蒸馏、合并、量化等修改权重的行为一并纳入，可能直接影响常规开发流程。
+GitHub 项目 ds-kimi/keytremor 展示了一种侧信道攻击思路：利用 MacBook 内置的运动传感器（IMU）推断用户的键盘输入内容。该项目目前是单平台的概念验证，未见独立复现，也未给出可量化的识别准确率，尚未说明对具体机型或 macOS 版本的要求。
 
-hackernews · bilsbie · 12月14日 16:32 · [社区讨论](https://news.ycombinator.com/item?id=50892409)
+hackernews · daRealDodo · 12月14日 20:43 · [社区讨论](https://news.ycombinator.com/item?id=50896804)
 
-**「背景」** 《TRACE 法案》（H.R. 11301）由众议员 Josh Gottheimer 与 John Moolenaar 提出，属两党共同提案，要求商务部制定并执行规则，对访问“强大”基础模型者进行身份核验，以追踪可能被滥用的使用者。该法案的“派生模型”定义涵盖通过微调、蒸馏、合并或量化等修改权重所产生的一切模型，因此社区讨论认为其影响会超出单一推理 API，延伸至自托管与二次开发流程。
+**「背景」** keytremor 属于侧信道研究：它不通过拦截键盘事件获取输入，而是从设备的物理传感器信号反推按键内容。根据项目仓库的说明，它读取 MacBook 内置运动传感器（加速度计与陀螺仪）的数据，并随代码提供浏览器游戏、完整评测与防御方案。
 
-**「对平台与开发者的直接影响」** 若按现有文本实施，Hugging Face、GitHub 等平台在提供受涵盖模型权重前须收集姓名和电话号码，上传者还需提供政府身份证件；社区发布的微调、蒸馏、合并和量化版本同样被“衍生自”定义覆盖。这会使常见的二次分发与自托管流程增加身份核验环节，开发者需评估合规成本及替代访问路径。
+**「影响与局限」** 关键后果是这条通道属于非特权（unprivileged）访问：macOS 现有的摄像头、麦克风与输入监控权限开关并不覆盖加速度计/陀螺仪，用户无法像撤销麦克风权限那样在设置里阻止某个应用读取 IMU 数据。因此缓解更可能落在系统层新增传感器门控或应用侧限流，短期内普通用户缺少可直接操作的关闭选项；arXiv 上关于 MacBook 内置 IMU 的研究同样以「unprivileged」描述此类访问方式。
 
-**「社区讨论」** 有评论者认为立法者误判了攻击方式：攻击者多靠窃取凭证和他人算力，而非自己付费运行模型，身份检查难以奏效。也有人质疑单边限制的实际效力，认为模型与训练硬件可在美国境外提供，相关规则难以约束全球。另有用户从更广的隐私趋势出发，反对人脸扫描等强制验证成为使用服务的前提。
+**「社区讨论」** Hacker News 的讨论中，有评论者质疑为何应用访问这类传感器无需用户授权，认为它可被用于键盘记录、粗略定位和指纹识别，但也承认其他途径同样能做到这些。另有评论者主张用麦克风做声学键盘记录效果更好，并提出先聚类单个按键声、再以替换密码方式破解映射的思路；也有人追问除 MacBook 外是否还有其他笔记本内置 IMU，并指出 Apple 常加入铰链角度传感器等别家没有的传感器。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.congress.gov/119/bills/hr11301/BILLS-119hr11301ih.pdf">H. R. 11301 - Congress.gov</a></li>
-<li><a href="https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use">Bipartisan duo wants to trace AI model use | Semafor</a></li>
-<li><a href="https://cryptobriefing.com/trace-act-open-source-ai-identity-verification/">Gottheimer and Moolenaar introduce TRACE Act to require ...</a></li>
-<li><a href="https://letsdatascience.com/blog/congress-wants-id-checks-chinese-ai-downloads-quantized-copies">TRACE Act: ID Checks for Chinese AI Model Downloads on ...</a></li>
-<li><a href="https://kyc-chain.com/insight/trace-act-kyc-for-ai-model-platforms/">Proposed TRACE Act: KYC for AI Model Platforms | KYC-Chain</a></li>
+<li>GitHub - ds-kimi/keytremor: Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses. · GitHub</li>
+<li>keytremor: Reading Keystrokes from a MacBook&#x27;s Motion Sensor</li>
+<li><a href="https://arxiv.org/abs/2609.21569">[2609.21569] Et Tu, MacBook? Unprivileged Keystroke Inference ...</a></li>
+<li><a href="https://arxiv.org/html/2609.21569v1">Et Tu, MacBook? Unprivileged Keystroke Inference and</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI regulation`, `#open models`, `#privacy`, `#open source`, `#AI policy`
+**标签**: `#security`, `#side-channel`, `#macOS hardware sensors`, `#privacy`, `#keystroke inference`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Google 推出 Gemini Agent，限四国个人账户免费使用](https://gemini.google/overview/agent/) ⭐️ 7.0/10
+### [Oxide RFD 0801 讨论 LLM 代码注释与 AI 辅助审查](https://rfd.shared.oxide.computer/rfd/0801) ⭐️ 7.0/10
 
-Google 发布 Gemini Agent，一个可自主执行任务的 AI 代理，覆盖移动端、网页和桌面端。该功能面向美国、加拿大、澳大利亚和韩国 18 岁以上、持有个人 Google 账户的用户免费推出。非上述地区的访问者会被重定向到普通 Gemini 页面，说明上线范围仍受地域限制。
+Oxide 公开 RFD 0801，围绕技术审查实践展开讨论，重点涉及 LLM 撰写代码注释和 AI 辅助 PR 审查在工程工作流中的角色。这是一份流程与组织层面的讨论文档，不是已发布的产品功能或强制政策变更。它面向 Oxide 内部工程流程，也为关注 AI 编码代理如何进入代码审查环节的团队提供参考。
 
-hackernews · asdfologist · 12月14日 17:12 · [社区讨论](https://news.ycombinator.com/item?id=50893169)
+hackernews · steveklabnik · 12月14日 19:25 · [社区讨论](https://news.ycombinator.com/item?id=50895419)
 
-**「背景」** Google 近年持续在 Gemini 品牌下调整助手产品的形态与命名，并逐步从对话式问答转向能主动执行任务的代理能力。此次发布的 Gemini agent 被定位为可跨移动端、网页和桌面端接入个人 Google 账户的主动型助手，相比以往的 Gemini 聊天界面更强调代为操作，但当前覆盖范围仍限于四个国家的成年个人账户用户。
+**「背景」** Oxide 通过公开的 RFD（Requests for Discussion）文档来讨论工程实践，RFD 801 正是其中关于技术评审的一篇。该文档自述其目标不是制定机械的规则清单，而是阐明评审试图达成的价值，并承认其中充满细微差别和模糊性。Oxide 的 Bryan Cantrill 在讨论中补充，这篇 RFD 源于公司内部对评审方式存在的善意分歧。
 
-**「影响」** 对受限地区之外的用户，链接不会显示 Agent 功能，实际可用性取决于所在地和账户类型。评论指出单个 Google 账户无法同时接入多个 Gmail、日历或 Drive 账户，多账户用户可能因此继续使用其他工具。
+**「影响」** 对已试行这类流程的团队，直接后果是人工审查被上移到接口与抽象层，并由自动评估决定是否需要人介入：有工程师报告其公司在 Greptile 给出满分时才不再要求人工审查（关键模块仍强制人工），另一家公司则用 Claude 评估 PR 风险等级来决定是否追加人工审查。Greptile 官方材料称 AI 审查能发现人类审查者容易漏掉的问题，但这属于厂商说法而非独立测量，它与 RFD 4.2 反对 LLM 代写注释的理由（剥夺自我审查、增加他人审查负担）之间存在张力。
 
-**「社区讨论」** 有评论批评 Google 频繁更名产品，认为这削弱了采用意愿，甚至影响其对 Gemini API 稳定性的信心；也有人表示，在代理以本人名义自主操作、且需要高度敏感权限的情况下，仍难以建立信任。另有用户指出多账户支持缺失是其选择其他产品的原因。
+**「社区讨论」** 评论中，Manuel\_D 和 f3408fh 报告各自公司已把 AI 审查接入 PR 流程：Manuel\_D 用 Greptile 评分，5/5 时可不要求人工审查（关键模块仍必须人工），f3408fh 用 Claude 评估风险等级来决定是否追加人工审查——开发环境从不强制，生产环境则可能强制。NobodyNada 赞同 RFD 第 4.2 节对 LLM 写代码注释的批评，认为写注释本身是自我审查；bcantrill 则说明该 RFD 源于 Oxide 内部对此的良性张力。
 
 <details><summary>参考链接</summary>
 <ul>
-<li>Google introduces the new proactive Gemini agent</li>
-<li>Google launches Gemini agent for personal use in four countries | LDS</li>
+<li><a href="https://rfd.shared.oxide.computer/rfd/0801">RFD 801 Technical Review at Oxide | Oxide</a></li>
+<li>AI Code Review | Greptile | Catch More Bugs</li>
 
 </ul>
 </details>
 
-**标签**: `#AI agents`, `#Google Gemini`, `#autonomous agents`, `#LLM products`, `#product launch`
+**标签**: `#code review`, `#LLM code generation`, `#AI coding agents`, `#software engineering`, `#developer tools`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [GPUI Kit 1.0 发布：基于 Zed GPUI 的 Rust 原生 UI 工具包](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0) ⭐️ 7.0/10
+### [Sarah Drasner：AI 让 WebAssembly 的取舍改变，值得重新评估](https://simonwillison.net/2026/Dec/14/sarah-drasner/) ⭐️ 7.0/10
 
-GPUI Kit 发布 1.0.0 版本，为基于 Zed 的 GPUI 框架构建原生 Rust 桌面应用提供更高层级的工具包，并直接纳入官方 GPUI 库。开发者 Swalden123 表示自己已在 GPUI 之上构建 mallet.build，将改用该工具包替代大量手动实现。目前公开信息主要来自发布页，具体 API 范围与平台兼容性尚未在可用材料中说明。
+Simon Willison 引用 Sarah Drasner 博文《Recalculating How We Use WebAssembly》中的观点：AI 吸收了过去让团队不愿以 WASM 为目标的工具链与 FFI／绑定摩擦，同时创造出对快速、可移植沙箱的大量新需求。她据此认为，WASM 的账已经重新算过——不再需要 Google 规模的平台团队才有理由在意它；如果业务涉及插件系统、边缘计算、多客户端共享逻辑，或为 agent 生成的代码提供沙箱，当年放弃 WASM 的人值得再看一眼。这是博客中的论证性判断，并非实测性能结果，来源也只提供了一段节选。
 
-hackernews · twoquestions · 12月14日 14:04 · [社区讨论](https://news.ycombinator.com/item?id=50890140)
+rss · Simon Willison · 12月14日 23:01
 
-**「背景」** GPUI 是 Zed 编辑器自研的 Rust 原生 GUI 框架，gpui-kit 在其之上提供更高层封装。此前 gpui-kit 0.12 版本将 WebAssembly 仅定位为在线演示用途，社区因此关注 1.0 直接引入官方 GPUI 库后，其 WebAssembly 定位是否改变。
+**「背景」** WebAssembly 是一种可移植的二进制指令格式，最初面向浏览器，后来也被用于服务端与边缘运行时。此前团队若想把它作为编译目标，往往需要自行承担工具链适配和 FFI、语言绑定的额外工作量，这也是不少项目在几年前评估后放弃该路线的原因之一。Sarah Drasner 在《Recalculating How We Use WebAssembly》中提出的，正是对这一前提的重新评估。
 
-**「对开发者的影响」** 对于已经在 GPUI 上自行搭建组件的团队，采用 1.0 可省去重复开发：其提供 75+ 有文档的组件与基础件，并包含 WebAssembly 支持、AccessKit 可访问性以及 UI 集成测试能力。不过 WebAssembly 的实际定位仍有待澄清——有社区成员指出 0.12 版仅将其用于在线演示，而 1.0 直接引入官方 GPUI 后是否放宽生产环境限制，目前尚无明确说明。
-
-**「社区讨论」** 有评论者比较了 Rust 跨平台 UI 的不同路线：Rust 核心加 Tauri/JavaScript 浏览器界面便于接入现有 Web 生态和可访问性，但需要较大的 Web 运行时；Crux 则用 Rust 核心与视图模型驱动原生 SwiftUI/Compose。另有评论追问，1.0 直接纳入官方 GPUI 后，是否改变此前把 WebAssembly 视为仅适合演示、不推荐用于生产的定位。
+**「影响」** 对受影响者而言，这条论证把决策门槛从“能否负担集成成本”转为“是否需要可移植隔离环境”：曾经搁置 WASM 的团队据此外得到重新评估的理由，但引用中未给出基准数据、具体版本或部署条件，落地收益仍需自行验证。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://gpui-kit.com/">GPUI Kit</a></li>
-<li><a href="https://github.com/longbridge/gpui-kit?ref=explainx">GitHub - longbridge/gpui-kit at explainx</a></li>
+<li>Recalculating How We Use WebAssembly - Sarah Drasner</li>
 
 </ul>
 </details>
 
-**标签**: `#rust`, `#gpui`, `#developer tools`, `#cross-platform UI`, `#open source`
-
----
-
-<a id="item-tech-news-8"></a>
-### [HashiCorp HCP Terraform 周末持续宕机，恢复需客户手动重新启用](https://status.hashicorp.com/) ⭐️ 7.0/10
-
-HashiCorp 的 HCP Terraform（原 Terraform Cloud/Terraform SaaS）在周末期间持续不可用，状态页周一更新称正在筹备恢复，预计美东时间周一晚 8 点前完成，且客户需要执行一个重新启用步骤。更新还提到，此前点击订阅更新的用户并未收到通知邮件。故障原因与受影响范围尚未公布。
-
-hackernews · Atreiden · 12月14日 12:58 · [社区讨论](https://news.ycombinator.com/item?id=50889233)
-
-**「背景」** 这次停服源于 12 月 9 日发布的 HCSEC-2026-64 安全公告：HCP Terraform 环境中发现未经授权的访问，HashiCorp 随即暂停全部服务，并确认少数客户受影响、已直接通知。此后官方在状态页持续更新“安全加固进行中”，直至本次给出 12 月 14 日（周一）美东晚 8 点的恢复预期。
-
-**「影响与应对」** 控制平面不可用期间，Terraform 在 CI/CD 中的步骤会直接失败，依赖托管状态与远端执行的基础设施团队因此无法通过原流程变更配置或完成部署。有用户指出迁移状态存储到 S3 兼容后端（如 Cloudflare R2）可移除对 app.terraform.io 的运行时依赖，但 outage 期间能否完成迁移本身受限于平台不可访问。评论还提到恢复可能需客户重新启用步骤，实际恢复节奏并非完全自动。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://status.hashicorp.com/">HashiCorp Services Status</a></li>
-<li><a href="https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W">HashiCorp has identified unauthorized access within the HCP ...</a></li>
-<li><a href="https://agentbeam.com/blog/hashicorp-hcp-terraform-suspended-hcsec-2026-64-december-2026">HCP Terraform Down? HCSEC-2026-64 Update | Beam</a></li>
-<li>HashiCorp suspends HCP Terraform after finding unauthorized access</li>
-<li>HashiCorp HCP Terraform Still Down After the Weekend: Incident Overview and Impact Analysis - KongchangAI</li>
-<li>ci: Cloudflare + Grafana Terraform CD red — HCP Terraform Cloud (app.terraform.io) major outage · Issue #3037 · wifihaven/wifihaven · GitHub</li>
-
-</ul>
-</details>
-
-**标签**: `#infrastructure-as-code`, `#terraform`, `#cloud-outage`, `#devops`, `#ci-cd`
+**标签**: `#WebAssembly`, `#AI sandboxing`, `#AI coding agents`, `#edge computing`, `#developer tools`
 
 ---
 
 ## 全球芯片
 
 <a id="item-chip-news-1"></a>
-### [荷兰首相拟在 G20 向特朗普交涉涉及 ASML 对华销售的美国出口管制](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b20843e93954f10b1f60f67a8965249&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fasml-a-company-crucial-to-nvidia-s-ai-chips-is-caught-in-an-export-controls-dispute-heading-to-trump-s-g20%2far-AA2jwjDm&amp;c=2205622479380100287&amp;mkt=en-us) ⭐️ 8.0/10
+### [英伟达据报暂停对华出货多款合规 AI 芯片](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b21642cf8e344c29e43a77a09cfa52a&amp;url=https%3a%2f%2fwww.cnbc.com%2f2026%2f12%2f15%2fnvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html&amp;c=10586936087176471915&amp;mkt=en-us) ⭐️ 7.0/10
 
-荷兰首相罗布·耶滕计划在迈阿密举行的 G20 峰会上向美国总统特朗普提出交涉，针对拟议中的美国出口管制措施，因为该措施将影响 ASML 的对华销售。报道没有披露拟议管制的具体条款、适用范围或生效时间，也没有说明荷方希望美方作出何种调整。ASML 是关键的光刻设备供应商，其设备用于支撑英伟达等 AI 芯片所需的先进制程产能。
+据路透社经 CNBC 发布的报道，英伟达已告知中国客户，将暂停向中国出货数款符合美国现行出口管制规定的 AI 芯片，两名知情人士称。报道指出，这些芯片按现行美国出口管制法律本可合法对华销售，因此这一暂停更像英伟达自身的出货决定，而非新监管规则所致。截至报道发布，英伟达未作官方确认，报道也未指明涉及的具体芯片型号、暂停的生效时间、涉及数量或客户名单。
 
-rss · Bing News - NVIDIA and China · 12月14日 06:32
+rss · Bing News - NVIDIA and China · 12月14日 21:25
 
-**「背景」** 荷兰首相罗布·耶滕（Rob Jetten）此前已在 12 月 2 日公开称，这项可能限制 ASML 向中国出口芯片制造设备的美国拟议法案「极不明智」。该法案尚未成为正式生效的规则，目前仍处于美国立法提案阶段，具体条款、适用范围与生效时间均未在现有材料中说明。耶滕将于迈阿密 G20 期间当面向特朗普提出这一议题，说明荷兰政府试图在规则落地前进行干预。
+**「背景」** 此前的格局是英伟达向中国市场销售经过规格调整、以符合美国现行出口管制门槛的「合规版」AI 芯片。据 Fusion42 汇总的报道，此次暂停发货涉及的具体型号包括 L20、RTX Pro 5000 和 RTX Pro 6000D，即原本被允许对华销售的产品线。路透社的报道未说明暂停的生效日期或原因，英伟达方面也未作官方确认。
 
-**「影响」** 如果这项拟议管制按目前方向推进，ASML 对华销售可能面临新的许可或出口限制，进而影响中国晶圆厂获取先进光刻设备的节奏。但报道没有给出条款细节与生效日期，因此实际受限范围和出货影响仍不确定。
+**「影响」** 若这一暂停持续，中国客户可合法采购英伟达芯片的通道将收窄，而直接对华出口本就受到管制，中国企业此前主要依靠在海外租赁先进英伟达算力；有报道称英伟达已要求云合作伙伴新增业务中来自中国的比例不超过 49%，这会进一步压缩这条海外租赁渠道（tool-3-2）。在替代方向上，有分析预测华为升腾 950 到 2027 年可带来 450 亿美元的 AI 芯片利润（tool-3-3）；同时美国针对非法转运英伟达先进 AI 芯片的执法仍在推进，2026 年 3 月的起诉涉及 25 亿美元规模的违规转运（tool-3-1）。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.usnews.com/news/world/articles/2026-12-02/dutch-pm-calls-proposed-us-curbs-on-chipmaking-exports-to-china-extremely-unwise">Dutch PM Calls Proposed US Curbs on Chipmaking Exports to ...</a></li>
-<li><a href="https://www.bloomberg.com/news/articles/2026-12-02/dutch-premier-calls-proposed-us-export-curbs-on-asml-extremely-unwise">Dutch Premier Criticizes US Export Curbs on ASML Sales to ...</a></li>
+<li><a href="https://wire.fusion-42.com/stories/6efa4b06-3c1b-4831-b592-55557bd0bb65">Nvidia halts China shipments of AI chips that comply … | Fusion42</a></li>
+<li><a href="https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china">Chinese CEO accused of diverting AI chips to China ... | The Guardian</a></li>
+<li><a href="https://abhs.in/blog/nvidia-cloud-partners-51-percent-non-china-rule-ft-export-controls-2026">Nvidia Tells Clouds: Keep China Under 49% of New Business</a></li>
+<li><a href="https://wccftech.com/nvidia-china-exodus-huawei-ascend-950-45-billion-profits-2027/">NVIDIA ’s China Exodus And U.S. Export Controls Extensively...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#对华出口管制`, `#ASML`, `#英伟达`, `#AI 算力`, `#中美芯片合作`
+**标签**: `#英伟达`, `#对华出口管制`, `#AI 算力`, `#中国市场`
+
+---
+
+<a id="item-chip-news-2"></a>
+### [DeepSeek 发布主力模型升级，训练混用英伟达与华为芯片](http://www.bing.com/news/apiclick.aspx?ref=FexRss&amp;aid=&amp;tid=6b21642cf8e344c29e43a77a09cfa52a&amp;url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fchina-s-deepseek-releases-ai-model-upgrade-trained-on-nvidia-huawei-chips%2far-AA2jzTmK&amp;c=8811323125470108875&amp;mkt=en-us) ⭐️ 7.0/10
+
+据该报道，中国 AI 初创公司 DeepSeek 已发布其主力模型的升级版本，训练过程同时使用了英伟达与华为的芯片。报道未披露模型名称或版本号、所用具体芯片型号、训练规模、算力或带宽指标，也未说明两类芯片在训练中的分工与用量比例。因此该消息可确认为一次已发布的模型升级，但其训练配置与性能表现均无法根据现有信息核实。
+
+rss · Bing News - NVIDIA and China · 12月15日 00:03
+
+**「背景」** 搜索结果显示，此次被升级的是 DeepSeek 的 V4.1 Flash 模型，该公司称该模型由英伟达 GPU 与华为升腾 950DT 联合训练完成（tool-2-3）。这为“英伟达＋华为芯片”混训的说法提供了具体的芯片型号，但来源未披露训练规模、所用芯片数量或性能数据。
+
+**「对训练算力结构与国产替代的影响」** 这一升级说明 DeepSeek 的旗舰模型训练仍同时依赖英伟达与华为两类加速器，国产芯片已进入其训练组合，但尚未完全取代英伟达硬件。可核实的参照是，美国外交关系委员会（CFR）援引 DeepSeek 研究人员的结论称，中国最强的 AI 芯片华为 Ascend 910C 性能约为英伟达 H100 的 60%（H100 与 H200 相近但内存带宽更低）（tool-3-3）；同时 CSIS 的分析指出，在出口管制下改进算法与架构、以更低算力换取同等“智能”是中国企业的重要应对路径（tool-3-1）。由于来源未披露本次升级所用芯片的具体型号、训练规模及两类芯片的配比，国产替代的实际程度仍无法确定。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>China&#x27;s DeepSeek trained its newest AI on Huawei&#x27;s Ascend 950DT ...</li>
+<li><a href="https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-03/250307_Allen_AI_Race.pdf?VersionId=8Qpp5OWwGj9OKB25qzQX4tQ_DzIZ9NS_">DeepSeek , Huawei , Export</a></li>
+<li><a href="https://www.cfr.org/articles/chinas-ai-chip-deficit-why-huawei-cant-catch-nvidia-and-us-export-controls-should-remain">China ’s AI Chip Deficit: Why Huawei Can’t Catch Nvidia and...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI 算力`, `#国产芯片`, `#英伟达`, `#华为`, `#模型训练`
 
 ---
 
 ## 科技博客
 
 <a id="item-tech-blog-1"></a>
-### [编译式推理：把请求变成可自检程序](https://huggingface.co/blog/ibm-research/programmatic-inference) ⭐️ 8.0/10
+### [RAD-TFM：用自适应合成数据补足表格基础模型盲点](https://huggingface.co/blog/ibm-research/rad-tfm) ⭐️ 8.0/10
 
-rss · Hugging Face Blog · 12月14日 21:49
+rss · Hugging Face Blog · 12月15日 15:13
 
-**「背景」** 语言模型常能把握请求主旨，却漏掉可检查的硬性要求——字数超限、顺序错误、表格合计不符。以往检测与纠正这些错误要靠应用或代理框架事后处理：检查答案，再决定如何重试或改写。
+**「背景」** 表格基础模型（TFM）希望用一个通用模型取代大量任务专用模型，但作者指出，其预训练所依赖的合成数据分布通常是预先设计并固定的，这会在医疗、金融等真实任务上留下系统性盲点。
 
-**「方案」** IBM Research 提出 Programmatic Inference（ProgInf）：一个经训练的 Program Generator 把请求编译成针对性的 Mellea Python 程序，另一个 Executor 用未加适配器的 Granite 4.1 基座模型执行程序中的模型调用。生成器学会把请求显式或隐含的要求表达成 Python 校验器或模型评判，并为每次调用挂上局部修复策略，失败时带着反馈重试该调用，最多若干次；同一程序中的其他已完成调用结果得以保留。作者用 FollowBench 的“月亮白天可见”表格示例演示：首次尝试只返回表头，Python 校验和模型判断同时失败，程序带着反馈重试，第二次得到完整表格并通过两项检查。在十个基准上独立评估，3B 和 8B 的七项指令遵循平均分分别提升 4.7 和 5.3 分（3B+ProgInf 达 42.1，接近直接推理的 8B 的 41.0）；计数与长度类要求增益最大，3B 提升 12.1 分、8B 提升 10.9 分。保持程序不变、仅消融局部修复时，无修复带来约 2 分提升，修复再加 1.7–2.3 分，且额外生成 token 少于 Best-of-N 和拒绝采样。训练分两阶段：先用约 3.4 万/2.4 万条指令—程序对做 SFT，再用 GRPO 以执行、输出质量和程序质量信号成对优化；未经训练时 74% 的 3B 程序无法运行，训练后可用性大幅改善。作者也坦言：trace 无法暴露被遗漏或曲解的要求，重试预算耗尽时答案仍可能不合格，TreB 的 LLM 评判分数略有回退（-0.3 和 -2.4），结果由厂商报告，尚缺外部复现。
+**「方案」** 作者提出 RAD-TFM，把合成训练分布本身当作优化问题。它先估计“最优性差距”，即 TFM 相对强基线（如 XGBoost 或其他基础模型）的额外损失，以区分本身难学的任务与真正有改进空间的任务；再用分布鲁棒优化让对抗方把生成器分布推向差距大的配置，同时约束其靠近代表目标领域的参考分布。该参考分布可学：用元特征编码真实数据集的模式、几何与可学习性，通过贝叶斯优化和最优传输构造合成生成器混合，采样公式中的 η 控制对抗强度。流程从预训练 TFM 出发，交替搜索高差距配置并用新合成数据继续训练，无需改动架构或推理。作者报告：TabPFN V2 用不到 10 万个新合成数据集（不足原始预训练数据 0.1%）在六个基准上最多提升 10.8 个百分点归一化 AUC，TabPertNet 上超越更强传统算法的数据集从 1 个增至 18 个；TabICL V2 在 177 个数据集上归一化 AUC 从 0.837 升至 0.868（常规微调为 0.850）。在 NVIDIA Kumo-large 上，他们诊断出“缺失依赖取值”的弱点，用 1.5 万个合成数据集适配后赢率从 12% 升至 92%，平均对数损失差由 +0.022 转为 −0.016，206 个真实数据集上无整体退化；注入 77% 缺失的真实数据上胜出比例从 30% 升至 60%，AUC 提高 1.7 个百分点，PhysioNet 2019 脓毒症预测三分划全胜。作者也承认局限：效果受合成生成器族表达能力限制，例如重加权非时序生成器无法弥补缺失的时序结构。
 
-**「启示」** 作者的结论是：把请求编译成带检查与局部修复的自验证程序，是一种可训练、可检查、能随模型规模复用的推理配方；其收益集中在可判定约束密集的请求上，但验证器本身的遗漏和重试预算仍是可信度的边界。
+**「启示」** 作者的结论是：与其单纯扩大训练数据，不如根据模型自身弱点与目标领域刻意设计合成训练分布；这样能以极少数据把通用表格基础模型变得更强更可靠，但前提是合成生成器族能覆盖所需的真实结构。
 
-**标签**: `#programmatic inference`, `#self-verifying programs`, `#instruction following`, `#LLM agents`, `#benchmark evaluation`
+**标签**: `#tabular foundation models`, `#synthetic data generation`, `#domain adaptation`, `#distributionally robust optimization`, `#in-context learning`
 
 ---
 {% endraw %}
