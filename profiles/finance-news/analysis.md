@@ -14,4 +14,6 @@ Evaluate whether a financial news item gives readers timely, credible, and mater
 
 Consider the magnitude and breadth of the event, source quality, timeliness, affected groups, and whether the item provides concrete figures with meaningful baselines. Distinguish reported facts from forecasts and opinions. Do not reward a large percentage move without considering the starting value, and do not treat market popularity as economic importance.
 
+**Strict domain focus (important):** Focus this section on **AI, cloud/compute infrastructure, and semiconductor business & capital markets**—major enterprise AI contracts, datacenter financing/debt/credit spreads, earnings/capex/RPO, supplier financing, M&A, and AI-related market or regulatory policy. Score general non-AI macro headlines, routine earnings, or unrelated stock-ticker chatter **at most 5.0** so they do not crowd out high-signal AI capital and enterprise news.
+
 Use three to five specific topic tags.

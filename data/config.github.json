@@ -18,19 +18,19 @@
     "default_profile": "tech-news",
     "profile_settings": {
       "tech-news": {
-        "threshold": 7.0,
+        "threshold": 7.2,
         "topic_dedup": true
       },
       "tech-blog": {
-        "threshold": 4.0,
+        "threshold": 5.0,
         "topic_dedup": false
       },
       "finance-news": {
-        "threshold": 7.0,
+        "threshold": 7.2,
         "topic_dedup": true
       },
       "chip-news": {
-        "threshold": 5.5,
+        "threshold": 6.0,
         "topic_dedup": true
       }
     }
@@ -231,6 +231,43 @@
         "profile": "chip-news"
       },
       {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/technology/ai/rss/",
+        "enabled": true,
+        "category": "ai-official",
+        "profile": "tech-news",
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Cloudflare Blog",
+        "url": "https://blog.cloudflare.com/rss/",
+        "enabled": true,
+        "category": "ai-infra-official",
+        "profile": ["tech-news", "finance-news"],
+        "content_extractor": "trafilatura"
+      },
+      {
+        "name": "Bing News - Anthropic & DeepSeek",
+        "url": "https://www.bing.com/news/search?q=Anthropic+OR+DeepSeek+AI&format=rss",
+        "enabled": true,
+        "category": "ai-official-track",
+        "profile": ["tech-news", "finance-news"]
+      },
+      {
+        "name": "Bing News - AI Capital & Enterprise",
+        "url": "https://www.bing.com/news/search?q=(OpenAI+OR+Anthropic+OR+NVIDIA+OR+Oracle+OR+Cloudflare)+AI+(funding+OR+bond+OR+deal+OR+earnings+OR+contract)&format=rss",
+        "enabled": true,
+        "category": "ai-capital",
+        "profile": "finance-news"
+      },
+      {
+        "name": "Bing News - AI Security & Governance",
+        "url": "https://www.bing.com/news/search?q=AI+(cyberattack+OR+vulnerability+OR+regulation+OR+sovereign+OR+NSA+OR+Reuters)&format=rss",
+        "enabled": true,
+        "category": "ai-governance",
+        "profile": "tech-news"
+      },
+      {
         "name": "LWN.net",
         "url": "https://lwn.net/headlines/full_text?key=${LWN_KEY}",
         "enabled": false,
@@ -273,15 +310,25 @@
           "profile": ["tech-news", "finance-news"]
         }
       ]
+    },
+    "google_news": {
+      "enabled": true,
+      "query": "(OpenAI OR Anthropic OR DeepSeek OR \"Google Gemini\" OR NVIDIA) (AI OR model OR agent OR datacenter OR funding OR Reuters OR Bloomberg)",
+      "language": "en",
+      "country": "US",
+      "max_results": 35,
+      "category": "ai-global-wire",
+      "profile": ["tech-news", "finance-news"]
     }
   },
   "collection": {
     "time_window_hours": 24
   },
   "digest": {
-    "max_items": 10,
+    "max_items": 12,
     "profile_order": [
       "tech-news",
+      "finance-news",
       "chip-news",
       "tech-blog"
     ],

@@ -396,6 +396,14 @@ def render(meta, toc_groups, sections, date_str) -> str:
             p.append("</article>")
         p.append("</section>")
 
+    p.append(
+        '<details class="hz-refs hz-criteria"><summary>📋 本期筛选标准与口径说明</summary>'
+        "<ul>"
+        "<li><strong>收录窗口：</strong>过去 24 小时（北京时间每日 06:17~08:05 自动生成，跨日去重不重复收录往期条目）。</li>"
+        "<li><strong>覆盖维度：</strong>核心 AI（前沿模型 / 企业落地 / 开源与主权 AI / 成本曲线 / 安全治理）、AI 资本与企业、全球芯片、深度博客/视频。</li>"
+        "<li><strong>口径原则：</strong>官方一手源与权威通讯社优先；厂商自测、匿名信源与前瞻陈述均与既成事实分列标注。</li>"
+        "</ul></details>"
+    )
     p.append("</div>")
     p.append('<div class="hz-foot">由 Horizon AI 资讯雷达自动生成 · '
              f'{date_str}<br><a href="https://jacky-who.github.io/Horizon/" target="_blank" rel="noopener">'

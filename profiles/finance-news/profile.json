@@ -2,7 +2,7 @@
   "id": "finance-news",
   "name": "Financial News",
   "display_names": {
-    "zh": "财经新闻",
+    "zh": "AI 资本与企业",
     "ru": "Финансовые новости"
   },
   "match": "match.md",
