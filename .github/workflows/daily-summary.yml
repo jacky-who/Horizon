@@ -76,6 +76,8 @@ jobs:
           HORIZON_AI_MODEL: ${{ vars.HORIZON_AI_MODEL }}
           # 以后想推送到飞书时，再添加这个 Secret 并把 webhook.enabled 改回 true
           HORIZON_WEBHOOK_URL: ${{ secrets.HORIZON_WEBHOOK_URL }}
+          # Twitter/X 采集（Apify 模式）
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
         run: uv run horizon --hours 24
 
       - name: Publish to Content Hub

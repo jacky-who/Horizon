@@ -319,6 +319,28 @@
       "max_results": 35,
       "category": "ai-global-wire",
       "profile": ["tech-news", "finance-news"]
+    },
+    "twitter": {
+      "enabled": true,
+      "mode": "apify",
+      "users": [
+        "karpathy",
+        "_akhaliq",
+        "omarsar0",
+        "swyx",
+        "DrJimFan",
+        "dylan522p",
+        "AnthropicAI",
+        "deepseek_ai",
+        "GoogleDeepMind",
+        "huggingface"
+      ],
+      "keywords": [],
+      "fetch_limit": 10,
+      "category": "ai-twitter",
+      "profile": ["tech-news", "finance-news"],
+      "apify_token_env": "APIFY_TOKEN",
+      "actor_id": "altimis~scweet"
     }
   },
   "collection": {
