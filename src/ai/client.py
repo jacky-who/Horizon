@@ -544,6 +544,20 @@ class GeminiClient(AIClient):
         self.model = config.model
         self.temperature = config.temperature
         self.max_tokens = config.max_tokens
+        # Try disabling thinking first to cut hidden output tokens; step down safely if rejected.
+        self._thinking_mode = "budget_zero"
+
+    def _build_thinking_config(self):
+        if not hasattr(types, "ThinkingConfig"):
+            return None
+        try:
+            if self._thinking_mode == "budget_zero":
+                return types.ThinkingConfig(thinking_budget=0)
+            if self._thinking_mode == "level_minimal":
+                return types.ThinkingConfig(thinking_level="minimal")
+        except Exception:
+            return None
+        return None
 
     async def complete(
         self,
@@ -566,16 +580,37 @@ class GeminiClient(AIClient):
         temperature = self.temperature if temperature is None else temperature
         max_tokens = self.max_tokens if max_tokens is None else max_tokens
 
-        response = await self.client.aio.models.generate_content(
-            model=self.model,
-            contents=user,
-            config=types.GenerateContentConfig(
-                system_instruction=system,
-                temperature=temperature,
-                max_output_tokens=max_tokens,
-                response_mime_type="application/json"
-            )
-        )
+        mode_order = ["budget_zero", "level_minimal", "none"]
+        response = None
+        while True:
+            gen_kwargs: Dict[str, Any] = {
+                "system_instruction": system,
+                "temperature": temperature,
+                "max_output_tokens": max_tokens,
+                "response_mime_type": "application/json",
+            }
+            thinking_cfg = self._build_thinking_config()
+            if thinking_cfg is not None:
+                gen_kwargs["thinking_config"] = thinking_cfg
+            try:
+                response = await self.client.aio.models.generate_content(
+                    model=self.model,
+                    contents=user,
+                    config=types.GenerateContentConfig(**gen_kwargs),
+                )
+                break
+            except Exception as exc:
+                if "thinking" in str(exc).lower() and self._thinking_mode != "none":
+                    next_idx = mode_order.index(self._thinking_mode) + 1
+                    next_mode = mode_order[next_idx]
+                    logger.warning(
+                        "Gemini thinking_config mode '%s' rejected (%s); switching to '%s'.",
+                        self._thinking_mode, exc, next_mode,
+                    )
+                    self._thinking_mode = next_mode
+                    continue
+                raise
+
         usage = getattr(response, "usage_metadata", None)
         if usage is not None:
             total = getattr(usage, "total_token_count", 0) or 0
