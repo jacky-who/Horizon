@@ -68,8 +68,8 @@
     ],
     "hackernews": {
       "enabled": true,
-      "fetch_top_stories": 20,
-      "min_score": 200,
+      "fetch_top_stories": 30,
+      "min_score": 150,
       "profile": "tech-news"
     },
     "rss": [
@@ -250,7 +250,7 @@
       {
         "name": "Bing News - Anthropic & DeepSeek",
         "url": "https://www.bing.com/news/search?q=Anthropic+OR+DeepSeek+AI&format=rss",
-        "enabled": false,
+        "enabled": true,
         "category": "ai-official-track",
         "profile": ["tech-news", "finance-news"]
       },
@@ -284,8 +284,8 @@
           "enabled": true,
           "sort": "hot",
           "time_filter": "day",
-          "fetch_limit": 6,
-          "min_score": 100,
+          "fetch_limit": 10,
+          "min_score": 60,
           "profile": "tech-news"
         },
         {
@@ -293,8 +293,8 @@
           "enabled": true,
           "sort": "hot",
           "time_filter": "day",
-          "fetch_limit": 6,
-          "min_score": 100,
+          "fetch_limit": 10,
+          "min_score": 60,
           "profile": "tech-news"
         }
       ],
@@ -317,7 +317,7 @@
       "query": "(OpenAI OR Anthropic OR DeepSeek OR \"Google Gemini\" OR NVIDIA) (AI OR model OR agent OR datacenter OR funding OR Reuters OR Bloomberg)",
       "language": "en",
       "country": "US",
-      "max_results": 15,
+      "max_results": 35,
       "category": "ai-global-wire",
       "profile": ["tech-news", "finance-news"]
     },
@@ -348,7 +348,7 @@
     "time_window_hours": 24
   },
   "digest": {
-    "max_items": 10,
+    "max_items": 12,
     "profile_order": [
       "tech-news",
       "finance-news",
