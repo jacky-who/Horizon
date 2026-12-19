@@ -689,7 +689,9 @@ class ChainedAIClient(AIClient):
         msg = str(exc).lower()
         if "429" in msg or "rate limit" in msg:
             return True
-        if "401" in msg or "403" in msg or "quota" in msg or "exceeded" in msg:
+        if "401" in msg or "402" in msg or "403" in msg or "quota" in msg or "exceeded" in msg:
+            return True
+        if "resource_exhausted" in msg or "depleted" in msg or "spending cap" in msg:
             return True
         if "502" in msg or "503" in msg or "service unavailable" in msg:
             return True
@@ -714,13 +716,17 @@ def _create_chained_client(config: AIConfig) -> ChainedAIClient:
 
         defaults = AI_PROVIDER_DEFAULTS.get(provider, {})
         base_url = config.base_url if provider == config.provider else defaults.get("base_url")
+        if provider == config.provider:
+            model_name = config.model
+        else:
+            model_name = defaults.get("model", config.model)
+            m = re.fullmatch(r"\$\{([A-Za-z_][A-Za-z0-9_]*)\}", str(model_name or "").strip())
+            if m:
+                resolved = os.environ.get(m.group(1), "").strip()
+                model_name = resolved or "deepseek-ai/DeepSeek-V4.1-Flash"
         cfg = AIConfig(
             provider=provider,
-            model=(
-                config.model
-                if provider == config.provider and provider in {AIProvider.MINIMAX, AIProvider.OPENAI_CHATGPT}
-                else defaults.get("model", config.model)
-            ),
+            model=model_name,
             api_key_env=defaults.get("api_key_env", config.api_key_env),
             chatgpt_account=config.chatgpt_account if provider == AIProvider.OPENAI_CHATGPT else None,
             base_url=base_url,

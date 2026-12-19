@@ -1,9 +1,10 @@
 {
   "ai": {
-    "provider": "siliconflow",
-    "model": "${HORIZON_AI_MODEL}",
-    "base_url": "https://api.siliconflow.cn/v1",
-    "api_key_env": "SILICONFLOW_API_KEY",
+    "provider": "gemini",
+    "provider_chain": "gemini,siliconflow",
+    "model": "gemini-3.6-flash",
+    "base_url": null,
+    "api_key_env": "GOOGLE_API_KEY",
     "temperature": 0.3,
     "max_tokens": 8192,
     "throttle_sec": 1,
